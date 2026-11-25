@@ -25,8 +25,7 @@ const iso = (d: Date) => d.toISOString().slice(0, 10);
 	<Fragment slot="head">
 		{profile.currently && (
 			<p class="currently">
-				<strong>Currently:</strong> {profile.currently.text}{' '}
-				<time datetime={iso(profile.currently.date)}>({fmt(profile.currently.date)})</time>
+				<strong>Currently:</strong> {profile.currently.text}
 			</p>
 		)}
 	</Fragment>

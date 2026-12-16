@@ -234,7 +234,7 @@ This is where [Docker](https://www.docker.com/) comes in. While `renv` operates 
 
 Docker containers are the running instances created from these images. When you start a container, Docker takes the image and adds a writable layer on top, allowing the container to modify files while keeping the underlying image unchanged. Each container runs in its own namespace with its own filesystem, network interface, and process space, ensuring that applications run consistently regardless of the host environment.
 
-Let's see the relationship between images and containers though an example. We will use the case for an online course that I helped to develop, [BayesCog](https://sohaamir.github.io/BayesCog/), which uses Docker containers to create a reproducible RStudio environment. 
+Let's see the relationship between images and containers though an example. We will use the case for an online course that I helped to develop, [BayesCog](https://alpn-lab.github.io/BayesCog/), which uses Docker containers to create a reproducible RStudio environment. 
 
 We firstly create the Docker image using a Dockerfile, the 'recipe' for the image where we list all of our requires software and packages. A minimalistic Dockerfile for the BayesCog repository is:
 

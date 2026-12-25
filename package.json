@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@retorquere/bibtex-parser": "^12.1.13",
-    "astro": "^7.3.8",
+    "astro": "^7.4.7",
     "three": "^0.186.1"
   },
   "devDependencies": {

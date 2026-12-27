@@ -4,13 +4,57 @@ import { withBase } from '../lib/url';
 
 const pdf = withBase('/assets/pdf/academic_cv.pdf');
 const avatar = withBase('/assets/img/cv_avatar.mp4');
+const avatarWebm = withBase('/assets/img/cv_avatar.webm');
 const poster = withBase('/assets/img/cv_avatar_poster.webp');
+
+// Trading card in the style of a Yu-Gi-Oh! effect monster, just for fun. Edit freely.
+const card = {
+	name: 'Aamir Sohail',
+	attribute: { label: 'BRAIN', glyph: '脳' }, // 脳 = brain
+	level: 4, // stars; year 4 of the PhD
+	// Anime-style redraw of the cartoon (made with an image generator), 640 × 640.
+	art: withBase('/assets/img/cv_card_art.webp'),
+	setId: 'PHD-EN027',
+	type: 'Neuroscientist / Effect',
+	effect: 'Models how people learn from others.',
+	atk: 2800,
+	def: 2000,
+	serial: '00002027',
+};
 ---
 
 <Channel channel="cv" title="cv · Aamir Sohail">
 	<div class="cv-layout">
-		<!-- A muted looping video, not a GIF: the 27 MB original GIF is 260 KB as MP4. Flattened onto the page's white. -->
-		<video class="avatar" src={avatar} poster={poster} width="600" height="826" autoplay muted loop playsinline aria-label="Cartoon of Aamir pointing at his CV"></video>
+		<div class="left">
+			<section class="ygo" aria-labelledby="ygo-name">
+				<div class="frame">
+					<div class="namebar">
+						<h2 id="ygo-name">{card.name}</h2>
+						<span class="attr" title={`Attribute: ${card.attribute.label}`}><small>{card.attribute.label}</small>{card.attribute.glyph}</span>
+					</div>
+					<div class="stars" role="img" aria-label={`Level ${card.level}`}>
+						{Array.from({ length: card.level }, () => <span aria-hidden="true">★</span>)}
+					</div>
+					<div class="art">
+						<img src={card.art} width="640" height="640" alt="Anime-style drawing of Aamir adjusting his glasses, in front of a glowing rune circle" decoding="async" />
+					</div>
+					<p class="setid">{card.setId}</p>
+					<div class="textbox">
+						<p class="type">[{card.type}]</p>
+						<p class="effect">{card.effect}</p>
+						<p class="atkdef">ATK/{card.atk}&ensp;DEF/{card.def}</p>
+					</div>
+					<p class="foot"><span>{card.serial}&ensp;1st Edition</span><span>© {new Date().getFullYear()} {card.name}</span></p>
+				</div>
+			</section>
+			<!-- A muted looping video, not a GIF (the 27 MB original GIF), flattened onto the page's white. VP9 WebM comes
+			     first: Chrome 159's hardware H.264 decoder on an Intel Mac drew the MP4 as a solid green box (2026-12-27).
+			     The H.264 MP4 stays as the fallback for browsers without VP9. -->
+			<video class="avatar" poster={poster} width="600" height="826" autoplay muted loop playsinline aria-label="Cartoon of Aamir pointing at his CV">
+				<source src={avatarWebm} type="video/webm" />
+				<source src={avatar} type="video/mp4" />
+			</video>
+		</div>
 		<div class="cv">
 			<p class="actions"><a class="btn" href={pdf} download>Download CV (PDF)</a> <a href={pdf} target="_blank" rel="noopener">open in a new tab</a></p>
 			<object class="embed" data={pdf} type="application/pdf" aria-label="Academic CV (PDF)">
@@ -23,23 +67,122 @@ const poster = withBase('/assets/img/cv_avatar_poster.webp');
 <style>
 	/* Cartoon on the left, standing at the bottom of the CV column and pointing across at it. */
 	.cv-layout { display: grid; grid-template-columns: 22rem minmax(0, 1fr); gap: 1.5rem; align-items: end; }
-	.avatar { display: block; width: 100%; height: auto; }
+	/* The left column fills the row's height (the CV column alone sets it: size containment), stacking the card and
+	   cartoon at the bottom, so spare space goes to the top. It is also the size container the card measures. */
+	.left { align-self: stretch; display: flex; flex-direction: column; justify-content: flex-end; container-type: size; }
+	/* The cartoon, centred under the card. Aamir stands left of centre in his frame (the pointing hand fills the right),
+	   so the box is shifted right by 19% of its width; at 87.5% of the column the fingertip still stops short of the CV.
+	   On short screens it shrinks (keeping its shape, via aspect-ratio) so everything fits beside the CV. */
+	.avatar { display: block; align-self: center; width: auto; height: auto; max-width: 87.5%; aspect-ratio: 600 / 826; min-height: 20rem; flex: 0 1 auto; transform: translateX(19%); }
+
+	/* Trading card. As wide as the column, or less if the height left above a 20rem cartoon (21.5rem with the gap)
+	   is short, at the card's 59:86 shape; everything inside is sized in cqi, so the whole card scales as one. */
+	.ygo {
+		container-type: inline-size;
+		flex: none;
+		align-self: center;
+		width: min(100%, calc((100cqh - 21.5rem) * 0.686));
+		aspect-ratio: 59 / 86;
+		margin: 0 0 1.25rem;
+		padding: 3.2cqi;
+		border-radius: 2.2cqi;
+		background: radial-gradient(circle at 20% 15%, #6b7383, transparent 55%), radial-gradient(circle at 85% 80%, #5d6575, transparent 50%), #3e4452;
+		box-shadow: 0 6px 18px rgba(20, 25, 40, 0.35);
+		font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+		color: #1d1a17;
+	}
+	/* Too short to show the card at a readable size (under 17rem wide): leave it out. */
+	@container (max-height: 46.1rem) {
+		.ygo { display: none; }
+	}
+	.frame {
+		height: 100%;
+		display: flex;
+		flex-direction: column;
+		padding: 3cqi 4cqi 1.6cqi;
+		background:
+			radial-gradient(ellipse at 25% 20%, rgba(255, 190, 140, 0.35), transparent 45%),
+			radial-gradient(ellipse at 75% 60%, rgba(140, 60, 25, 0.35), transparent 50%),
+			radial-gradient(ellipse at 30% 85%, rgba(255, 170, 120, 0.25), transparent 40%),
+			#c4703f;
+	}
+	.namebar {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 2cqi;
+		padding: 1.2cqi 1.5cqi 1.2cqi 3cqi;
+		background: linear-gradient(#d9895a, #c4703f);
+		border: 0.7cqi solid;
+		border-color: #e6a57c #8e4520 #8e4520 #e6a57c;
+	}
+	.namebar h2 { margin: 0; padding: 0; border: 0; font: inherit; font-size: 8cqi; font-weight: 700; font-variant: small-caps; letter-spacing: 0.02em; line-height: 1; color: #1d1a17; white-space: nowrap; }
+	.attr {
+		flex: none;
+		display: grid;
+		place-items: center;
+		width: 11cqi;
+		aspect-ratio: 1;
+		border-radius: 50%;
+		background: radial-gradient(circle at 35% 30%, #c79ae0, #7d3fa3 60%, #4b1f69);
+		color: #fff;
+		font-size: 5.5cqi;
+		line-height: 1;
+		box-shadow: 0 0 0 0.4cqi #f1d6ff inset;
+	}
+	.attr small { display: block; margin-bottom: -1.2cqi; font-family: system-ui, sans-serif; font-size: 2cqi; font-weight: 700; letter-spacing: 0.05em; }
+	.stars { display: flex; justify-content: flex-end; gap: 0.8cqi; margin: 1.2cqi 1cqi 1.2cqi 0; }
+	.stars span {
+		display: grid;
+		place-items: center;
+		width: 6.8cqi;
+		aspect-ratio: 1;
+		border-radius: 50%;
+		background: radial-gradient(circle at 35% 30%, #ffd36b, #e8571c 55%, #9e2410);
+		color: #ffe680;
+		font-size: 4.6cqi;
+		line-height: 1;
+		box-shadow: 0 0.3cqi 0.6cqi rgba(0, 0, 0, 0.35);
+	}
+	.art { align-self: center; width: 74cqi; aspect-ratio: 1; border: 1.6cqi solid; border-color: #4b5462 #a7b1bf #a7b1bf #4b5462; background: #000; }
+	.art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+	.setid { margin: 0.6cqi 1cqi 0.4cqi 0; font-size: 3.4cqi; text-align: right; letter-spacing: 0.04em; }
+	.textbox {
+		flex: 1;
+		min-height: 0;
+		display: flex;
+		flex-direction: column;
+		padding: 1.4cqi 2.4cqi 1cqi;
+		background: radial-gradient(ellipse at 30% 30%, #f8e6d6, transparent 60%), #efd3bb;
+		border: 0.8cqi solid #a4532a;
+		box-shadow: 0 0 0 0.35cqi #d9a066 inset;
+		line-height: 1.2;
+	}
+	.textbox p { margin: 0; }
+	.type { font-size: 4.7cqi; font-weight: 700; font-variant: small-caps; }
+	.effect { font-size: 4.4cqi; font-style: italic; }
+	.atkdef { margin-top: auto !important; padding-top: 0.6cqi; border-top: 0.3cqi solid #1d1a17; font-size: 4.4cqi; font-weight: 700; text-align: right; }
+	.foot { display: flex; justify-content: space-between; margin: 0.8cqi 0 0; font-size: 3.2cqi; color: #1d1a17; }
+
+	.cv { position: relative; z-index: 1; } /* above the shifted cartoon, whose white frame edge reaches under the CV */
 	.embed { display: block; width: 100%; height: 75vh; border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: 0 1px 3px rgba(31, 35, 40, 0.08); }
 	.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin: 0 0 1.25rem; }
 	@media (max-width: 900px) {
 		.cv-layout { grid-template-columns: 14rem minmax(0, 1fr); gap: 1rem; }
+		.ygo { display: none; } /* too narrow for the card */
+		.avatar { min-height: 0; } /* the narrow column sets its size; a 20rem floor would stretch it out of shape */
 	}
 	@media (max-width: 700px) {
 		/* The PDF is hidden on phones, so the cartoon would point at nothing. */
 		.cv-layout { display: block; }
-		.avatar { display: none; }
+		.left { display: none; }
 		.embed { display: none; }
 	}
 </style>
 
 <script>
-	// Respect reduced motion: show the still first frame instead of the loop.
+	// Respect reduced motion: show the still first frame instead of the loops.
 	if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-		document.querySelectorAll<HTMLVideoElement>('video.avatar').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); });
+		document.querySelectorAll<HTMLVideoElement>('video[autoplay]').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); });
 	}
 </script>

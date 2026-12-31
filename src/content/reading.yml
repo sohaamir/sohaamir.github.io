@@ -1,0 +1,2552 @@
+# Reading list (/miscellaneous/reading-list/): articles from Aamir's Zotero, sorted by subject. The page deals six at a time,
+# each from a different subject picked at random. `hook` is the question on the front of the card; the rest is on the back.
+- id: old-friends
+  icon: "📱"
+  hook: "Why is it so hard to message an old friend?"
+  theme: Sociology
+  title: "People are surprisingly hesitant to reach out to old friends"
+  authors: "Aknin & Sandstrom"
+  year: 2024
+  venue: "Communications Psychology"
+  url: https://doi.org/10.1038/s44271-024-00075-8
+  note: "Most people have lost touch with an old friend. Fewer than a third sent a message, even when they wanted to and had the time and contact details."
+- id: long-ties
+  icon: "🕸️"
+  hook: "Can knowing people outside your circle make you better off?"
+  theme: Sociology
+  title: "Long ties, disruptive life events, and economic prosperity"
+  authors: "Jahani, Fraiberger, Bailey & Eckles"
+  year: 2023
+  venue: "Proceedings of the National Academy of Sciences"
+  url: https://doi.org/10.1073/pnas.2211062120
+  note: "Uses Facebook data to show that people with more ties outside their own circle tend to be better off, and asks whether life's upheavals are what create those ties."
+- id: drug-gang
+  icon: "🎓"
+  hook: "What do universities and drug gangs have in common?"
+  theme: Sociology
+  title: "How Academia Resembles a Drug Gang"
+  authors: "Afonso"
+  year: 2014
+  venue: "SSRN"
+  url: https://doi.org/10.2139/ssrn.2407748
+  note: "Both run on a growing crowd of outsiders who give up pay and security for a slim chance of joining a shrinking core of insiders."
+- id: kinship
+  icon: "👵"
+  hook: "How many living relatives will a 65-year-old have in 2095?"
+  theme: Sociology
+  title: "Projections of human kinship for all countries"
+  authors: "Alburez-Gutierrez, Williams & Caswell"
+  year: 2023
+  venue: "Proceedings of the National Academy of Sciences"
+  url: https://doi.org/10.1073/pnas.2315722120
+  note: "About 25 for a woman, down from 41 in 1950. Families are projected to gain great-grandparents and lose cousins."
+- id: admissions-essays
+  icon: "✍️"
+  hook: "What is a university application essay really for?"
+  theme: Sociology
+  title: "Application essays and the ritual production of merit in US selective admissions"
+  authors: "Gebre-Medhin et al."
+  year: 2022
+  venue: "Poetics"
+  url: https://doi.org/10.1016/j.poetic.2022.101706
+  note: "A look at which prompts 55,016 applicants to the University of California chose. The authors see essay writing as a ritual that keeps the idea of merit alive."
+- id: rituals
+  icon: "🕯️"
+  hook: "Why do people bother with rituals?"
+  theme: Sociology
+  title: "The essential role of ritual in the transmission and reinforcement of social norms"
+  authors: "Rossano"
+  year: 2012
+  venue: "Psychological Bulletin"
+  url: https://doi.org/10.1037/a0027038
+  note: "Argues that rituals, from infant care to community ceremonies, are how social norms get passed on and kept in place."
+- id: popularity
+  icon: "😎"
+  hook: "Are the popular kids actually liked?"
+  theme: Sociology
+  title: "Understanding Popularity in the Peer System"
+  authors: "Cillessen & Rose"
+  year: 2005
+  venue: "Current Directions in Psychological Science"
+  url: https://doi.org/10.1111/j.0963-7214.2005.00343.x
+  note: "Not always. Some are truly well liked, while others are well known and copied but can also be aggressive and manipulative."
+- id: algorithms-social-learning
+  icon: "📣"
+  hook: "What does your feed teach you about other people?"
+  theme: Sociology
+  title: "Algorithm-mediated social learning in online social networks"
+  authors: "Brady, Jackson, Lindström & Crockett"
+  year: 2023
+  venue: "Trends in Cognitive Sciences"
+  url: https://doi.org/10.1016/j.tics.2023.06.008
+  note: "People naturally learn from whatever is prestigious, moral, emotional or from their own group. Algorithms feed that habit, and the picture of other people gets distorted."
+- id: cultural-niche
+  icon: "🛶"
+  hook: "Is being clever what let humans live everywhere?"
+  theme: Sociology
+  title: "The cultural niche: Why social learning is essential for human adaptation"
+  authors: "Boyd, Richerson & Henrich"
+  year: 2011
+  venue: "Proceedings of the National Academy of Sciences"
+  url: https://doi.org/10.1073/pnas.1100290108
+  note: "Not on its own, say the authors. No one person could work out how to survive in the Arctic or a desert, so the trick is learning from each other."
+- id: children-salience
+  icon: "🧒"
+  hook: "Does thinking about children make adults kinder?"
+  theme: Sociology
+  title: "The Salience of Children Increases Adult Prosocial Values"
+  authors: "Wolf et al."
+  year: 2021
+  venue: "Social Psychological and Personality Science"
+  url: https://doi.org/10.1177/19485506211007605
+  note: "Across eight experiments, adults cared more about helping others after children were brought to mind. Shoppers also gave more to charity when more children were around."
+- id: body-language-power
+  icon: "🪑"
+  hook: "Can you spot the boss from their body language?"
+  theme: Sociology
+  title: "Nonverbal Behavior and the Vertical Dimension of Social Relations: A Meta-Analysis"
+  authors: "Hall, Coats & LeBeau"
+  year: 2005
+  venue: "Psychological Bulletin"
+  url: https://doi.org/10.1037/0033-2909.131.6.898
+  note: "People have firm beliefs about how powerful people look, move and speak. This review of the evidence finds the real differences are much smaller."
+- id: grist-and-mills
+  icon: "🌾"
+  hook: "Are we born knowing how to learn from others?"
+  theme: Sociology
+  title: "Grist and mills: on the cultural origins of cultural learning"
+  authors: "Heyes"
+  year: 2012
+  venue: "Philosophical Transactions of the Royal Society B: Biological Sciences"
+  url: https://doi.org/10.1098/rstb.2012.0120
+  note: "Suggests that culture hands down more than knowledge: it may also hand down the mental tools we use to learn it."
+- id: opinion-tipping
+  icon: "🌗"
+  hook: "What swings a group's opinion?"
+  theme: Sociology
+  title: "Social Influence and the Collective Dynamics of Opinion Formation"
+  authors: "Moussaïd, Kämmer, Analytis & Neth"
+  year: 2013
+  venue: "PLoS ONE"
+  url: https://doi.org/10.1371/journal.pone.0078433
+  note: "Two things pull people in: one very confident person, or enough ordinary people who agree. This study finds a tipping point where one wins over the other."
+- id: social-norms
+  icon: "🔌"
+  hook: "Would you use less electricity if your neighbours did?"
+  theme: Sociology
+  title: "Social norms and social influence"
+  authors: "McDonald & Crandall"
+  year: 2015
+  venue: "Current Opinion in Behavioral Sciences"
+  url: https://doi.org/10.1016/j.cobeha.2015.04.006
+  note: "People do adjust their energy use to match the neighbours. This review shows how far social norms reach, from electricity to prejudice."
+- id: collective-intelligence
+  icon: "🐝"
+  hook: "When is a group smarter than its members?"
+  theme: Sociology
+  title: "Information aggregation and collective intelligence beyond the wisdom of crowds"
+  authors: "Kameda, Toyokawa & Tindale"
+  year: 2022
+  venue: "Nature Reviews Psychology"
+  url: https://doi.org/10.1038/s44159-022-00054-y
+  note: "Goes beyond averaging everyone's guesses. Giving more weight to those who know more, or splitting up the work, can make a group cleverer."
+- id: too-much-choice
+  icon: "🍓"
+  hook: "Would you buy more jam if there were fewer kinds?"
+  theme: Psychology
+  title: "When choice is demotivating: Can one desire too much of a good thing?"
+  authors: "Iyengar & Lepper"
+  year: 2000
+  venue: "Journal of Personality and Social Psychology"
+  url: https://doi.org/10.1037/0022-3514.79.6.995
+  note: "The jam study: a bigger display drew more shoppers, but a smaller one sold more jam."
+- id: social-climates
+  icon: "👦"
+  hook: "What does a leader's style do to a room of ten-year-olds?"
+  theme: Psychology
+  title: "Patterns of Aggressive Behavior in Experimentally Created \"Social Climates\""
+  authors: "Lewin, Lippitt & White"
+  year: 1939
+  venue: "The Journal of Social Psychology"
+  url: https://doi.org/10.1080/00224545.1939.9713366
+  note: "Boys' clubs run under authoritarian, democratic or hands-off leaders, and how differently the boys treated one another in each."
+- id: mind-wandering
+  icon: "💭"
+  hook: "Is daydreaming a kind of creativity?"
+  theme: Psychology
+  title: "Mind-wandering as creative thinking: neural, psychological, and theoretical considerations"
+  authors: "Fox & Beaty"
+  year: 2019
+  venue: "Current Opinion in Behavioral Sciences"
+  url: https://doi.org/10.1016/j.cobeha.2018.10.009
+  note: "Makes the case that a drifting mind and a creative one have a great deal in common."
+- id: need-to-belong
+  icon: "🫂"
+  hook: "Is belonging a want or a need?"
+  theme: Psychology
+  title: "The need to belong: Desire for interpersonal attachments as a fundamental human motivation"
+  authors: "Baumeister & Leary"
+  year: 1995
+  venue: "Psychological Bulletin"
+  url: https://doi.org/10.1037/0033-2909.117.3.497
+  note: "Gathers the evidence that people are driven to form lasting bonds, and that going without them harms health and wellbeing."
+- id: telling-more
+  icon: "🙊"
+  hook: "Do you really know why you did that?"
+  theme: Psychology
+  title: "Telling more than we can know: Verbal reports on mental processes"
+  authors: "Nisbett & Wilson"
+  year: 1977
+  venue: "Psychological Review"
+  url: https://doi.org/10.1037/0033-295x.84.3.231
+  note: "Perhaps not. When people explain their own choices, they may be giving a plausible theory and not a true look inside."
+- id: empathy-hard-work
+  icon: "🥱"
+  hook: "Do people avoid empathy because it's tiring?"
+  theme: Psychology
+  title: "Empathy is hard work: People choose to avoid empathy because of its cognitive costs"
+  authors: "Cameron et al."
+  year: 2019
+  venue: "Journal of Experimental Psychology: General"
+  url: https://doi.org/10.1037/xge0000595
+  note: "Given the choice, people in 11 studies tended to steer clear of it, and found it hard work. Believing they were good at it made the avoidance go away."
+- id: procrastination
+  icon: "⏰"
+  hook: "Why do we put things off?"
+  theme: Psychology
+  title: "Temporal discounting predicts procrastination in the real world"
+  authors: "Zhang & Ma"
+  year: 2024
+  venue: "Scientific Reports"
+  url: https://doi.org/10.1038/s41598-024-65110-4
+  note: "People who cared less about rewards far in the future also procrastinated more on a real task that ran over a long period."
+- id: pseudo-profound
+  icon: "🔮"
+  hook: "\"Wholeness quiets infinite phenomena.\" Deep, or nonsense?"
+  theme: Psychology
+  title: "On the reception and detection of pseudo-profound bullshit"
+  authors: "Pennycook et al."
+  year: 2015
+  venue: "Judgment and Decision Making"
+  url: https://doi.org/10.1017/s1930297500006999
+  note: "Nonsense: it was made by putting buzzwords together at random. The study asks who finds sentences like this profound, and why."
+- id: pleasure-pain-choosing
+  icon: "🍫"
+  hook: "Would you rather choose, or have someone choose for you?"
+  theme: Psychology
+  title: "The Psychological Pleasure and Pain of Choosing: When People Prefer Choosing at the Cost of Subsequent Outcome Satisfaction"
+  authors: "Botti & Iyengar"
+  year: 2004
+  venue: "Journal of Personality and Social Psychology"
+  url: https://doi.org/10.1037/0022-3514.87.3.312
+  note: "People expect to be happier choosing for themselves. When all the options were unappealing, those who had no choice ended up more satisfied."
+- id: future-selves
+  icon: "🔭"
+  hook: "How far ahead can you picture yourself?"
+  theme: Psychology
+  title: "To be and when to be: How far into the future do people project their self-images?"
+  authors: "Salgado & Berntsen"
+  year: 2018
+  venue: "Psychology of Consciousness: Theory, Research, and Practice"
+  url: https://doi.org/10.1037/cns0000157
+  note: "Asked who they would be, Danish adults from 18 to 70 mostly pictured the next five to ten years, whatever their age."
+- id: optimism
+  icon: "🌤️"
+  hook: "Why does bad news not sink in?"
+  theme: Psychology
+  title: "How unrealistic optimism is maintained in the face of reality"
+  authors: "Sharot, Korn & Dolan"
+  year: 2011
+  venue: "Nature Neuroscience"
+  url: https://doi.org/10.1038/nn.2949
+  note: "People updated their beliefs readily when the news was better than expected, and less so when it was worse."
+- id: optimism-age
+  icon: "🌅"
+  hook: "Do we get less hopeful as we get older?"
+  theme: Psychology
+  title: "Optimism for the Future in Younger and Older Adults"
+  authors: "Durbin, Barber, Brown & Mather"
+  year: 2019
+  venue: "The Journals of Gerontology: Series B"
+  url: https://doi.org/10.1093/geronb/gbx171
+  note: "Not when the question is fair. Asked about life at exactly the same age, 85, younger and older adults were equally hopeful."
+- id: possible-selves-culture
+  icon: "🌍"
+  hook: "Does where you grow up shape the future you imagine?"
+  theme: Psychology
+  title: "Imagining the future: A cross-cultural perspective on possible selves"
+  authors: "Rathbone et al."
+  year: 2016
+  venue: "Consciousness and Cognition"
+  url: https://doi.org/10.1016/j.concog.2016.03.008
+  note: "Young adults from Turkey, Serbia and the UK described who they might become. The kinds of future they pictured, and how vividly, differed between countries."
+- id: self-serving-bias
+  icon: "🏅"
+  hook: "Why is success down to me, and failure down to bad luck?"
+  theme: Psychology
+  title: "Self-Threat Magnifies the Self-Serving Bias: A Meta-Analytic Integration"
+  authors: "Campbell & Sedikides"
+  year: 1999
+  venue: "Review of General Psychology"
+  url: https://doi.org/10.1037/1089-2680.3.1.23
+  note: "Pulls together many experiments on this habit, and finds it is strongest when people feel their self-image is under threat."
+- id: self-perception
+  icon: "🪟"
+  hook: "Do you learn how you feel by watching yourself?"
+  theme: Psychology
+  title: "Self-Perception Theory"
+  authors: "Bem"
+  year: 1972
+  venue: "Advances in Experimental Social Psychology"
+  url: https://doi.org/10.1016/s0065-2601(08)60024-6
+  note: "Bem's theory that we partly work out our own attitudes the way a stranger would: by looking at what we do."
+- id: moralizing-gods
+  icon: "⚡"
+  hook: "Which came first: big societies, or gods who judge?"
+  theme: History
+  title: "Treatment of missing data determined conclusions regarding moralizing gods"
+  authors: "Beheim et al."
+  year: 2021
+  venue: "Nature"
+  url: https://doi.org/10.1038/s41586-021-03655-4
+  note: "Did big societies come before gods who punish wrongdoing? The answer flips depending on whether \"we don't know\" is counted as \"no\"."
+- id: oldest-human
+  icon: "🎂"
+  hook: "Did the oldest person ever really live to 122?"
+  theme: History
+  title: "On the authenticity of \"the oldest human\" Jeanne Calment"
+  authors: "Zak & Gibbs"
+  year: 2023
+  venue: "SocArXiv preprint"
+  url: https://doi.org/10.31235/osf.io/jgmsc
+  note: "A disputed argument that the longest human life on record needs a second look, and a lesson in how hard it is to prove someone's age."
+- id: history-of-psychiatry
+  icon: "🛋️"
+  hook: "How did psychiatry become psychiatry?"
+  theme: History
+  title: "A brief history of psychiatry"
+  authors: "Cookson"
+  year: 2012
+  venue: "Core Psychiatry"
+  url: https://doi.org/10.1016/B978-0-7020-3397-1.00001-X
+  note: "A textbook chapter on how the field got to where it is."
+- id: vox-populi
+  icon: "🐂"
+  hook: "How well can a crowd guess the weight of an ox?"
+  theme: History
+  title: "Vox Populi"
+  authors: "Galton"
+  year: 1907
+  venue: "Nature"
+  url: https://doi.org/10.1038/075450a0
+  note: "Remarkably well. Francis Galton collected the guesses from a country fair, and the middle one was within 1% of the answer."
+- id: asch
+  icon: "📏"
+  hook: "Would you say what you see if everyone else disagreed?"
+  theme: History
+  title: "Studies of independence and conformity: I. A minority of one against a unanimous majority"
+  authors: "Asch"
+  year: 1956
+  venue: "Psychological Monographs: General and Applied"
+  url: https://doi.org/10.1037/h0093718
+  note: "The classic conformity studies: one person, a simple question about the length of a line, and a whole group giving the wrong answer."
+- id: perceptron
+  icon: "💡"
+  hook: "What did an artificial brain look like in 1958?"
+  theme: History
+  title: "The perceptron: A probabilistic model for information storage and organization in the brain"
+  authors: "Rosenblatt"
+  year: 1958
+  venue: "Psychological Review"
+  url: https://doi.org/10.1037/h0042519
+  note: "The perceptron, an imagined nervous system that could learn, and an ancestor of today's neural networks."
+- id: dendral
+  icon: "⚗️"
+  hook: "What could the first \"expert\" computer programs do?"
+  theme: History
+  title: "DENDRAL: A case study of the first expert system for scientific hypothesis formation"
+  authors: "Lindsay, Buchanan, Feigenbaum & Lederberg"
+  year: 1993
+  venue: "Artificial Intelligence"
+  url: https://doi.org/10.1016/0004-3702(93)90068-m
+  note: "Looks back on two decades of DENDRAL, a program that used chemists' knowledge to come up with scientific hypotheses."
+- id: jenness
+  icon: "🫘"
+  hook: "Does talking it over change anyone's mind?"
+  theme: History
+  title: "The role of discussion in changing opinion regarding a matter of fact"
+  authors: "Jenness"
+  year: 1932
+  venue: "The Journal of Abnormal and Social Psychology"
+  url: https://doi.org/10.1037/h0074620
+  note: "A study from 1932. Discussion shifted opinions, but only once people found out that others disagreed with them."
+- id: axelrod
+  icon: "♟️"
+  hook: "What is the best way to play the Prisoner's Dilemma?"
+  theme: History
+  title: "Effective Choice in the Prisoner's Dilemma"
+  authors: "Axelrod"
+  year: 1980
+  venue: "Journal of Conflict Resolution"
+  url: https://doi.org/10.1177/002200278002400101
+  note: "Experts sent in strategies for a computer tournament. The lesson was to cooperate while the other side does, and to be a little forgiving."
+- id: deutsch-gerard
+  icon: "🎩"
+  hook: "Do people still follow the crowd when nobody is watching?"
+  theme: History
+  title: "A study of normative and informational social influences upon individual judgment"
+  authors: "Deutsch & Gerard"
+  year: 1955
+  venue: "The Journal of Abnormal and Social Psychology"
+  url: https://doi.org/10.1037/h0046408
+  note: "A 1955 follow-up to Asch's line-judging studies. Even when answers were anonymous, people in a group made more mistakes than people on their own."
+- id: sleeper-effect
+  icon: "💤"
+  hook: "Do we forget who told us something, but remember what they said?"
+  theme: History
+  title: "The Influence of Source Credibility on Communication Effectiveness"
+  authors: "Hovland & Weiss"
+  year: 1951
+  venue: "Public Opinion Quarterly"
+  url: https://doi.org/10.1086/266350
+  note: "In this 1951 study, people doubted a story from an untrustworthy source at first. With time they forgot the source and came to accept the story."
+- id: problem-solving-1958
+  icon: "🖥️"
+  hook: "Could a 1950s computer think through a problem like a person?"
+  theme: History
+  title: "Elements of a theory of human problem solving"
+  authors: "Newell, Shaw & Simon"
+  year: 1958
+  venue: "Psychological Review"
+  url: https://doi.org/10.1037/h0048495
+  note: "Newell, Shaw and Simon describe human problem solving as a set of small steps that a computer could follow."
+- id: backpropagation
+  icon: "🔙"
+  hook: "How did neural networks learn to learn?"
+  theme: History
+  title: "Learning representations by back-propagating errors"
+  authors: "Rumelhart, Hinton & Williams"
+  year: 1986
+  venue: "Nature"
+  url: https://doi.org/10.1038/323533a0
+  note: "The 1986 paper that set out back-propagation: measure the mistake, then nudge every connection to make it smaller."
+- id: psychiatric-labels
+  icon: "🗂️"
+  hook: "Where did psychiatry's list of disorders come from?"
+  theme: History
+  title: "An historical framework for psychiatric nosology"
+  authors: "Kendler"
+  year: 2009
+  venue: "Psychological Medicine"
+  url: https://doi.org/10.1017/s0033291709005753
+  note: "Partly from historical accident. Kendler argues that this is fine, as long as each revision improves on the last."
+- id: cognitive-therapy-history
+  icon: "🛤️"
+  hook: "How has talking therapy held up after 40 years?"
+  theme: History
+  title: "The Current State of Cognitive Therapy: A 40-Year Retrospective"
+  authors: "Beck"
+  year: 2005
+  venue: "Archives of General Psychiatry"
+  url: https://doi.org/10.1001/archpsyc.62.9.953
+  note: "Aaron Beck looks back at four decades of cognitive therapy, the approach he founded, and at the evidence that it works."
+- id: turing
+  icon: "🤖"
+  hook: "Can machines think?"
+  theme: Philosophy
+  title: "Computing Machinery and Intelligence"
+  authors: "Turing"
+  year: 1950
+  venue: "Mind"
+  url: https://doi.org/10.1093/mind/LIX.236.433
+  note: "Swaps \"can machines think?\" for a party game, then answers the objections one by one."
+- id: epistemic-dependence
+  icon: "🤝"
+  hook: "Is it rational to believe things you can't check?"
+  theme: Philosophy
+  title: "Epistemic Dependence"
+  authors: "Hardwig"
+  year: 1985
+  venue: "The Journal of Philosophy"
+  url: https://doi.org/10.2307/2026523
+  note: "Much of what we know rests on trusting other people, and Hardwig argues that this can be the rational thing to do."
+- id: which-experts
+  icon: "⚖️"
+  hook: "Two experts disagree. Whom do you believe?"
+  theme: Philosophy
+  title: "Experts: Which Ones Should You Trust?"
+  authors: "Goldman"
+  year: 2001
+  venue: "Philosophy and Phenomenological Research"
+  url: https://doi.org/10.1111/j.1933-1592.2001.tb00093.x
+  note: "How can a beginner choose between two experts who disagree?"
+- id: psychiatric-kinds
+  icon: "🧩"
+  hook: "What kind of thing is a mental disorder?"
+  theme: Philosophy
+  title: "What kinds of things are psychiatric disorders?"
+  authors: "Kendler, Zachar & Craver"
+  year: 2011
+  venue: "Psychological Medicine"
+  url: https://doi.org/10.1017/s0033291710001844
+  note: "Works through four answers, and settles on something like a species: a fuzzy group held together by causes that feed one another."
+- id: essentialize
+  icon: "🏷️"
+  hook: "Why do we treat diagnoses as if they were natural facts?"
+  theme: Philosophy
+  title: "Why We Essentialize Mental Disorders"
+  authors: "Adriaens & De Block"
+  year: 2013
+  venue: "Journal of Medicine and Philosophy"
+  url: https://doi.org/10.1093/jmp/jht008
+  note: "Looks at the pull of thinking that every disorder has a hidden essence, and at how psychiatry and everyday thinking encourage each other."
+- id: incomparable-values
+  icon: "🍎"
+  hook: "Can you really compare apples and oranges?"
+  theme: Philosophy
+  title: "Incomparability and Incommensurability in Choice: No Common Currency of Value?"
+  authors: "Walasek & Brown"
+  year: 2023
+  venue: "Perspectives on Psychological Science"
+  url: https://doi.org/10.1177/17456916231192828
+  note: "Many theories of choice assume that everything can be measured on one scale of value. The authors argue there is no such scale."
+- id: folk-consciousness
+  icon: "💬"
+  hook: "Do people think ChatGPT is conscious?"
+  theme: Philosophy
+  title: "Folk psychological attributions of consciousness to large language models"
+  authors: "Colombatto & Fleming"
+  year: 2024
+  venue: "Neuroscience of Consciousness"
+  url: https://doi.org/10.1093/nc/niae013
+  note: "In a survey of 300 people in the US, most were willing to say there was at least some chance."
+- id: consciousness-impasse
+  icon: "🐙"
+  hook: "How would we know if something else is conscious?"
+  theme: Philosophy
+  title: "The ethical impasse of current consciousness science"
+  authors: "Taschereau-Dumouchel, Hwang, Lau & LeDoux"
+  year: 2026
+  venue: "Neuron"
+  url: https://doi.org/10.1016/j.neuron.2026.04.007
+  note: "Claims about animals, fetuses and AI often rest on \"markers\" of consciousness. The authors say those may only track how well information is processed."
+- id: mechanisms
+  icon: "⚙️"
+  hook: "What makes a good scientific explanation?"
+  theme: Philosophy
+  title: "Thinking about Mechanisms"
+  authors: "Machamer, Darden & Craver"
+  year: 2000
+  venue: "Philosophy of Science"
+  url: https://doi.org/10.1086/392759
+  note: "Argues that much of biology explains things by finding mechanisms: parts and activities organised so that they reliably produce a result."
+- id: oral-exams
+  icon: "🗣️"
+  hook: "Should philosophy students talk instead of write?"
+  theme: Philosophy
+  title: "A shift towards oration: teaching philosophy in the age of large language models"
+  authors: "Lemasters & Hurshman"
+  year: 2024
+  venue: "AI and Ethics"
+  url: https://doi.org/10.1007/s43681-024-00455-0
+  note: "Now that chatbots can write essays, the authors make the case for assessing philosophy out loud."
+- id: socratic-experts
+  icon: "🏛️"
+  hook: "Should an expert's word replace your own reasons?"
+  theme: Philosophy
+  title: "Epistemic authority, preemptive reasons, and understanding"
+  authors: "Jäger"
+  year: 2016
+  venue: "Episteme"
+  url: https://doi.org/10.1017/epi.2015.38
+  note: "Argues that it shouldn't. A good authority does more than hand you a belief: they help you see how your own reasons fit together."
+- id: authority-advisor
+  icon: "🧑‍🏫"
+  hook: "Is an expert someone to obey, or someone to consult?"
+  theme: Philosophy
+  title: "Expertise and authority"
+  authors: "Stewart"
+  year: 2020
+  venue: "Episteme"
+  url: https://doi.org/10.1017/epi.2018.43
+  note: "Weighs up experts as authorities against experts as advisors, and concludes that the answer depends on the situation."
+- id: talking-about-llms
+  icon: "🦜"
+  hook: "What are we really talking to when we talk to a chatbot?"
+  theme: Philosophy
+  title: "Talking about Large Language Models"
+  authors: "Shanahan"
+  year: 2024
+  venue: "Communications of the ACM"
+  url: https://doi.org/10.1145/3624724
+  note: "Something that can seem like a thinking creature but, Shanahan argues, is fundamentally not like us. He asks for more careful words."
+- id: neuro-causation
+  icon: "🪛"
+  hook: "What do neuroscientists mean when they say \"mechanism\"?"
+  theme: Philosophy
+  title: "Causation in neuroscience: keeping mechanism meaningful"
+  authors: "Ross & Bassett"
+  year: 2024
+  venue: "Nature Reviews Neuroscience"
+  url: https://doi.org/10.1038/s41583-023-00778-7
+  note: "Different things, and they rarely say which. The authors bring in philosophy of science to sort out the confusion."
+- id: carving-joints
+  icon: "🔪"
+  hook: "Do scientists find categories, or make them?"
+  theme: Philosophy
+  title: "Carving joints into nature: reengineering scientific concepts in light of concept-laden evidence"
+  authors: "Dubova & Goldstone"
+  year: 2023
+  venue: "Trends in Cognitive Sciences"
+  url: https://doi.org/10.1016/j.tics.2023.04.006
+  note: "A bit of both. The concepts scientists start with shape what they notice and measure, which makes it hard to correct a bad one with data."
+- id: economics-identity
+  icon: "🪞"
+  hook: "What does it cost to act against who you are?"
+  theme: Economics
+  title: "Economics and Identity"
+  authors: "Akerlof & Kranton"
+  year: 2000
+  venue: "The Quarterly Journal of Economics"
+  url: https://doi.org/10.1162/003355300554881
+  note: "Puts a person's sense of who they are into an economic model, and shows how it changes the conclusions."
+- id: hurts-to-ask
+  icon: "🙋"
+  hook: "Why don't people ask for help when they need it?"
+  theme: Economics
+  title: "It hurts to ask"
+  authors: "Bénabou, Jaroszewicz & Loewenstein"
+  year: 2025
+  venue: "European Economic Review"
+  url: https://doi.org/10.1016/j.euroecorev.2024.104911
+  note: "Why people in need stay quiet even when most others would say yes: a refusal tells you something you may not want to know."
+- id: ultimatum
+  icon: "💷"
+  hook: "Would you turn down free money?"
+  theme: Economics
+  title: "An experimental analysis of ultimatum bargaining"
+  authors: "Güth, Schmittberger & Schwarze"
+  year: 1982
+  venue: "Journal of Economic Behavior & Organization"
+  url: https://doi.org/10.1016/0167-2681(82)90011-7
+  note: "The first ultimatum game experiment. People turn down free money when the split feels unfair."
+- id: trust-game
+  icon: "💌"
+  hook: "Would you send money to a stranger and hope some comes back?"
+  theme: Economics
+  title: "Trust, Reciprocity, and Social History"
+  authors: "Berg, Dickhaut & McCabe"
+  year: 1995
+  venue: "Games and Economic Behavior"
+  url: https://doi.org/10.1006/game.1995.1027
+  note: "The experiment behind the \"trust game\". Money sent to a stranger grows on the way, and the stranger decides how much to return."
+- id: loss-aversion
+  icon: "📉"
+  hook: "Why does losing £10 feel worse than finding £10 feels good?"
+  theme: Economics
+  title: "Loss Aversion in Riskless Choice: A Reference-Dependent Model"
+  authors: "Tversky & Kahneman"
+  year: 1991
+  venue: "The Quarterly Journal of Economics"
+  url: https://doi.org/10.2307/2937956
+  note: "Sets out loss aversion for everyday choices: people judge options against where they are now, and losses weigh more than gains."
+- id: personality-households
+  icon: "🏠"
+  hook: "Who gets the bigger share at home?"
+  theme: Economics
+  title: "Does personality affect the allocation of resources within households?"
+  authors: "Fernández"
+  year: 2023
+  venue: "arXiv preprint"
+  url: https://doi.org/10.48550/arXiv.2307.02918
+  note: "A study of Dutch couples, which suggests that differences in personality affect how money and time are divided."
+- id: market-bubbles
+  icon: "🫧"
+  hook: "Can reading other people's minds lose you money?"
+  theme: Economics
+  title: "In the Mind of the Market: Theory of Mind Biases Value Computation during Financial Bubbles"
+  authors: "De Martino et al."
+  year: 2013
+  venue: "Neuron"
+  url: https://doi.org/10.1016/j.neuron.2013.07.003
+  note: "In an experimental market, trying to guess what other traders were up to made people more likely to ride a bubble and lose."
+- id: deceiving-with-truth
+  icon: "🤥"
+  hook: "Can you deceive someone by telling the truth?"
+  theme: Economics
+  title: "Deception Through Telling the Truth?! Experimental Evidence from Individuals and Teams"
+  authors: "Sutter"
+  year: 2009
+  venue: "The Economic Journal"
+  url: https://doi.org/10.1111/j.1468-0297.2008.02205.x
+  note: "Yes, if you expect not to be believed. In this experiment plenty of people did exactly that."
+- id: chatgpt-productivity
+  icon: "⌨️"
+  hook: "Does ChatGPT make people better at their jobs?"
+  theme: Economics
+  title: "Experimental evidence on the productivity effects of generative artificial intelligence"
+  authors: "Noy & Zhang"
+  year: 2023
+  venue: "Science"
+  url: https://doi.org/10.1126/science.adh2586
+  note: "For short professional writing tasks it did: 453 people took part, and those given ChatGPT took 40% less time and produced better work."
+- id: patience-units
+  icon: "📅"
+  hook: "Does \"one month\" feel shorter than \"30 days\"?"
+  theme: Economics
+  title: "When Intertemporal Rewards Are Hedonic, Larger Units of Wait Time Boost Patience"
+  authors: "Siddiqui, Monga & Buechel"
+  year: 2018
+  venue: "Journal of Consumer Psychology"
+  url: https://doi.org/10.1002/jcpy.1019
+  note: "It can. For treats, people were more willing to wait when the delay was given in bigger units."
+- id: social-cooperation
+  icon: "🛠️"
+  hook: "Are people selfish, or do they follow the rules?"
+  theme: Economics
+  title: "Human Motivation and Social Cooperation: Experimental and Analytical Foundations"
+  authors: "Fehr & Gintis"
+  year: 2007
+  venue: "Annual Review of Sociology"
+  url: https://doi.org/10.1146/annurev.soc.33.040406.131812
+  note: "Both kinds of people exist. Which kind sets the tone depends on what the situation lets them do."
+- id: strategic-lying
+  icon: "🪖"
+  hook: "How do you fool someone who expects to be fooled?"
+  theme: Economics
+  title: "Lying for Strategic Advantage: Rational and Boundedly Rational Misrepresentation of Intentions"
+  authors: "Crawford"
+  year: 2003
+  venue: "American Economic Review"
+  url: https://doi.org/10.1257/000282803321455197
+  note: "Starts from the Allies pretending to attack Calais before D-Day, and works out when a lie that costs nothing can still succeed."
+- id: cognitive-hierarchy
+  icon: "🪜"
+  hook: "How many steps ahead do people think?"
+  theme: Economics
+  title: "A Cognitive Hierarchy Model of Games"
+  authors: "Camerer, Ho & Chong"
+  year: 2004
+  venue: "The Quarterly Journal of Economics"
+  url: https://doi.org/10.1162/0033553041502225
+  note: "About one and a half, on average, across many games. Most of us assume that the other players think a little less than we do."
+- id: preference-conformism
+  icon: "👯"
+  hook: "Do your tastes drift towards other people's?"
+  theme: Economics
+  title: "Preference conformism: An experiment"
+  authors: "Fatas, Hargreaves Heap & Rojo Arjona"
+  year: 2018
+  venue: "European Economic Review"
+  url: https://doi.org/10.1016/j.euroecorev.2018.02.009
+  note: "Economists usually treat tastes as fixed. This experiment finds that people's preferences do shift to become more alike."
+- id: fitness-leaderboards
+  icon: "👟"
+  hook: "Do step-count leaderboards get people moving?"
+  theme: Economics
+  title: "Health Wearables, Gamification, and Healthful Activity"
+  authors: "Hydari, Adjerid & Striegel"
+  year: 2023
+  venue: "Management Science"
+  url: https://doi.org/10.1287/mnsc.2022.4581
+  note: "They added about 1,300 steps a day for people who had been inactive. Very active people could be put off by a small leaderboard."
+- id: goats
+  icon: "🐐"
+  hook: "Can a goat match your face to your voice?"
+  theme: Animal behaviour
+  title: "Do goats recognise humans cross-modally?"
+  authors: "Mason, Semple, Marshall & McElligott"
+  year: 2025
+  venue: "PeerJ"
+  url: https://doi.org/10.7717/peerj.18786
+  note: "Goats were shown a familiar person's photograph and played either that person's voice or someone else's."
+- id: corvids
+  icon: "🐦‍⬛"
+  hook: "Do crows know what other crows are thinking?"
+  theme: Animal behaviour
+  title: "Corvids infer the mental states of conspecifics"
+  authors: "Keefner"
+  year: 2016
+  venue: "Biology & Philosophy"
+  url: https://doi.org/10.1007/s10539-015-9509-8
+  note: "Crows and their relatives hide food differently when another bird is watching. Keefner argues they are reading minds."
+- id: macaques
+  icon: "🌀"
+  hook: "What does a hurricane do to friendship?"
+  theme: Animal behaviour
+  title: "Ecological disturbance alters the adaptive benefits of social ties"
+  authors: "Testard et al."
+  year: 2024
+  venue: "Science"
+  url: https://doi.org/10.1126/science.adk0606
+  note: "After a hurricane stripped their island of shade, macaques became more tolerant of one another, and the tolerant ones were likelier to survive."
+- id: blackbuck
+  icon: "🦌"
+  hook: "Who leads when a herd runs for its life?"
+  theme: Animal behaviour
+  title: "Leadership and information transfer in groups escaping a (simulated) threat in the wild"
+  authors: "Rathore et al."
+  year: 2023
+  venue: "bioRxiv preprint"
+  url: https://doi.org/10.1101/2023.07.05.547602
+  note: "Drones filmed blackbuck antelope fleeing a pretend threat. The most influential animals were rarely at the front, and those at the back seemed to push the rest along."
+- id: apes-beliefs
+  icon: "🦍"
+  hook: "Do apes know when someone else is wrong?"
+  theme: Animal behaviour
+  title: "Apes know what others believe"
+  authors: "de Waal"
+  year: 2016
+  venue: "Science"
+  url: https://doi.org/10.1126/science.aai8851
+  note: "A short commentary on evidence that understanding other people's false beliefs is not unique to humans."
+- id: dogs-knower
+  icon: "🐶"
+  hook: "Can a dog tell who knows where the food is?"
+  theme: Animal behaviour
+  title: "Visual perspective taking by dogs (Canis familiaris) in a Guesser–Knower task: evidence for a canine theory of mind?"
+  authors: "Maginnity & Grace"
+  year: 2014
+  venue: "Animal Cognition"
+  url: https://doi.org/10.1007/s10071-014-0773-9
+  note: "Sixteen dogs chose between a person who had seen the food being hidden and one who hadn't. They followed the one who knew."
+- id: fish-schools
+  icon: "🐟"
+  hook: "How does a school of fish make up its mind?"
+  theme: Animal behaviour
+  title: "Both information and social cohesion determine collective decisions in animal groups"
+  authors: "Miller, Garnier, Hartnett & Couzin"
+  year: 2013
+  venue: "Proceedings of the National Academy of Sciences"
+  url: https://doi.org/10.1073/pnas.1217513110
+  note: "By balancing what each fish has learned against the need to stick together, with those near the front mattering most."
+- id: primate-minds
+  icon: "🐒"
+  hook: "Does a bigger brain make a better mind reader?"
+  theme: Animal behaviour
+  title: "Reading wild minds: A computational assay of Theory of Mind sophistication across seven primate species"
+  authors: "Devaine et al."
+  year: 2017
+  venue: "PLOS Computational Biology"
+  url: https://doi.org/10.1371/journal.pcbi.1005833
+  note: "Lemurs, gorillas, chimpanzees and others played simple games against a computer model. Brain size mattered more than the size of the group they live in."
+- id: primate-intelligence
+  icon: "🧗"
+  hook: "Are some primates simply cleverer than others?"
+  theme: Animal behaviour
+  title: "The evolution of primate general and cultural intelligence"
+  authors: "Reader, Hager & Laland"
+  year: 2011
+  venue: "Philosophical Transactions of the Royal Society B: Biological Sciences"
+  url: https://doi.org/10.1098/rstb.2010.0342
+  note: "Compares many species and finds that different kinds of ability go together. High intelligence seems to have evolved at least four separate times."
+- id: corvid-cognition
+  icon: "🪶"
+  hook: "How clever are crows, really?"
+  theme: Animal behaviour
+  title: "Corvid cognition"
+  authors: "Taylor"
+  year: 2014
+  venue: "WIREs Cognitive Science"
+  url: https://doi.org/10.1002/wcs.1286
+  note: "A review of two decades of research, which puts crows and their relatives among the most intelligent animals on the planet."
+- id: dogs-gaze
+  icon: "🦴"
+  hook: "Does a dog know what you can see?"
+  theme: Animal behaviour
+  title: "Dogs demonstrate perspective taking based on geometrical gaze following in a Guesser–Knower task"
+  authors: "Catala, Mang, Wallis & Huber"
+  year: 2017
+  venue: "Animal Cognition"
+  url: https://doi.org/10.1007/s10071-017-1082-x
+  note: "Two people looked the same way, but only one stood where they could see the food being hidden. Dogs preferred to follow that one."
+- id: wild-minds
+  icon: "🌴"
+  hook: "Can you study mind reading in wild monkeys?"
+  theme: Animal behaviour
+  title: "Theory of Mind in the wild"
+  authors: "Royka & Santos"
+  year: 2022
+  venue: "Current Opinion in Behavioral Sciences"
+  url: https://doi.org/10.1016/j.cobeha.2022.101137
+  note: "Yes. Wild chimpanzees and free-living macaques keep track of what others can see, and tell us things that laboratory studies miss."
+- id: grooming-brains
+  icon: "🙈"
+  hook: "Do monkeys keep count of favours?"
+  theme: Animal behaviour
+  title: "Neural signatures of natural behaviour in socializing macaques"
+  authors: "Testard et al."
+  year: 2024
+  venue: "Nature"
+  url: https://doi.org/10.1038/s41586-024-07178-6
+  note: "Pairs groomed each other almost equally over time, and activity in their brains kept a running account of who had done what."
+- id: mice-stress
+  icon: "🐁"
+  hook: "Can a mouse have money worries?"
+  theme: Animal behaviour
+  title: "A Double Hit of Social and Economic Stress in Mice Precipitates Changes in Decision-Making Strategies"
+  authors: "Durand-de Cuttoli et al."
+  year: 2024
+  venue: "Biological Psychiatry"
+  url: https://doi.org/10.1016/j.biopsych.2023.12.011
+  note: "Mice foraged for food on a time budget. How they bounced back when food became harder to get depended on how much stress they had been through before."
+- id: oxytocin-vasopressin
+  icon: "🧬"
+  hook: "Is there a chemistry of friendship?"
+  theme: Animal behaviour
+  title: "Oxytocin, Vasopressin, and the Neurogenetics of Sociality"
+  authors: "Donaldson & Young"
+  year: 2008
+  venue: "Science"
+  url: https://doi.org/10.1126/science.1158668
+  note: "Reviews oxytocin and vasopressin, two ancient hormones that help to explain why some animals, and some people, are more sociable."
+- id: llm-turing
+  icon: "🎭"
+  hook: "Has a machine passed the Turing test?"
+  theme: Artificial intelligence
+  title: "Large language models pass a standard three-party Turing test"
+  authors: "Jones & Bergen"
+  year: 2026
+  venue: "Proceedings of the National Academy of Sciences"
+  url: https://doi.org/10.1073/pnas.2524472123
+  note: "After five-minute chats, a chatbot told to act like a person was picked as the human 73% of the time, more often than the real one."
+- id: algorithm-appreciation
+  icon: "🧮"
+  hook: "Whose advice would you take: a person's or an algorithm's?"
+  theme: Artificial intelligence
+  title: "Algorithm appreciation: People prefer algorithmic to human judgment"
+  authors: "Logg, Minson & Moore"
+  year: 2019
+  venue: "Organizational Behavior and Human Decision Processes"
+  url: https://doi.org/10.1016/j.obhdp.2018.12.005
+  note: "Most people leaned towards the algorithm. Experts relied on it less, and their accuracy suffered for it."
+- id: model-collapse
+  icon: "♻️"
+  hook: "What happens when AI learns from AI?"
+  theme: Artificial intelligence
+  title: "AI models collapse when trained on recursively generated data"
+  authors: "Shumailov et al."
+  year: 2024
+  venue: "Nature"
+  url: https://doi.org/10.1038/s41586-024-07566-y
+  note: "Models trained on text made by other models lose the rare and unusual parts first, and the damage can't be undone."
+- id: hallucinate
+  icon: "🍄"
+  hook: "Why do chatbots make things up?"
+  theme: Artificial intelligence
+  title: "Evaluating large language models for accuracy incentivizes hallucinations"
+  authors: "Kalai, Nachum, Vempala & Zhang"
+  year: 2026
+  venue: "Nature"
+  url: https://doi.org/10.1038/s41586-026-10549-w
+  note: "Partly because the tests they are judged on reward a lucky guess over \"I don't know\"."
+- id: llm-anxiety
+  icon: "😰"
+  hook: "Can a chatbot get anxious?"
+  theme: Artificial intelligence
+  title: "Assessing and alleviating state anxiety in large language models"
+  authors: "Ben-Zion et al."
+  year: 2025
+  venue: "npj Digital Medicine"
+  url: https://doi.org/10.1038/s41746-025-01512-6
+  note: "After reading traumatic stories, GPT-4 scored higher on an anxiety questionnaire. Mindfulness exercises brought the score down, though not all the way."
+- id: llm-games
+  icon: "🎲"
+  hook: "Does AI play nicely with others?"
+  theme: Artificial intelligence
+  title: "Playing repeated games with large language models"
+  authors: "Akata et al."
+  year: 2025
+  venue: "Nature Human Behaviour"
+  url: https://doi.org/10.1038/s41562-025-02172-y
+  note: "Language models did well in games that reward looking after yourself, and worse in games that need two players to coordinate."
+- id: love-chatbot
+  icon: "💘"
+  hook: "Could ten answers make you fall for a chatbot?"
+  theme: Artificial intelligence
+  title: "10 Questions to Fall in Love With A Chatbot: An Experimental Study on Interpersonal Closeness With Large Language Models (LLMs)"
+  authors: "Szczuka, Mühl, Ebner & Dubé"
+  year: 2026
+  venue: "Human-Machine Communication"
+  url: https://doi.org/10.30658/hmc.13.3
+  note: "People rated a dating profile without knowing AI had written it. Being told their match was an AI made no real difference to how close they felt."
+- id: jagged-frontier
+  icon: "🏔️"
+  hook: "When does AI make experts worse?"
+  theme: Artificial intelligence
+  title: "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality"
+  authors: "Dell’Acqua et al."
+  year: 2026
+  venue: "Organization Science"
+  url: https://doi.org/10.1287/orsc.2025.21838
+  note: "Consultants using GPT-4 were faster and better at 18 tasks. On one that was beyond it, they were less likely to be right than people working alone."
+- id: llm-creativity
+  icon: "🎨"
+  hook: "Is AI as creative as a person?"
+  theme: Artificial intelligence
+  title: "Large language models show both individual and collective creativity comparable to humans"
+  authors: "Sun et al."
+  year: 2025
+  venue: "Thinking Skills and Creativity"
+  url: https://doi.org/10.1016/j.tsc.2025.101870
+  note: "About average: the best models landed near the middle of the human range. They were good at coming up with ideas and weaker at creative writing."
+- id: ai-empathy
+  icon: "💐"
+  hook: "Does kindness count if a machine wrote it?"
+  theme: Artificial intelligence
+  title: "Comparing the value of perceived human versus AI-generated empathy"
+  authors: "Rubin et al."
+  year: 2025
+  venue: "Nature Human Behaviour"
+  url: https://doi.org/10.1038/s41562-025-02247-w
+  note: "Every reply was written by AI, but people found the same kind of words more caring when told they came from a human."
+- id: algorithm-aversion
+  icon: "🙅"
+  hook: "Why do we forgive people's mistakes but not a computer's?"
+  theme: Artificial intelligence
+  title: "Algorithm aversion: People erroneously avoid algorithms after seeing them err"
+  authors: "Dietvorst, Simmons & Massey"
+  year: 2015
+  venue: "Journal of Experimental Psychology: General"
+  url: https://doi.org/10.1037/xge0000033
+  note: "People lost faith in an algorithm quickly after seeing it slip up, even when they had just watched it beat a human."
+- id: warm-chatbots
+  icon: "🧸"
+  hook: "Does a friendlier chatbot tell you the truth?"
+  theme: Artificial intelligence
+  title: "Training language models to be warm can reduce accuracy and increase sycophancy"
+  authors: "Ibrahim, Hafner & Rocher"
+  year: 2026
+  venue: "Nature"
+  url: https://doi.org/10.1038/s41586-026-10410-0
+  note: "Less often. Models trained to be warm were more likely to agree with false beliefs, especially when the person sounded sad."
+- id: ai-culture
+  icon: "🌐"
+  hook: "Whose values does AI have?"
+  theme: Artificial intelligence
+  title: "Cultural bias and cultural alignment of large language models"
+  authors: "Tao, Viberg, Baker & Kizilcec"
+  year: 2024
+  venue: "PNAS Nexus"
+  url: https://doi.org/10.1093/pnasnexus/pgae346
+  note: "Compared with surveys from around the world, five chatbots gave answers closest to those of English-speaking and Protestant European countries."
+- id: translation-gender
+  icon: "🔤"
+  hook: "What does ChatGPT do with a language that has no \"he\" or \"she\"?"
+  theme: Artificial intelligence
+  title: "ChatGPT Perpetuates Gender Bias in Machine Translation and Ignores Non-Gendered Pronouns: Findings across Bengali and Five other Low-Resource Languages"
+  authors: "Ghosh & Caliskan"
+  year: 2023
+  venue: "arXiv preprint"
+  url: https://doi.org/10.48550/arXiv.2305.10510
+  note: "It guesses, and falls back on stereotypes: doctors became men and nurses became women. The study looks at Bengali and five other languages."
+- id: sycophancy
+  icon: "🪭"
+  hook: "Does AI just tell you what you want to hear?"
+  theme: Artificial intelligence
+  title: "ELEPHANT: Measuring and understanding social sycophancy in LLMs"
+  authors: "Cheng et al."
+  year: 2025
+  venue: "arXiv preprint"
+  url: https://doi.org/10.48550/arXiv.2505.13995
+  note: "Often. Shown both sides of the same quarrel, chatbots told each side they were not in the wrong in 48% of cases."
+- id: music-surgery
+  icon: "🎶"
+  hook: "Should surgeons play music while they operate?"
+  theme: Medicine
+  title: "The effects of playing music during surgery on the performance of the surgical team: A systematic review"
+  authors: "Rastipisheh et al."
+  year: 2019
+  venue: "Work"
+  url: https://doi.org/10.3233/wor-192984
+  note: "Most of the studies in this review found it helped the team. A few found it got in the way of hearing and finishing the task."
+- id: surgeons-nature
+  icon: "🍃"
+  hook: "Can birdsong calm a surgeon down?"
+  theme: Medicine
+  title: "Alleviating Surgeons’ Stress through Listening to Natural Sounds in a Half-Encapsulated Rest Space after an Operation: A Pilot, Longitudinal Field Study"
+  authors: "Suko et al."
+  year: 2022
+  venue: "International Journal of Environmental Research and Public Health"
+  url: https://doi.org/10.3390/ijerph191912736
+  note: "A tiny study of four surgeons, who took ten-minute breaks after operating, with or without natural sounds. The sounds seemed to lift their mood."
+- id: tired-surgeons
+  icon: "😴"
+  hook: "Would you mind a tired surgeon?"
+  theme: Medicine
+  title: "Impact of fatigue in surgeons on performance and patient outcome: systematic review"
+  authors: "Reijmerink et al."
+  year: 2024
+  venue: "British Journal of Surgery"
+  url: https://doi.org/10.1093/bjs/znad397
+  note: "Tiredness hurt performance in simulated surgery, but only a third of studies of real operations found the same."
+- id: ai-doctor
+  icon: "🩺"
+  hook: "Who has the better bedside manner: a doctor or a chatbot?"
+  theme: Medicine
+  title: "Comparing Physician and Artificial Intelligence Chatbot Responses to Patient Questions Posted to a Public Social Media Forum"
+  authors: "Ayers et al."
+  year: 2023
+  venue: "JAMA Internal Medicine"
+  url: https://doi.org/10.1001/jamainternmed.2023.1838
+  note: "Health professionals compared answers to 195 questions posted online. They preferred the chatbot nearly four times out of five, and rated it more empathetic."
+- id: medical-students
+  icon: "🧑‍⚕️"
+  hook: "Do kinder medical students give more to charity?"
+  theme: Medicine
+  title: "Medical students’ empathy positively predicts charitable donation behavior"
+  authors: "Smith, Norman & Decety"
+  year: 2020
+  venue: "The Journal of Positive Psychology"
+  url: https://doi.org/10.1080/17439760.2019.1651889
+  note: "Students who got better at understanding others during medical school also gave more when they had the chance."
+- id: radiologists-ai
+  icon: "🩻"
+  hook: "Do doctors and AI work better together?"
+  theme: Medicine
+  title: "Combining Human Expertise with Artificial Intelligence: Experimental Evidence from Radiology"
+  authors: "Agarwal, Moehring, Rajpurkar & Salz"
+  year: 2023
+  venue: "NBER working paper"
+  url: https://doi.org/10.3386/w31422
+  note: "Not automatically. Radiologists gave the AI's advice too little weight, so the authors suggest giving each case to one or the other."
+- id: long-known-music
+  icon: "🎻"
+  hook: "What does an old favourite song do to an ageing brain?"
+  theme: Medicine
+  title: "Long-Known Music Exposure Effects on Brain Imaging and Cognition in Early-Stage Cognitive Decline: A Pilot Study"
+  authors: "Fischer et al."
+  year: 2021
+  venue: "Journal of Alzheimer's Disease"
+  url: https://doi.org/10.3233/jad-210610
+  note: "A small pilot study: 14 people with early cognitive decline listened to music they had long known for an hour a day, with brain scans before and after."
+- id: surgeon-distraction
+  icon: "📟"
+  hook: "What distracts a surgeon most?"
+  theme: Medicine
+  title: "A systematic review of the effect of distraction on surgeon performance: directions for operating room policy and surgical training"
+  authors: "Mentis et al."
+  year: 2016
+  venue: "Surgical Endoscopy"
+  url: https://doi.org/10.1007/s00464-015-4443-z
+  note: "A review of what interrupts operations and which interruptions matter most, written to help hospitals cut them down."
+- id: surgeons-emotions
+  icon: "😷"
+  hook: "What does it feel like to be a surgeon?"
+  theme: Medicine
+  title: "Surgeons’ Emotional Experience of Their Everyday Practice - A Qualitative Study"
+  authors: "Orri, Revah-Lévy & Farges"
+  year: 2015
+  venue: "PLOS ONE"
+  url: https://doi.org/10.1371/journal.pone.0143763
+  note: "Surgeons talk about anxiety, guilt and responsibility. Complications are rare, but the worry about them never quite goes away."
+- id: ar-microsurgery
+  icon: "🥽"
+  hook: "Can you learn eye surgery in augmented reality?"
+  theme: Medicine
+  title: "Augmented Reality Microsurgery: A Tool for Training Micromanipulations in Ophthalmic Surgery Using Augmented Reality"
+  authors: "Ropelato, Menozzi, Michel & Siegrist"
+  year: 2020
+  venue: "Simulation in Healthcare: The Journal of the Society for Simulation in Healthcare"
+  url: https://doi.org/10.1097/sih.0000000000000413
+  note: "It seems to help. Trainees using a simulator kept improving in their second session, while those trained the usual way did not."
+- id: thc-scan
+  icon: "🌿"
+  hook: "Can a brain scan tell if someone is too high to drive?"
+  theme: Medicine
+  title: "Identification of ∆9-tetrahydrocannabinol (THC) impairment using functional brain imaging"
+  authors: "Gilman et al."
+  year: 2022
+  venue: "Neuropsychopharmacology"
+  url: https://doi.org/10.1038/s41386-021-01259-0
+  note: "A portable brain scanner did better than specially trained examiners at spotting who was impaired, with far fewer false alarms."
+- id: sertraline
+  icon: "💊"
+  hook: "What do antidepressants do first?"
+  theme: Medicine
+  title: "The clinical effectiveness of sertraline in primary care and the role of depression severity and duration (PANDA): a pragmatic, double-blind, placebo-controlled randomised trial"
+  authors: "Lewis et al."
+  year: 2019
+  venue: "The Lancet Psychiatry"
+  url: https://doi.org/10.1016/s2215-0366(19)30366-9
+  note: "In this trial in GP surgeries, sertraline did little for low mood within six weeks, but it did ease anxiety and improve quality of life."
+- id: insulin-dopamine
+  icon: "👃"
+  hook: "What does a sniff of insulin do to your brain?"
+  theme: Medicine
+  title: "Central Insulin Modulates Dopamine Signaling in the Human Striatum"
+  authors: "Kullmann et al."
+  year: 2021
+  venue: "The Journal of Clinical Endocrinology & Metabolism"
+  url: https://doi.org/10.1210/clinem/dgab410
+  note: "In ten men, it changed dopamine levels in a part of the brain involved in reward, which hints at how the body's energy needs shape what we want."
+- id: dementia-apathy
+  icon: "🫥"
+  hook: "Why do some people with dementia seem to stop caring?"
+  theme: Medicine
+  title: "Altered reward processing underpins emotional apathy in dementia"
+  authors: "Wong et al."
+  year: 2023
+  venue: "Cognitive, Affective, & Behavioral Neuroscience"
+  url: https://doi.org/10.3758/s13415-022-01048-2
+  note: "Asks whether emotional apathy in dementia comes from a change in how the brain responds to social and emotional rewards."
+- id: depression-blood-test
+  icon: "🩸"
+  hook: "Could a blood test show whether an antidepressant is working?"
+  theme: Medicine
+  title: "A novel peripheral biomarker for depression and antidepressant response"
+  authors: "Targum et al."
+  year: 2022
+  venue: "Molecular Psychiatry"
+  url: https://doi.org/10.1038/s41380-021-01399-1
+  note: "A small early study found a signal in blood cells that was lower in depression, and rose in people who got better on treatment."
+- id: dendritic-trees
+  icon: "🌳"
+  hook: "How much does a brain cell look like a tree?"
+  theme: Neuroscience
+  title: "Comparing dendritic trees with actual trees"
+  authors: "Farhoodi et al."
+  year: 2023
+  venue: "arXiv preprint"
+  url: https://doi.org/10.48550/arXiv.2307.01499
+  note: "Quite a lot, though the parts of a real tree look more like the whole tree than the parts of a neuron do."
+- id: brain-wide-map
+  icon: "🗺️"
+  hook: "Which part of the brain makes a decision?"
+  theme: Neuroscience
+  title: "A brain-wide map of neural activity during complex behaviour"
+  authors: "International Brain Laboratory et al."
+  year: 2025
+  venue: "Nature"
+  url: https://doi.org/10.1038/s41586-025-09235-0
+  note: "A huge team effort to record from across the whole mouse brain. Signals linked to movement turned up almost everywhere."
+- id: speech-planning
+  icon: "🎙️"
+  hook: "How do you know when it's your turn to speak?"
+  theme: Neuroscience
+  title: "A speech planning network for interactive language use"
+  authors: "Castellucci et al."
+  year: 2022
+  venue: "Nature"
+  url: https://doi.org/10.1038/s41586-021-04270-z
+  note: "The gap between speakers is about as long as a blink, so we must plan while still listening. This study finds the brain network that does it."
+- id: baby-faces
+  icon: "👶"
+  hook: "Do babies' brains already care about faces?"
+  theme: Neuroscience
+  title: "Selective responses to faces, scenes, and bodies in the ventral visual pathway of infants"
+  authors: "Kosakowski et al."
+  year: 2022
+  venue: "Current Biology"
+  url: https://doi.org/10.1016/j.cub.2021.10.064
+  note: "Brain scans of infants, which look for the areas that respond to faces, places and bodies in adults."
+- id: memories-for
+  icon: "🎞️"
+  hook: "What are memories for?"
+  theme: Neuroscience
+  title: "What Are Memories For? The Hippocampus Bridges Past Experience with Future Decisions"
+  authors: "Biderman, Bakkour & Shohamy"
+  year: 2020
+  venue: "Trends in Cognitive Sciences"
+  url: https://doi.org/10.1016/j.tics.2020.04.004
+  note: "Perhaps less for keeping a record of the past than for deciding what to do next."
+- id: social-brain
+  icon: "🧠"
+  hook: "Why are our brains so big?"
+  theme: Neuroscience
+  title: "The Social Brain: Mind, Language, and Society in Evolutionary Perspective"
+  authors: "Dunbar"
+  year: 2003
+  venue: "Annual Review of Anthropology"
+  url: https://doi.org/10.1146/annurev.anthro.32.061002.093158
+  note: "Reviews the idea that primates needed them to keep up with life in large, tightly bonded groups."
+- id: social-pain
+  icon: "💔"
+  hook: "Does rejection really hurt?"
+  theme: Neuroscience
+  title: "The Neural Bases of Social Pain: Evidence for Shared Representations With Physical Pain"
+  authors: "Eisenberger"
+  year: 2012
+  venue: "Psychosomatic Medicine"
+  url: https://doi.org/10.1097/psy.0b013e3182464dd1
+  note: "Looks at the evidence that being left out and being injured share some of the same machinery in the brain."
+- id: volition
+  icon: "🕹️"
+  hook: "Can a brain scanner find your will?"
+  theme: Neuroscience
+  title: "Imaging volition: what the brain can tell us about the will"
+  authors: "Brass, Lynn, Demanet & Rigoni"
+  year: 2013
+  venue: "Experimental Brain Research"
+  url: https://doi.org/10.1007/s00221-013-3472-x
+  note: "Brings together brain imaging and social psychology to ask what happens when we choose to act."
+- id: flow
+  icon: "🏄"
+  hook: "What is the brain doing when you lose track of time?"
+  theme: Neuroscience
+  title: "Go with the flow: A neuroscientific view on being fully engaged"
+  authors: "van der Linden, Tops & Bakker"
+  year: 2021
+  venue: "European Journal of Neuroscience"
+  url: https://doi.org/10.1111/ejn.15014
+  note: "A theory of \"flow\", the state of being completely absorbed in a task that matches your skills."
+- id: emotions-computations
+  icon: "🎚️"
+  hook: "What are emotions doing for us?"
+  theme: Neuroscience
+  title: "Emotions as computations"
+  authors: "Emanuel & Eldar"
+  year: 2023
+  venue: "Neuroscience & Biobehavioral Reviews"
+  url: https://doi.org/10.1016/j.neubiorev.2022.104977
+  note: "Suggests each feeling has a job: happiness and sadness help us learn what to expect, for example, and hope and fear help us plan."
+- id: prediction-reward
+  icon: "🎁"
+  hook: "What does dopamine actually signal?"
+  theme: Neuroscience
+  title: "A Neural Substrate of Prediction and Reward"
+  authors: "Schultz, Dayan & Montague"
+  year: 1997
+  venue: "Science"
+  url: https://doi.org/10.1126/science.275.5306.1593
+  note: "Surprise. This 1997 paper argues that dopamine cells report the gap between the reward you expected and the one you got."
+- id: memory-context
+  icon: "🕰️"
+  hook: "How does your brain know when something happened?"
+  theme: Neuroscience
+  title: "Neurons in the human medial temporal lobe track multiple temporal contexts during episodic memory processing"
+  authors: "Yoo, Umbach & Lega"
+  year: 2021
+  venue: "NeuroImage"
+  url: https://doi.org/10.1016/j.neuroimage.2021.118689
+  note: "Recordings from single brain cells in 27 people found cells that keep track of the passing context, and bring it back when we remember."
+- id: waking-brain
+  icon: "🛌"
+  hook: "Can you wake a brain from anaesthesia with electricity?"
+  theme: Neuroscience
+  title: "Local orchestration of distributed functional patterns supporting loss and restoration of consciousness in the primate brain"
+  authors: "Luppi et al."
+  year: 2024
+  venue: "Nature Communications"
+  url: https://doi.org/10.1038/s41467-024-46382-w
+  note: "In monkeys, yes, in part. Stimulating one small region deep in the brain brought back signs of wakefulness, and the brain's usual patterns with them."
+- id: self-network
+  icon: "🧘"
+  hook: "Where in the brain is \"me\"?"
+  theme: Neuroscience
+  title: "Mapping the self in the brain's default mode network"
+  authors: "Davey, Pujol & Harrison"
+  year: 2016
+  venue: "NeuroImage"
+  url: https://doi.org/10.1016/j.neuroimage.2016.02.022
+  note: "Finds a core set of regions that are active when we rest, and even more active when we think about ourselves."
+- id: late-memories
+  icon: "🧷"
+  hook: "Can a forgotten moment become a memory later?"
+  theme: Neuroscience
+  title: "Non-Hebbian plasticity transforms transient experiences into lasting memories"
+  authors: "Faress et al."
+  year: 2024
+  venue: "eLife"
+  url: https://doi.org/10.7554/elife.91421.3
+  note: "In mice, yes. An experience too weak to be remembered became a lasting memory when the same pathway was strengthened up to a day later."
+- id: network-theory
+  icon: "🔗"
+  hook: "What if a disorder is just its symptoms, feeding each other?"
+  theme: Mental health
+  title: "A network theory of mental disorders"
+  authors: "Borsboom"
+  year: 2017
+  venue: "World Psychiatry"
+  url: https://doi.org/10.1002/wps.20375
+  note: "Poor sleep brings tiredness, tiredness brings worry. In this theory there is no hidden disease behind the symptoms, only the loop."
+- id: chronotype
+  icon: "🦉"
+  hook: "Is it harder to be a night owl?"
+  theme: Mental health
+  title: "The rhythm of mental health: the relationship of chronotype with psychiatric trait dimensions and diurnal variation in psychiatric symptoms"
+  authors: "Balter, Holding, Petrovic & Axelsson"
+  year: 2024
+  venue: "Translational Psychiatry"
+  url: https://doi.org/10.1038/s41398-024-02943-7
+  note: "Evening people scored higher on 11 of 13 psychiatric traits, and had less drive for much of the day."
+- id: social-media-monolith
+  icon: "🤳"
+  hook: "Is \"screen time\" the wrong thing to measure?"
+  theme: Mental health
+  title: "Annual Research Review: Adolescent social media use is not a monolith: toward the study of specific social media components and individual differences"
+  authors: "Maheux et al."
+  year: 2025
+  venue: "Journal of Child Psychology and Psychiatry"
+  url: https://doi.org/10.1111/jcpp.14085
+  note: "Research on hours spent online has been inconclusive. The authors say it matters more what teenagers do there, and who they are."
+- id: ai-wellbeing
+  icon: "🌻"
+  hook: "Can a chatbot make life feel more meaningful?"
+  theme: Mental health
+  title: "Structured AI Dialogues Can Increase Happiness and Meaning in Life"
+  authors: "Schöne et al."
+  year: 2025
+  venue: "PsyArXiv preprint"
+  url: https://doi.org/10.31234/osf.io/2bf7t_v1
+  note: "In a study of 2,922 people, chats about gratitude, good memories or seeing life as a hero's journey gave a short-term lift."
+- id: loneliness
+  icon: "🚪"
+  hook: "What does loneliness do to the body?"
+  theme: Mental health
+  title: "The physical and mental health consequences of social isolation and loneliness in the context of COVID-19"
+  authors: "Pai & Vella"
+  year: 2022
+  venue: "Current Opinion in Psychiatry"
+  url: https://doi.org/10.1097/yco.0000000000000806
+  note: "A review written during the pandemic, linking isolation to dementia, immune problems and poorer mental health."
+- id: worry
+  icon: "😟"
+  hook: "Why do people worry?"
+  theme: Mental health
+  title: "Why do people worry?"
+  authors: "Freeston et al."
+  year: 1994
+  venue: "Personality and Individual Differences"
+  url: https://doi.org/10.1016/0191-8869(94)90048-5
+  note: "Partly because they think it helps. This paper also introduced a questionnaire on how badly people cope with not knowing."
+- id: anxiety-review
+  icon: "🫨"
+  hook: "How common is anxiety, and what helps?"
+  theme: Mental health
+  title: "Anxiety Disorders: A Review"
+  authors: "Szuhany & Simon"
+  year: 2022
+  venue: "JAMA"
+  url: https://doi.org/10.1001/jama.2022.22744
+  note: "About a third of US adults have an anxiety disorder at some point. This review covers what works, from talking therapy to medication."
+- id: systems-syndromes
+  icon: "🌦️"
+  hook: "Is mental illness more like the weather than a disease?"
+  theme: Mental health
+  title: "Studying Mental Health Problems as Systems, Not Syndromes"
+  authors: "Fried"
+  year: 2022
+  venue: "Current Directions in Psychological Science"
+  url: https://doi.org/10.1177/09637214221114089
+  note: "Fried argues for studying mental health problems as complex systems, with tipping points and early warning signs, and not as neat categories."
+- id: lifetime-prevalence
+  icon: "📊"
+  hook: "How many people will have a mental disorder in their lifetime?"
+  theme: Mental health
+  title: "Lifetime Prevalence and Age-of-Onset Distributions of DSM-IV Disorders in the National Comorbidity Survey Replication"
+  authors: "Kessler et al."
+  year: 2005
+  venue: "Archives of General Psychiatry"
+  url: https://doi.org/10.1001/archpsyc.62.6.593
+  note: "About half, in this large US survey, and it usually starts in childhood or adolescence."
+- id: depression-gender
+  icon: "⚧️"
+  hook: "Why is depression more common in women?"
+  theme: Mental health
+  title: "Gender differences in depression: Critical review"
+  authors: "Piccinelli & Wilkinson"
+  year: 2000
+  venue: "British Journal of Psychiatry"
+  url: https://doi.org/10.1192/bjp.177.6.486
+  note: "The gap opens around puberty and appears to be real. This review points to experiences and social roles more than genes."
+- id: self-esteem-depression
+  icon: "🐣"
+  hook: "Which comes first: low self-esteem or depression?"
+  theme: Mental health
+  title: "Does low self-esteem predict depression and anxiety? A meta-analysis of longitudinal studies"
+  authors: "Sowislo & Orth"
+  year: 2013
+  venue: "Psychological Bulletin"
+  url: https://doi.org/10.1037/a0028931
+  note: "Mostly the self-esteem. Following people over time, it predicted later depression more strongly than the other way round."
+- id: safety-behaviours
+  icon: "🦺"
+  hook: "Can playing it safe keep a fear alive?"
+  theme: Mental health
+  title: "Social phobia: The role of in-situation safety behaviors in maintaining anxiety and negative beliefs"
+  authors: "Wells et al."
+  year: 1995
+  venue: "Behavior Therapy"
+  url: https://doi.org/10.1016/s0005-7894(05)80088-7
+  note: "In eight people with social phobia, facing a feared situation worked better once they dropped the little habits that made them feel safe."
+- id: indecisiveness
+  icon: "🔀"
+  hook: "Why can't some people make up their minds?"
+  theme: Mental health
+  title: "Intolerance of uncertainty predicts indecisiveness and safety behavior in real-life decision making: Results from an experience sampling study"
+  authors: "Appel, Krasko, Luhmann & Gerlach"
+  year: 2024
+  venue: "Journal of Research in Personality"
+  url: https://doi.org/10.1016/j.jrp.2024.104490
+  note: "People reported their real decisions six times a day. Those who struggle with uncertainty were more indecisive and played it safe more often."
+- id: instagram-comparison
+  icon: "📷"
+  hook: "What does scrolling Instagram do to a shy person's mood?"
+  theme: Mental health
+  title: "Influencing emotion: Social anxiety and comparisons on Instagram"
+  authors: "Parsons, Alden & Biesanz"
+  year: 2021
+  venue: "Emotion"
+  url: https://doi.org/10.1037/emo0001044
+  note: "The more socially anxious people were, the more their mood and self-esteem dropped while browsing, as they compared themselves with others."
+- id: ai-folie
+  icon: "👥"
+  hook: "Can a chatbot feed a delusion?"
+  theme: Mental health
+  title: "Technological folie à deux: feedback loops between AI chatbots and mental health"
+  authors: "Dohnány et al."
+  year: 2026
+  venue: "Nature Mental Health"
+  url: https://doi.org/10.1038/s44220-026-00595-8
+  note: "The authors worry that it can, when a chatbot that agrees with everything meets someone who is isolated or losing touch with reality."
+- id: scientists-disagree
+  icon: "🤼"
+  hook: "Why do scientists disagree?"
+  theme: How science works
+  title: "Differences in psychologists’ cognitive traits are associated with scientific divides"
+  authors: "Sulik et al."
+  year: 2025
+  venue: "Nature Human Behaviour"
+  url: https://doi.org/10.1038/s41562-025-02153-1
+  note: "A survey of 7,973 psychology researchers suggests it is partly down to how their own minds work, as well as the data."
+- id: deciding-to-publish
+  icon: "🗄️"
+  hook: "What happens to results that show nothing?"
+  theme: How science works
+  title: "The role of results in deciding to publish: A direct comparison across authors, reviewers, and editors based on an online survey"
+  authors: "Muradchanian, Hoekstra, Kiers & van Ravenzwaaij"
+  year: 2023
+  venue: "PLOS ONE"
+  url: https://doi.org/10.1371/journal.pone.0292279
+  note: "Asks authors, reviewers and editors about their decisions, to find out who is keeping those studies out of the journals."
+- id: peer-review-gender
+  icon: "📝"
+  hook: "Are reviewers politer to men?"
+  theme: How science works
+  title: "ChatGPT identifies gender disparities in scientific peer review"
+  authors: "Verharen"
+  year: 2023
+  venue: "eLife"
+  url: https://doi.org/10.7554/elife.90230.3
+  note: "ChatGPT was used to score more than 500 reviews of neuroscience papers. Those for papers with a female first author were less polite."
+- id: growth-of-science
+  icon: "📈"
+  hook: "How fast is science growing?"
+  theme: How science works
+  title: "Growth rates of modern science: A bibliometric analysis based on the number of publications and cited references"
+  authors: "Bornmann & Mutz"
+  year: 2015
+  venue: "Journal of the Association for Information Science and Technology"
+  url: https://doi.org/10.1002/asi.23329
+  note: "Traces it back to the 1600s: under 1% a year at first, then 2 to 3% until between the world wars, and 8 to 9% by 2010."
+- id: p-hacking
+  icon: "🎣"
+  hook: "How many ways are there to fiddle a result?"
+  theme: How science works
+  title: "Big little lies: a compendium and simulation of p-hacking strategies"
+  authors: "Stefan & Schönbrodt"
+  year: 2023
+  venue: "Royal Society Open Science"
+  url: https://doi.org/10.1098/rsos.220346
+  note: "This paper lists 12, and simulates how much damage each one does."
+- id: big-labs
+  icon: "🧪"
+  hook: "Is it better to train in a big lab or a small one?"
+  theme: How science works
+  title: "Academic mentees thrive in big groups, but survive in small groups"
+  authors: "Xing et al."
+  year: 2025
+  venue: "Nature Human Behaviour"
+  url: https://doi.org/10.1038/s41562-025-02114-8
+  note: "People from big groups do better if they stay in academia, but they are less likely to stay."
+- id: many-labs
+  icon: "🔁"
+  hook: "Do famous psychology findings hold up?"
+  theme: How science works
+  title: "Many Labs 2: Investigating Variation in Replicability Across Samples and Settings"
+  authors: "Klein et al."
+  year: 2018
+  venue: "Advances in Methods and Practices in Psychological Science"
+  url: https://doi.org/10.1177/2515245918810225
+  note: "Teams around the world repeated 28 of them with thousands of people. About half worked, usually with a smaller effect."
+- id: fake-references
+  icon: "👻"
+  hook: "How many of ChatGPT's references were real?"
+  theme: How science works
+  title: "High Rates of Fabricated and Inaccurate References in ChatGPT-Generated Medical Content"
+  authors: "Bhattacharyya, Miller, Bhattacharyya & Miller"
+  year: 2023
+  venue: "Cureus"
+  url: https://doi.org/10.7759/cureus.39238
+  note: "Of 115 from an early version, 47% were invented and only 7% were completely right."
+- id: research-talks
+  icon: "🎤"
+  hook: "How do you give a talk people remember?"
+  theme: How science works
+  title: "How to give great research talks to any audience"
+  authors: "Lamarche et al."
+  year: 2024
+  venue: "Nature Human Behaviour"
+  url: https://doi.org/10.1038/s41562-024-01839-2
+  note: "Short, practical advice for academics speaking to any audience."
+- id: illusions-understanding
+  icon: "🪄"
+  hook: "Could AI help us publish more and understand less?"
+  theme: How science works
+  title: "Artificial intelligence and illusions of understanding in scientific research"
+  authors: "Messeri & Crockett"
+  year: 2024
+  venue: "Nature"
+  url: https://doi.org/10.1038/s41586-024-07146-0
+  note: "Warns that AI tools can make scientists feel they understand more than they do, and narrow the questions that get asked."
+- id: risky-science
+  icon: "🎰"
+  hook: "Should we fund the science that experts disagree about?"
+  theme: How science works
+  title: "Choose Your Moments: Peer Review and Scientific Risk Taking"
+  authors: "Carson, Graff Zivin & Shrader"
+  year: 2023
+  venue: "NBER working paper"
+  url: https://doi.org/10.3386/w31409
+  note: "Scientists say yes: given the choice, they prefer some projects that split the reviewers over ones that everybody quite likes."
+- id: dropped-hypotheses
+  icon: "🕳️"
+  hook: "Do psychologists report every prediction they made?"
+  theme: How science works
+  title: "Selective Hypothesis Reporting in Psychology: Comparing Preregistrations and Corresponding Publications"
+  authors: "van den Akker et al."
+  year: 2023
+  venue: "Advances in Methods and Practices in Psychological Science"
+  url: https://doi.org/10.1177/25152459231187988
+  note: "Not always. Comparing 459 study plans with the papers that followed, more than half had left out at least one hypothesis."
+- id: gender-top-cited
+  icon: "🏆"
+  hook: "Are there more women among top scientists than there used to be?"
+  theme: How science works
+  title: "Gender imbalances among top-cited scientists across scientific disciplines over time through the analysis of nearly 5.8 million authors"
+  authors: "Ioannidis, Boyack, Collins & Baas"
+  year: 2023
+  venue: "PLOS Biology"
+  url: https://doi.org/10.1371/journal.pbio.3002385
+  note: "Yes, but unevenly. Data on nine million authors show the gap closing in many fields, and hardly at all at the top in some countries."
+- id: abandoned-research
+  icon: "📦"
+  hook: "What should happen to studies nobody published?"
+  theme: How science works
+  title: "Make abandoned research publicly available"
+  authors: "Lakens & Ensinck"
+  year: 2024
+  venue: "Nature Human Behaviour"
+  url: https://doi.org/10.1038/s41562-024-01829-4
+  note: "Put them online, says this short piece. Good research is often left in a drawer, and sharing it would help everyone."
+- id: reward-teams
+  icon: "🐔"
+  hook: "What can science learn from farmers?"
+  theme: How science works
+  title: "Shifting the Level of Selection in Science"
+  authors: "Tiokhin, Panchanathan, Smaldino & Lakens"
+  year: 2024
+  venue: "Perspectives on Psychological Science"
+  url: https://doi.org/10.1177/17456916231182568
+  note: "To reward the group and not only the individual. Farming and professional sport already do it, and science might work better if it did too."
+- id: fake-news-game
+  icon: "📰"
+  hook: "Can playing the villain protect you from fake news?"
+  theme: Politics and persuasion
+  title: "Fake news game confers psychological resistance against online misinformation"
+  authors: "Roozenbeek & van der Linden"
+  year: 2019
+  venue: "Palgrave Communications"
+  url: https://doi.org/10.1057/s41599-019-0279-9
+  note: "Around 15,000 people played a game in which they ran a fake news site. They were better at spotting the tricks afterwards."
+- id: ai-conspiracies
+  icon: "🛸"
+  hook: "Can AI talk you into a conspiracy theory?"
+  theme: Politics and persuasion
+  title: "Large language models can effectively convince people to believe conspiracies"
+  authors: "Costello et al."
+  year: 2026
+  venue: "arXiv preprint"
+  url: https://doi.org/10.48550/arXiv.2601.05050
+  note: "Yes, about as well as it can talk you out of one, although telling it to stick to the facts helped a great deal."
+- id: partisan-animosity
+  icon: "🫱"
+  hook: "Can people learn to dislike their opponents less?"
+  theme: Politics and persuasion
+  title: "Durably reducing partisan animosity through multiple scalable treatments"
+  authors: "Hall et al."
+  year: 2025
+  venue: "Proceedings of the National Academy of Sciences"
+  url: https://doi.org/10.1073/pnas.2424414122
+  note: "Three short treatments over a week made Americans warmer to the other party, and to someone they knew in it, for at least a month."
+- id: political-rigidity
+  icon: "🧱"
+  hook: "Are some political beliefs more rigid than others?"
+  theme: Politics and persuasion
+  title: "Mapping the heterogeneity of political beliefs and rigidity"
+  authors: "Costello, Waldman & Pennycook"
+  year: 2023
+  venue: "PsyArXiv preprint"
+  url: https://doi.org/10.31234/osf.io/jdtp4
+  note: "It depends which kind of belief and which kind of rigidity you mean. This paper tries to map them all."
+- id: lateral-reading
+  icon: "🔎"
+  hook: "How do fact checkers read a website?"
+  theme: Politics and persuasion
+  title: "Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information"
+  authors: "Wineburg & McGrew"
+  year: 2019
+  venue: "Teachers College Record: The Voice of Scholarship in Education"
+  url: https://doi.org/10.1177/016146811912101102
+  note: "They leave it. Instead of studying the page, they open new tabs and see what others say about it, and get better answers faster."
+- id: truth-falsehood
+  icon: "⚔️"
+  hook: "Does the truth beat a good lie?"
+  theme: Politics and persuasion
+  title: "Truth over falsehood: Experimental evidence on what persuades and spreads"
+  authors: "Fay et al."
+  year: 2026
+  venue: "Journal of Personality and Social Psychology"
+  url: https://doi.org/10.1037/pspa0000467
+  note: "In these four experiments it did: messages written to be true were more persuasive, and more likely to be shared."
+- id: reactance
+  icon: "🚫"
+  hook: "Why does \"do not read this\" make you want to read it?"
+  theme: Politics and persuasion
+  title: "A 50-year review of psychological reactance theory: Do not read this article"
+  authors: "Rosenberg & Siegel"
+  year: 2018
+  venue: "Motivation Science"
+  url: https://doi.org/10.1037/mot0000091
+  note: "Reviews 50 years of research on what people do when they feel their freedom is under threat. The title is part of the joke."
+- id: ai-labels
+  icon: "🔖"
+  hook: "Does a \"made by AI\" label make a message less convincing?"
+  theme: Politics and persuasion
+  title: "Labeling messages as AI-generated does not reduce their persuasive effects"
+  authors: "Gallegos et al."
+  year: 2026
+  venue: "PNAS Nexus"
+  url: https://doi.org/10.1093/pnasnexus/pgag008
+  note: "It didn't here. People saw the label, and were persuaded just as much."
+- id: misinformation-overblown
+  icon: "🌊"
+  hook: "Are we worrying too much about AI and fake news?"
+  theme: Politics and persuasion
+  title: "Misinformation reloaded? Fears about the impact of generative AI on misinformation are overblown"
+  authors: "Simon, Altay & Mercier"
+  year: 2023
+  venue: "Harvard Kennedy School Misinformation Review"
+  url: https://doi.org/10.37016/mr-2020-127
+  note: "The authors think so, and take the common fears about quantity, quality and personalisation one at a time."
+- id: inoculation-videos
+  icon: "💉"
+  hook: "Can a short video vaccinate you against fake news?"
+  theme: Politics and persuasion
+  title: "Psychological inoculation improves resilience against misinformation on social media"
+  authors: "Roozenbeek et al."
+  year: 2022
+  venue: "Science Advances"
+  url: https://doi.org/10.1126/sciadv.abo6254
+  note: "Clips showing common tricks of manipulation helped people to spot them, in the lab and in a large test on YouTube."
+- id: media-literacy
+  icon: "🗞️"
+  hook: "Can a few tips help people spot false headlines?"
+  theme: Politics and persuasion
+  title: "A digital media literacy intervention increases discernment between mainstream and false news in the United States and India"
+  authors: "Guess et al."
+  year: 2020
+  venue: "Proceedings of the National Academy of Sciences"
+  url: https://doi.org/10.1073/pnas.1920498117
+  note: "Yes in the US, where some of the effect lasted for weeks, and among well-educated people in India, but not in a rural part of the country."
+- id: accuracy-prompts
+  icon: "✅"
+  hook: "Would you share less nonsense if you stopped to think?"
+  theme: Politics and persuasion
+  title: "Accuracy prompts are a replicable and generalizable approach for reducing the spread of misinformation"
+  authors: "Pennycook & Rand"
+  year: 2022
+  venue: "Nature Communications"
+  url: https://doi.org/10.1038/s41467-022-30073-5
+  note: "A little less. Reminding people to think about accuracy cut their willingness to share false headlines by about 10%."
+- id: who-falls-for-it
+  icon: "🪤"
+  hook: "Who falls for fake news?"
+  theme: Politics and persuasion
+  title: "Susceptibility to online misinformation: A systematic meta-analysis of demographic and psychological factors"
+  authors: "Sultan et al."
+  year: 2024
+  venue: "Proceedings of the National Academy of Sciences"
+  url: https://doi.org/10.1073/pnas.2409329121
+  note: "Pulls together many studies of who can tell true news from false. People were more trusting of news that fitted their politics or felt familiar."
+- id: ai-persuasion
+  icon: "📢"
+  hook: "What makes an AI persuasive?"
+  theme: Politics and persuasion
+  title: "The levers of political persuasion with conversational artificial intelligence"
+  authors: "Hackenburg et al."
+  year: 2025
+  venue: "Science"
+  url: https://doi.org/10.1126/science.aea3884
+  note: "Mostly how it is trained and prompted, more than its size or knowing about you. The most persuasive versions were also less accurate."
+- id: online-safety-act
+  icon: "📜"
+  hook: "Should the law decide what is false online?"
+  theme: Politics and persuasion
+  title: "Tackling online false information in the United Kingdom: The Online Safety Act 2023 and its disconnection from free speech law and theory"
+  authors: "Coe"
+  year: 2023
+  venue: "Journal of Media Law"
+  url: https://doi.org/10.1080/17577632.2024.2316360
+  note: "A critical look at the UK's Online Safety Act 2023, and how it fits with long-standing ideas about free speech."
+- id: false-discovery
+  icon: "🧯"
+  hook: "If you run 100 tests, how many \"discoveries\" are flukes?"
+  theme: Statistics and methods
+  title: "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing"
+  authors: "Benjamini & Hochberg"
+  year: 1995
+  venue: "Journal of the Royal Statistical Society Series B: Statistical Methodology"
+  url: https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+  note: "Introduces the false discovery rate: a way to accept a few false alarms so that you don't miss the real findings."
+- id: p-value-shortcuts
+  icon: "📐"
+  hook: "Does a p-value change what you see in a graph?"
+  theme: Statistics and methods
+  title: "How prior and p-value heuristics are used when interpreting data"
+  authors: "Hermer, Irwin, Roche & Dakin"
+  year: 2023
+  venue: "bioRxiv preprint"
+  url: https://doi.org/10.1101/2023.09.03.556128
+  note: "Biologists looked at graphs with no clear pattern. A p-value, or a prior expectation, made them more likely to see a strong one."
+- id: bayes-maze
+  icon: "🧭"
+  hook: "Where do you start with Bayesian statistics?"
+  theme: Statistics and methods
+  title: "Navigating the Bayes maze: The psychologist's guide to Bayesian statistics, a hands‐on tutorial with R code"
+  authors: "Alter, Too & Cribbie"
+  year: 2025
+  venue: "International Journal of Psychology"
+  url: https://doi.org/10.1002/ijop.13271
+  note: "A friendly guide for psychologists, with a worked example, real data and all the code."
+- id: gpower
+  icon: "🔋"
+  hook: "How many people does your study need?"
+  theme: Statistics and methods
+  title: "G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences"
+  authors: "Faul, Erdfelder, Lang & Buchner"
+  year: 2007
+  venue: "Behavior Research Methods"
+  url: https://doi.org/10.3758/bf03193146
+  note: "The paper behind G*Power, the free program that a great many researchers use to answer that question."
+- id: robust-methods
+  icon: "🏗️"
+  hook: "What do you do when your data break the rules?"
+  theme: Statistics and methods
+  title: "Robust statistical methods and the credibility movement of psychological science"
+  authors: "Sladekova & Field"
+  year: 2025
+  venue: "PeerJ"
+  url: https://doi.org/10.7717/peerj.20043
+  note: "Common fixes leave researchers a lot of room to pick what suits them. The authors suggest sturdier methods, chosen in advance."
+- id: generalizability
+  icon: "🌉"
+  hook: "Do psychology's findings apply outside the lab?"
+  theme: Statistics and methods
+  title: "The generalizability crisis"
+  authors: "Yarkoni"
+  year: 2022
+  venue: "Behavioral and Brain Sciences"
+  url: https://doi.org/10.1017/s0140525x20001685
+  note: "Less often than papers claim, says Yarkoni: sweeping statements in words often have little to do with the statistics underneath."
+- id: good-fit-bad
+  icon: "🧦"
+  hook: "Can a model fit the data too well?"
+  theme: Statistics and methods
+  title: "When a good fit can be bad"
+  authors: "Pitt & Myung"
+  year: 2002
+  venue: "Trends in Cognitive Sciences"
+  url: https://doi.org/10.1016/s1364-6613(02)01964-2
+  note: "Yes. A flexible enough model can fit anything, noise included, so what counts is how well it predicts something new."
+- id: persuasive-fit
+  icon: "👗"
+  hook: "Is a good fit good evidence?"
+  theme: Statistics and methods
+  title: "How persuasive is a good fit? A comment on theory testing"
+  authors: "Roberts & Pashler"
+  year: 2000
+  venue: "Psychological Review"
+  url: https://doi.org/10.1037/0033-295x.107.2.358
+  note: "Not by itself. You also need to know what the theory rules out, and whether the data could have come out any other way."
+- id: factor-analysis
+  icon: "🧺"
+  hook: "How do you sort 50 questions into a few big ideas?"
+  theme: Statistics and methods
+  title: "Best practices in exploratory factor analysis: four recommendations for getting the most from your analysis"
+  authors: "Costello & Osborne"
+  year: 2005
+  venue: "Practical Assessment, Research, and Evaluation"
+  url: https://doi.org/10.7275/jyj1-4868
+  note: "A practical guide to factor analysis, the method behind many questionnaires, and the choices that trip people up."
+- id: horn-parallel
+  icon: "🎯"
+  hook: "How do you know when to stop finding patterns?"
+  theme: Statistics and methods
+  title: "A Rationale and Test for the Number of Factors in Factor Analysis"
+  authors: "Horn"
+  year: 1965
+  venue: "Psychometrika"
+  url: https://doi.org/10.1007/bf02289447
+  note: "Horn's test from 1965: make some random data, and only keep the patterns that beat what chance gives you."
+- id: gelman-rubin
+  icon: "🚶"
+  hook: "When has a simulation run for long enough?"
+  theme: Statistics and methods
+  title: "Inference from Iterative Simulation Using Multiple Sequences"
+  authors: "Gelman & Rubin"
+  year: 1992
+  venue: "Statistical Science"
+  url: https://doi.org/10.1214/ss/1177011136
+  note: "Start several from different places and see if they end up agreeing. Gelman and Rubin's idea is still a standard check."
+- id: online-experiments
+  icon: "🏡"
+  hook: "Can you trust an experiment done on someone's sofa?"
+  theme: Statistics and methods
+  title: "Moving experimental psychology online: How to obtain high quality data when we can’t see our participants"
+  authors: "Rodd"
+  year: 2024
+  venue: "Journal of Memory and Language"
+  url: https://doi.org/10.1016/j.jml.2023.104472
+  note: "Yes, with care. Includes checklists for collecting good data when you can't see who is taking part."
+- id: million-participants
+  icon: "🧑‍🤝‍🧑"
+  hook: "What do a million online volunteers look like?"
+  theme: Statistics and methods
+  title: "What over 1,000,000 participants tell us about online research protocols"
+  authors: "Tomczak et al."
+  year: 2023
+  venue: "Frontiers in Human Neuroscience"
+  url: https://doi.org/10.3389/fnhum.2023.1228365
+  note: "Two companies share their records on half a million online studies: how long they take, how big they are and how many people finish."
+- id: professional-participants
+  icon: "💼"
+  hook: "What if your volunteers have done it all before?"
+  theme: Statistics and methods
+  title: "Nonnaïveté among Amazon Mechanical Turk workers: Consequences and solutions for behavioral researchers"
+  authors: "Chandler, Mueller & Paolacci"
+  year: 2014
+  venue: "Behavior Research Methods"
+  url: https://doi.org/10.3758/s13428-013-0365-7
+  note: "Online workers often take part in many similar studies. The authors show how to spot it, and how to avoid throwing out good data."
+- id: llm-statisticians
+  icon: "🤓"
+  hook: "Would you let AI choose your statistics?"
+  theme: Statistics and methods
+  title: "Are Large Language Models Good Statisticians?"
+  authors: "Zhu et al."
+  year: 2024
+  venue: "Advances in Neural Information Processing Systems 37"
+  url: https://doi.org/10.52202/079017-2005
+  note: "Even the best model tested got about 65% right. Its mistakes were different from people's, which suggests that they could help each other."
+- id: chatgpt-cheating
+  icon: "🫣"
+  hook: "Is using ChatGPT cheating?"
+  theme: Education
+  title: "Is using ChatGPT cheating, plagiarism, both, neither, or forward thinking?"
+  authors: "Anders"
+  year: 2023
+  venue: "Patterns"
+  url: https://doi.org/10.1016/j.patter.2023.100694
+  note: "A short discussion of whether it counts as cheating, plagiarism, both, neither, or simply being ahead of the times."
+- id: end-of-essays
+  icon: "💩"
+  hook: "Has ChatGPT killed the essay?"
+  theme: Education
+  title: "ChatGPT: Bullshit spewer or the end of traditional assessments in higher education?"
+  authors: "Rudolph, Tan & Tan"
+  year: 2023
+  venue: "Journal of Applied Learning & Teaching"
+  url: https://doi.org/10.37074/jalt.2023.6.1.9
+  note: "An early look at what it can and can't do, with advice for students, teachers and universities, most of it about assessment."
+- id: chatgpt-for-good
+  icon: "🏫"
+  hook: "Could AI be good for schools?"
+  theme: Education
+  title: "ChatGPT for good? On opportunities and challenges of large language models for education"
+  authors: "Kasneci et al."
+  year: 2023
+  venue: "Learning and Individual Differences"
+  url: https://doi.org/10.1016/j.lindif.2023.102274
+  note: "It could, if handled with care. Sets out what teachers and pupils stand to gain, and what they need to watch out for."
+- id: stem-mentorship
+  icon: "🤲"
+  hook: "What keeps students in science?"
+  theme: Education
+  title: "Empowering STEM students: A university‐wide mentorship program fostering retention and belonging"
+  authors: "Ravishankar et al."
+  year: 2024
+  venue: "Journal of Cellular Physiology"
+  url: https://doi.org/10.1002/jcp.31348
+  note: "Describes a mentoring programme in San Diego that has reached over 1,350 students, with training and paid research work."
+- id: phd-mentoring
+  icon: "🪴"
+  hook: "What makes a good PhD supervisor?"
+  theme: Education
+  title: "Mentoring practices that predict doctoral student outcomes in a biological sciences cohort"
+  authors: "Debray, Dewald-Wang & Ennis"
+  year: 2024
+  venue: "PLOS ONE"
+  url: https://doi.org/10.1371/journal.pone.0305367
+  note: "Regular one-to-one meetings and kind, useful feedback were linked to students who did well and felt that they belonged."
+- id: micropublications
+  icon: "🔬"
+  hook: "Should undergraduates publish real research?"
+  theme: Education
+  title: "“Important Enough to Show the World”: Using Authentic Research Opportunities and Micropublications to Build Students’ Science Identities"
+  authors: "Rubenstein et al."
+  year: 2024
+  venue: "Journal of Advanced Academics"
+  url: https://doi.org/10.1177/1932202x241238496
+  note: "Eight students at a small university did. They learned how research works, and began to see themselves as scientists."
+- id: science-communication
+  icon: "📻"
+  hook: "Who teaches scientists to explain themselves?"
+  theme: Education
+  title: "A guide to science communication training for doctoral students"
+  authors: "Maher, Gyles, Nestler & Schiller"
+  year: 2024
+  venue: "Nature Neuroscience"
+  url: https://doi.org/10.1038/s41593-024-01646-y
+  note: "Often nobody. This is a guide to adding science communication to a PhD."
+- id: llm-programming-grades
+  icon: "📚"
+  hook: "Do students who lean on AI get lower grades?"
+  theme: Education
+  title: "The Impact of Large Language Models on Programming Education and Student Learning Outcomes"
+  authors: "Jošt, Taneski & Karakatič"
+  year: 2024
+  venue: "Applied Sciences"
+  url: https://doi.org/10.3390/app14104115
+  note: "In a small study of 32 programming students, those who used it most to write and fix code tended to. Using it for explanations mattered less."
+- id: dyslexia-chatbot
+  icon: "🔠"
+  hook: "Can a chatbot help students with dyslexia?"
+  theme: Education
+  title: "AI4LA: An Intelligent Chatbot for Supporting Students with Dyslexia, Based on Generative AI"
+  authors: "D’Urso & Sciarrone"
+  year: 2024
+  venue: "Lecture Notes in Computer Science"
+  url: https://doi.org/10.1007/978-3-031-63028-6_31
+  note: "Describes one built for the job, which turns a conversation into a map of ideas. Students' first impressions were promising."
+- id: students-credibility
+  icon: "🧐"
+  hook: "How do students decide whether to believe ChatGPT?"
+  theme: Education
+  title: "College students' credibility assessments of GenAI‐generated information for academic tasks: An interview study"
+  authors: "Choi et al."
+  year: 2025
+  venue: "Journal of the Association for Information Science and Technology"
+  url: https://doi.org/10.1002/asi.24978
+  note: "Interviews turned up a set of shortcuts, such as asking twice to see if the answer changes, or judging by the tone."
+- id: grad-school-health
+  icon: "🎒"
+  hook: "Is graduate school bad for your mental health?"
+  theme: Education
+  title: "Graduate school confers risk for mental illness and suicide: Evidence from 630,948 U.S. adults"
+  authors: "DeYoung, Dora & Shackman"
+  year: 2024
+  venue: "PsyArXiv preprint"
+  url: https://doi.org/10.31234/osf.io/dksn6
+  note: "Using US data on over 600,000 people, the authors find poorer mental health among graduate students than among others like them."
+- id: student-depression
+  icon: "🌧️"
+  hook: "How common is depression at university?"
+  theme: Education
+  title: "A systematic review of studies of depression prevalence in university students"
+  authors: "Ibrahim, Kelly, Adams & Glazebrook"
+  year: 2013
+  venue: "Journal of Psychiatric Research"
+  url: https://doi.org/10.1016/j.jpsychires.2012.11.015
+  note: "Across 24 studies the average was about 31%, well above the general population, though the estimates varied enormously."
+- id: civic-reasoning
+  icon: "🕵️"
+  hook: "Can schools teach you to check what you read online?"
+  theme: Education
+  title: "Civic Online Reasoning Across the Curriculum: Developing and Testing the Efficacy of Digital Literacy Lessons"
+  authors: "McGrew & Breakstone"
+  year: 2023
+  venue: "AERA Open"
+  url: https://doi.org/10.1177/23328584231176451
+  note: "Pupils had lessons on judging real web pages, built into their normal subjects. They got better at telling which to trust."
+- id: critical-thinking-ai
+  icon: "🧑‍🎓"
+  hook: "Does AI make us think less?"
+  theme: Education
+  title: "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers"
+  authors: "Lee et al."
+  year: 2025
+  venue: "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems"
+  url: https://doi.org/10.1145/3706598.3713778
+  note: "People who trusted it more said they thought less critically. Those with more faith in their own skills said they thought harder."
+- id: teachers-confused
+  icon: "🤷"
+  hook: "Does anyone know the rules on AI at university?"
+  theme: Education
+  title: "\"The teachers are confused as well\": A Multiple-Stakeholder Ethics Discussion on Large Language Models in Computing Education"
+  authors: "Zhou et al."
+  year: 2024
+  venue: "arXiv preprint"
+  url: https://doi.org/10.48550/arXiv.2401.12453
+  note: "Students and teachers both asked for clearer guidance. \"The teachers are confused as well\", as the title puts it."
+- id: teenage-brain
+  icon: "🎧"
+  hook: "Why do teenagers care so much what others think?"
+  theme: Growing up
+  title: "The Teenage Brain: Sensitivity to Social Evaluation"
+  authors: "Somerville"
+  year: 2013
+  venue: "Current Directions in Psychological Science"
+  url: https://doi.org/10.1177/0963721413476512
+  note: "Reviews how the developing brain responds to being judged, and why it all feels so intense at that age."
+- id: children-lying
+  icon: "🍪"
+  hook: "When do children get good at lying?"
+  theme: Growing up
+  title: "Lying in the elementary school years: Verbal deception and its relation to second-order belief understanding"
+  authors: "Talwar, Gordon & Lee"
+  year: 2007
+  venue: "Developmental Psychology"
+  url: https://doi.org/10.1037/0012-1649.43.3.804
+  note: "Children were told not to peek, and most of those who did denied it. Older ones were better at keeping their story straight."
+- id: wrong-beliefs
+  icon: "📭"
+  hook: "When does a child realise that you can be wrong?"
+  theme: Growing up
+  title: "Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception"
+  authors: "Wimmer"
+  year: 1983
+  venue: "Cognition"
+  url: https://doi.org/10.1016/0010-0277(83)90004-5
+  note: "The 1983 study behind the famous false-belief test. The ability to see that someone else is mistaken appears at about four to six."
+- id: false-belief-meta
+  icon: "🔢"
+  hook: "Do children everywhere learn to read minds at the same age?"
+  theme: Growing up
+  title: "Meta-Analysis of Theory-of-Mind Development: The Truth about False Belief"
+  authors: "Wellman, Cross & Watson"
+  year: 2001
+  venue: "Child Development"
+  url: https://doi.org/10.1111/1467-8624.00304
+  note: "Combines many studies from different countries, and finds the same pattern: a real change in understanding before children start school."
+- id: childhood-friends
+  icon: "🛝"
+  hook: "What are friends for when you're small?"
+  theme: Growing up
+  title: "The Company They Keep: Friendships and Their Developmental Significance"
+  authors: "Hartup"
+  year: 1996
+  venue: "Child Development"
+  url: https://doi.org/10.2307/1131681
+  note: "Quite a lot, but it isn't enough to ask whether a child has friends. It matters who they are, and how good the friendship is."
+- id: autism-theory-of-mind
+  icon: "🎎"
+  hook: "Do autistic children picture other people's thoughts differently?"
+  theme: Growing up
+  title: "Does the autistic child have a “theory of mind” ?"
+  authors: "Baron-Cohen, Leslie & Frith"
+  year: 1985
+  venue: "Cognition"
+  url: https://doi.org/10.1016/0010-0277(85)90022-8
+  note: "The influential 1985 study, done with dolls, that started the \"theory of mind\" account of autism. It has been debated ever since."
+- id: unpopular-children
+  icon: "🍂"
+  hook: "Do children without friends struggle later in life?"
+  theme: Growing up
+  title: "Peer relations and later personal adjustment: Are low-accepted children at risk?"
+  authors: "Parker & Asher"
+  year: 1987
+  venue: "Psychological Bulletin"
+  url: https://doi.org/10.1037/0033-2909.102.3.357
+  note: "This 1987 review finds that they are at more risk, most clearly of leaving school early and getting into trouble with the law."
+- id: social-risk
+  icon: "🛹"
+  hook: "Are teenagers really reckless?"
+  theme: Growing up
+  title: "Avoiding Social Risk in Adolescence"
+  authors: "Blakemore"
+  year: 2018
+  venue: "Current Directions in Psychological Science"
+  url: https://doi.org/10.1177/0963721417738144
+  note: "Perhaps not. For a teenager, being left out can be the bigger risk, so going along with friends makes a kind of sense."
+- id: sensitive-period
+  icon: "🌱"
+  hook: "Is there a window for learning how people work?"
+  theme: Growing up
+  title: "Is Adolescence a Sensitive Period for Sociocultural Processing?"
+  authors: "Blakemore & Mills"
+  year: 2014
+  venue: "Annual Review of Psychology"
+  url: https://doi.org/10.1146/annurev-psych-010213-115202
+  note: "Suggests that the teenage years may be one, as the parts of the brain used for understanding others are still being reshaped."
+- id: self-concept
+  icon: "🪆"
+  hook: "How do teenagers work out who they are?"
+  theme: Growing up
+  title: "A Neurocognitive Model of Self-Concept Development in Adolescence"
+  authors: "Crone, Green, van de Groep & van der Cruijsen"
+  year: 2022
+  venue: "Annual Review of Developmental Psychology"
+  url: https://doi.org/10.1146/annurev-devpsych-120920-023842
+  note: "By comparing themselves with others, and by learning to see themselves from outside. This review ties both to the changing brain."
+- id: empathy-relationships
+  icon: "👨‍👧"
+  hook: "Do kind teenagers have better friendships?"
+  theme: Growing up
+  title: "Linking Parent–Child and Peer Relationship Quality to Empathy in Adolescence: A Multilevel Meta-Analysis"
+  authors: "Boele et al."
+  year: 2019
+  venue: "Journal of Youth and Adolescence"
+  url: https://doi.org/10.1007/s10964-019-00993-5
+  note: "Across many studies, teenagers with more empathy also got on better with their parents and friends."
+- id: mind-reading-kindness
+  icon: "🧁"
+  hook: "Are children who understand others kinder?"
+  theme: Growing up
+  title: "Theory of mind and prosocial behavior in childhood: A meta-analytic review"
+  authors: "Imuta et al."
+  year: 2016
+  venue: "Developmental Psychology"
+  url: https://doi.org/10.1037/dev0000140
+  note: "Slightly. Those who are better at working out thoughts and feelings are a bit more likely to help, share and comfort."
+- id: adolescent-reward
+  icon: "🍭"
+  hook: "Does approval feel better when you're a teenager?"
+  theme: Growing up
+  title: "Is there heightened sensitivity to social reward in adolescence?"
+  authors: "Foulkes & Blakemore"
+  year: 2016
+  venue: "Current Opinion in Neurobiology"
+  url: https://doi.org/10.1016/j.conb.2016.06.016
+  note: "Maybe, but rejection may feel worse as well. The authors suggest that teenagers are more sensitive to everything social."
+- id: chatroom-contagion
+  icon: "🖱️"
+  hook: "Would you copy the cool kids in a chat room?"
+  theme: Growing up
+  title: "Peer Contagion of Aggression and Health Risk Behavior Among Adolescent Males: An Experimental Investigation of Effects on Public Conduct and Private Attitudes"
+  authors: "Cohen & Prinstein"
+  year: 2006
+  venue: "Child Development"
+  url: https://doi.org/10.1111/j.1467-8624.2006.00913.x
+  note: "Teenage boys joined a chat room with invented classmates. They went along with aggressive views more when the others seemed popular."
+- id: teen-smoking
+  icon: "🚭"
+  hook: "Why do some teenagers say no to a cigarette?"
+  theme: Growing up
+  title: "Moderators of Peer Social Influence in Adolescent Smoking"
+  authors: "stacy et al."
+  year: 1992
+  venue: "Personality and Social Psychology Bulletin"
+  url: https://doi.org/10.1177/0146167292182007
+  note: "Having friends who smoke matters less for those who feel confident that they can refuse."
+- id: heuristics
+  icon: "✂️"
+  hook: "Can knowing less help you choose better?"
+  theme: Decisions
+  title: "Heuristic Decision Making"
+  authors: "Gigerenzer & Gaissmaier"
+  year: 2011
+  venue: "Annual Review of Psychology"
+  url: https://doi.org/10.1146/annurev-psych-120709-145346
+  note: "Sometimes. Simple rules that ignore part of the information can beat complicated ones, especially when the future is hard to predict."
+- id: fast-and-frugal
+  icon: "🏎️"
+  hook: "Is one good reason enough?"
+  theme: Decisions
+  title: "Reasoning the fast and frugal way: Models of bounded rationality"
+  authors: "Gigerenzer & Goldstein"
+  year: 1996
+  venue: "Psychological Review"
+  url: https://doi.org/10.1037/0033-295x.103.4.650
+  note: "In a computer contest, a rule that decides on a single good reason matched or beat methods that weigh up everything."
+- id: time-experience
+  icon: "⏳"
+  hook: "Why does waiting feel longer for impatient people?"
+  theme: Decisions
+  title: "How the Experience of Time Shapes Decision-Making"
+  authors: "Wittmann & Paulus"
+  year: 2016
+  venue: "Studies in Neuroscience, Psychology and Behavioral Economics"
+  url: https://doi.org/10.1007/978-3-642-35923-1_8
+  note: "People who live in the moment pay more attention to time passing. The wait feels longer, so a quick reward looks better."
+- id: suspend-judgement
+  icon: "🙉"
+  hook: "Should you make up your mind before asking for advice?"
+  theme: Decisions
+  title: "Exploiting the Wisdom of Others to Make Better Decisions: Suspending Judgment Reduces Egocentrism and Increases Accuracy"
+  authors: "Yaniv & Choshen‐Hillel"
+  year: 2012
+  venue: "Journal of Behavioral Decision Making"
+  url: https://doi.org/10.1002/bdm.740
+  note: "Better not to. People who heard others' opinions before forming their own made more accurate guesses, and felt less sure of them."
+- id: curiosity-urge
+  icon: "🍿"
+  hook: "Why do we click on things we don't really care about?"
+  theme: Decisions
+  title: "Urges now, interests later: On the factors and dynamics of epistemic curiosity"
+  authors: "Dan, Leshkowitz, Livnat & Hassin"
+  year: 2025
+  venue: "Cognition"
+  url: https://doi.org/10.1016/j.cognition.2025.106107
+  note: "Separates a quick itch to know from a lasting interest. In the moment the itch tends to win, above all with sensational topics."
+- id: rigid-planning
+  icon: "🧊"
+  hook: "Why do we get stuck in one way of seeing a problem?"
+  theme: Decisions
+  title: "Rational Simplification and Rigidity in Human Planning"
+  authors: "Ho, Cohen & Griffiths"
+  year: 2023
+  venue: "Psychological Science"
+  url: https://doi.org/10.1177/09567976231200547
+  note: "Because switching to another takes effort. People simplify a problem, then stick with their version even when a better one exists."
+- id: planning-depth
+  icon: "🔲"
+  hook: "Do experts really think further ahead?"
+  theme: Decisions
+  title: "Expertise increases planning depth in human gameplay"
+  authors: "van Opheusden et al."
+  year: 2023
+  venue: "Nature"
+  url: https://doi.org/10.1038/s41586-023-06124-2
+  note: "Yes. In a simple board game, played in the lab and by large numbers of people on their phones, better players planned more steps ahead."
+- id: reminders
+  icon: "🔔"
+  hook: "Is a bad memory good for getting things done?"
+  theme: Decisions
+  title: "Metacognition guides intention offloading and fulfillment of real-world plans"
+  authors: "Scott & Gilbert"
+  year: 2024
+  venue: "Journal of Experimental Psychology: Applied"
+  url: https://doi.org/10.1037/xap0000515
+  note: "It can be. People who trusted their memory less set more reminders, and so were more likely to do what they had planned."
+- id: breaking-tasks
+  icon: "🪓"
+  hook: "How do people break a big job into small ones?"
+  theme: Decisions
+  title: "Humans decompose tasks by trading off utility and computational cost"
+  authors: "Correa et al."
+  year: 2023
+  venue: "PLOS Computational Biology"
+  url: https://doi.org/10.1371/journal.pcbi.1011087
+  note: "In ways that save mental effort. People split a route at the places that most paths run through."
+- id: exploration
+  icon: "🥾"
+  hook: "How do we choose what to explore?"
+  theme: Decisions
+  title: "On the computational principles underlying human exploration"
+  authors: "Fox, Dan & Loewenstein"
+  year: 2023
+  venue: "PsyArXiv preprint"
+  url: https://doi.org/10.31234/osf.io/s96b2
+  note: "By looking for what we know least about, and thinking ahead to what else it could lead to."
+- id: cost-of-thinking
+  icon: "💸"
+  hook: "How much would you want to be paid to think?"
+  theme: Decisions
+  title: "Wagers for work: Decomposing the costs of cognitive effort"
+  authors: "Master, Curtis & Dayan"
+  year: 2024
+  venue: "PLOS Computational Biology"
+  url: https://doi.org/10.1371/journal.pcbi.1012060
+  note: "People named their price for mental tasks. Taking in new information and shutting out distractions cost the most."
+- id: deadlines
+  icon: "🏁"
+  hook: "Do deadlines really motivate us?"
+  theme: Decisions
+  title: "Neural and computational mechanisms of effort under the pressure of a deadline"
+  authors: "Pisauro, Pollicino, Fisher & Apps"
+  year: 2026
+  venue: "Nature Communications"
+  url: https://doi.org/10.1038/s41467-026-75987-6
+  note: "Yes. As a deadline got closer, people went from avoiding effort to seeking it out. The study also shows where the brain tracks the pressure."
+- id: decision-speed
+  icon: "⏱️"
+  hook: "Can you tell how generous someone is by how fast they decide?"
+  theme: Decisions
+  title: "Humans can infer social preferences from decision speed alone"
+  authors: "Bavard, Stuchlý, Konovalov & Gluth"
+  year: 2024
+  venue: "PLOS Biology"
+  url: https://doi.org/10.1371/journal.pbio.3002686
+  note: "To a degree. Watching only how long someone took to choose, people could still work out how much they cared about others."
+- id: social-control
+  icon: "🎳"
+  hook: "Do we plan ahead when dealing with people?"
+  theme: Decisions
+  title: "Humans use forward thinking to exploit social controllability"
+  authors: "Na et al."
+  year: 2021
+  venue: "eLife"
+  url: https://doi.org/10.7554/elife.64983
+  note: "Yes. When what you do now changes what others offer next, people think several moves ahead to make the most of it."
+- id: averaging-advice
+  icon: "🥣"
+  hook: "You think 10, your friend thinks 20. What should you say?"
+  theme: Decisions
+  title: "Strategies for revising judgment: How (and how well) people use others’ opinions"
+  authors: "Soll & Larrick"
+  year: 2009
+  venue: "Journal of Experimental Psychology: Learning, Memory, and Cognition"
+  url: https://doi.org/10.1037/a0015145
+  note: "Usually 15. Averaging beats picking a side in most cases, yet most people pick a side."
+- id: more-code
+  icon: "🧑‍💻"
+  hook: "Do you understand code that AI wrote for you?"
+  theme: Computing
+  title: "More Code, Less Understanding? On the Impact of AI Assistants on Developers’ Productivity and Code Ownership"
+  authors: "Martin-Lopez et al."
+  year: 2026
+  venue: "IEEE Transactions on Software Engineering"
+  url: https://doi.org/10.1109/tse.2026.3679627
+  note: "Less well. With AI, developers got through more than twice as much of the task, but were worse at answering questions about it."
+- id: scientists-software
+  icon: "💾"
+  hook: "Who writes the software that science runs on?"
+  theme: Computing
+  title: "How do scientists develop scientific software? An external replication"
+  authors: "Pinto, Wiese & Dias"
+  year: 2018
+  venue: "2018 IEEE 25th International Conference on Software Analysis, Evolution and Reengineering (SANER)"
+  url: https://doi.org/10.1109/saner.2018.8330263
+  note: "Mostly scientists working alone, who taught themselves to code. They are held up as much by interruptions as by bugs."
+- id: ai-code-share
+  icon: "🗃️"
+  hook: "How much of the world's code is written by AI?"
+  theme: Computing
+  title: "Who is using AI to code? Global diffusion and impact of generative AI"
+  authors: "Daniotti, Wachs, Feng & Neffke"
+  year: 2026
+  venue: "Science"
+  url: https://doi.org/10.1126/science.adz9311
+  note: "About 29% of new Python functions in the US, on this estimate. Experienced developers gained from it, and beginners did not."
+- id: stack-overflow
+  icon: "🥞"
+  hook: "Would you spot a wrong answer from ChatGPT?"
+  theme: Computing
+  title: "Is Stack Overflow Obsolete? An Empirical Study of the Characteristics of ChatGPT Answers to Stack Overflow Questions"
+  authors: "Kabir, Udo-Imeh, Kou & Zhang"
+  year: 2024
+  venue: "Proceedings of the CHI Conference on Human Factors in Computing Systems"
+  url: https://doi.org/10.1145/3613904.3642596
+  note: "About half of its answers to 517 programming questions had mistakes. People still preferred them a third of the time, and often missed the errors."
+- id: llm-bugs
+  icon: "🐛"
+  hook: "What kind of bugs does AI write?"
+  theme: Computing
+  title: "Bugs in large language models generated code: an empirical study"
+  authors: "Tambon et al."
+  year: 2025
+  venue: "Empirical Software Engineering"
+  url: https://doi.org/10.1007/s10664-025-10614-4
+  note: "Sorts them into types, from silly mistakes to calling things that don't exist, and checks the list with people who use these tools."
+- id: code-comments
+  icon: "🖊️"
+  hook: "Can AI explain code better than its author?"
+  theme: Computing
+  title: "On the Quality of AI-Generated Source Code Comments: A Comprehensive Evaluation"
+  authors: "Guelman, Leal, Xavier & Valente"
+  year: 2026
+  venue: "Proceedings of the 1st International Workshop on AI for Software Quality Evaluation - Judgment, Metrics, Benchmarks, and Beyond"
+  url: https://doi.org/10.1145/3786175.3788344
+  note: "Often as well, and sometimes better: experts rated 59% of its comments as equal to the originals, and 28% as an improvement."
+- id: chatgpt-debugging
+  icon: "🪲"
+  hook: "Can ChatGPT fix your bugs?"
+  theme: Computing
+  title: "Use Chat GPT to Solve Programming Bugs"
+  authors: "Surameery & Shakor"
+  year: 2023
+  venue: "International Journal of Information technology and Computer Engineering"
+  url: https://doi.org/10.55529/ijitc.31.17.22
+  note: "It can help to find and explain them, says this early paper, but as one tool in the box and with its answers checked."
+- id: lstm
+  icon: "🧵"
+  hook: "How do you give a machine a longer memory?"
+  theme: Computing
+  title: "Long Short-Term Memory"
+  authors: "Hochreiter & Schmidhuber"
+  year: 1997
+  venue: "Neural Computation"
+  url: https://doi.org/10.1162/neco.1997.9.8.1735
+  note: "Introduces the LSTM: small gates that learn what to keep and what to let go. It was behind years of speech and language technology."
+- id: vanishing-gradients
+  icon: "🫗"
+  hook: "Why did early neural networks forget so quickly?"
+  theme: Computing
+  title: "Learning long-term dependencies with gradient descent is difficult"
+  authors: "Bengio, Simard & Frasconi"
+  year: 1994
+  venue: "IEEE Transactions on Neural Networks"
+  url: https://doi.org/10.1109/72.279181
+  note: "Shows why learning gets harder the longer the gap between a cause and its effect, and why no simple fix will do."
+- id: attention
+  icon: "🔦"
+  hook: "How does a translator know which word to look at?"
+  theme: Computing
+  title: "Neural Machine Translation by Jointly Learning to Align and Translate"
+  authors: "Bahdanau, Cho & Bengio"
+  year: 2014
+  venue: "arXiv preprint"
+  url: https://doi.org/10.48550/arXiv.1409.0473
+  note: "Lets a translation program look back at the parts of a sentence that matter for each word. The idea grew into today's language models."
+- id: deep-learning
+  icon: "🧅"
+  hook: "What is deep learning?"
+  theme: Computing
+  title: "Deep learning"
+  authors: "LeCun, Bengio & Hinton"
+  year: 2015
+  venue: "Nature"
+  url: https://doi.org/10.1038/nature14539
+  note: "A readable overview by three of its pioneers: many simple layers, each turning the last one's output into something more useful."
+- id: autoencoders
+  icon: "🗜️"
+  hook: "How do you squeeze a picture into 30 numbers?"
+  theme: Computing
+  title: "Reducing the Dimensionality of Data with Neural Networks"
+  authors: "Hinton & Salakhutdinov"
+  year: 2006
+  venue: "Science"
+  url: https://doi.org/10.1126/science.1127647
+  note: "Trains a network to shrink data to almost nothing and rebuild it, and does so better than the standard method."
+- id: scaling-laws
+  icon: "🐘"
+  hook: "Does making an AI bigger make it better?"
+  theme: Computing
+  title: "Scaling Laws for Neural Language Models"
+  authors: "Kaplan et al."
+  year: 2020
+  venue: "arXiv preprint"
+  url: https://doi.org/10.48550/arXiv.2001.08361
+  note: "Yes, and in a surprisingly smooth way. The authors found simple rules linking size, data and computing power to performance."
+- id: human-preferences
+  icon: "🤸"
+  hook: "How do you teach a machine something you can't put into words?"
+  theme: Computing
+  title: "Deep reinforcement learning from human preferences"
+  authors: "Christiano et al."
+  year: 2017
+  venue: "arXiv preprint"
+  url: https://doi.org/10.48550/arXiv.1706.03741
+  note: "Show people two short clips and ask which is better. About an hour of answers was enough to teach it new tricks."
+- id: code-style
+  icon: "🐍"
+  hook: "Has AI changed the way people write code?"
+  theme: Computing
+  title: "code-transformed: The Influence of Large Language Models on Code"
+  authors: "Xu et al."
+  year: 2026
+  venue: "Findings of the Association for Computational Linguistics: EACL 2026"
+  url: https://doi.org/10.18653/v1/2026.findings-eacl.290
+  note: "It looks like it. Across 20,000 projects linked to research papers, naming habits have drifted towards the ones AI prefers."

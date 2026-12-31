@@ -24,9 +24,9 @@ test.describe('tv menu (desktop)', () => {
     await page.goto('/?tv=1');
     await ready(page);
     expect(await state(page)).toEqual({ beat: 'tv', highlighted: 0, moving: false });
-    // The menu is drawn on the screen and lists the five channels.
+    // The menu is drawn on the screen and lists the six channels.
     expect(await page.evaluate(() => window.__room!.menu?.())).toEqual(
-      expect.objectContaining({ header: 'AAMIR SOHAIL · CH 01–05', on: true }),
+      expect.objectContaining({ header: 'AAMIR SOHAIL · CH 01–06', on: true }),
     );
   });
 

@@ -78,3 +78,15 @@ Excited to announce that [something](https://example.org) happened!
   image: my_photo.png
   caption: "At the [conference](https://example.org) (Jun 2026)"
 ```
+
+**Miscellaneous channel.** Articles are in `src/content/reading.yml` and books in `src/content/books.yml`; copy an
+existing entry. A book also needs its cover: `python3 tools/misc/make_cover.py <id> cover.jpg` writes the cover and the
+spine, and prints the `ink` and `ratio` for its entry.
+
+Ice cream and ping pong photos are grouped by country, each stop with a map. Never commit the original: this makes the
+two sizes the page needs, drops the photo's hidden GPS data from both, and prints the date and place for an entry in
+`src/content/photos.yml` (the fields are explained at the top of that file):
+
+```sh
+python3 tools/misc/make_photo.py rome-gelato photo.jpg
+```

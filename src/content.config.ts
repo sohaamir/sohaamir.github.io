@@ -65,4 +65,54 @@ const about = defineCollection({
   schema: z.object({ title: z.string() }),
 });
 
-export const collections = { blog, news, journey, profile, about };
+// The miscellaneous pages. Books and articles keep their file order.
+const books = defineCollection({
+  loader: file('src/content/books.yml'),
+  schema: z.object({
+    title: z.string(),
+    subtitle: z.string().optional(),
+    author: z.string(),
+    year: z.string(), // first publication; text, because of "c. 1321"
+    pages: z.number(), // a typical edition; sets the spine's thickness
+    genre: z.string(),
+    blurb: z.string(),
+    spine: z.string().optional(), // shorter title for the spine
+    spineAuthor: z.string().optional(), // defaults to the author's last name
+    ink: z.string(), // text colour on the spine
+    ratio: z.number(), // cover width / height
+  }),
+});
+
+const reading = defineCollection({
+  loader: file('src/content/reading.yml'),
+  schema: z.object({
+    icon: z.string(),
+    hook: z.string(), // the question on the front of the card
+    theme: z.string(),
+    title: z.string(),
+    authors: z.string(),
+    year: z.number(),
+    venue: z.string(),
+    url: z.url(),
+    note: z.string(),
+  }),
+});
+
+// Ice cream and ping pong photos, shown by country with a map.
+const photos = defineCollection({
+  loader: file('src/content/photos.yml'),
+  schema: z.object({
+    kind: z.enum(['ice-cream', 'ping-pong']),
+    image: z.string(), // filename in public/assets/img/photos/, with a small copy of the same name in thumbs/
+    date: z.coerce.date(),
+    place: z.string(),
+    lat: z.number().min(-90).max(90),
+    lon: z.number().min(-180).max(180),
+    spot: z.string().optional(), // the shop or venue
+    url: z.url({ protocol: /^https$/ }).optional(), // its website, or the best page about it
+    rating: z.number().min(0.5).max(5).multipleOf(0.5).optional(), // out of five, halves allowed
+    note: z.string().optional(),
+  }),
+});
+
+export const collections = { blog, news, journey, profile, about, books, reading, photos };

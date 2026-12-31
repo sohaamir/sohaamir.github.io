@@ -1,5 +1,5 @@
 export interface Channel {
-  num: 1 | 2 | 3 | 4 | 5;
+  num: 1 | 2 | 3 | 4 | 5 | 6;
   slug: string;
   label: string;
   /** Fixed one-line summary, shown in the TV menu's preview panel. */
@@ -22,6 +22,7 @@ export const CHANNELS: readonly Channel[] = [
   make(3, 'cv', 'view and download my cv'),
   make(4, 'journey', 'my scientific journey in pictures'),
   make(5, 'blog', 'tutorials, life updates and more!'),
+  make(6, 'miscellaneous', 'books, ice cream, ping pong and more!'),
 ];
 
 export function channelByKey(key: string): Channel | undefined {

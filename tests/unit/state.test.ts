@@ -37,8 +37,8 @@ describe('room state machine', () => {
     expect(r.state).toEqual(at('tv', 1, true));
   });
   it('arrows wrap', () => {
-    expect(reduce(at('tv', 4), key('ArrowDown')).state.highlighted).toBe(0);
-    expect(reduce(at('tv', 0), key('ArrowUp')).state.highlighted).toBe(4);
+    expect(reduce(at('tv', 5), key('ArrowDown')).state.highlighted).toBe(0);
+    expect(reduce(at('tv', 0), key('ArrowUp')).state.highlighted).toBe(5);
     expect(reduce(at('tv', 2), key('ArrowDown')).effects).toEqual([]);
   });
   it('tv + Enter dives to highlighted', () => {
@@ -52,7 +52,7 @@ describe('room state machine', () => {
     expect(r.effects).toEqual([{ type: 'dive', path: '/cv/' }]);
   });
   it('out-of-range channel is ignored', () => {
-    for (const index of [-1, 5, undefined]) {
+    for (const index of [-1, 6, undefined]) {
       const s = at('tv');
       expect(reduce(s, { type: 'select', target: 'channel', index })).toEqual({ state: s, effects: [] });
     }

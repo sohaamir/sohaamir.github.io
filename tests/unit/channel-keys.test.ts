@@ -9,6 +9,7 @@ describe('channelKeyAction', () => {
     expect(channelKeyAction({ ...base, key: '1' })).toEqual({ type: 'go', path: '/about/' });
     expect(channelKeyAction({ ...base, key: '4' })).toEqual({ type: 'go', path: '/journey/' });
     expect(channelKeyAction({ ...base, key: '5' })).toEqual({ type: 'go', path: '/blog/' });
+    expect(channelKeyAction({ ...base, key: '6' })).toEqual({ type: 'go', path: '/miscellaneous/' });
   });
   it('maps Escape and 0 to menu', () => {
     expect(channelKeyAction({ ...base, key: 'Escape' })).toEqual({ type: 'menu' });
@@ -25,6 +26,6 @@ describe('channelKeyAction', () => {
   });
   it('ignores other keys', () => {
     expect(channelKeyAction({ ...base, key: 'x' })).toBeNull();
-    expect(channelKeyAction({ ...base, key: '6' })).toBeNull();
+    expect(channelKeyAction({ ...base, key: '7' })).toBeNull();
   });
 });

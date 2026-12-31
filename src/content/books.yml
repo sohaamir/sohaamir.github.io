@@ -1,0 +1,227 @@
+# The bookshelf (/miscellaneous/bookshelf/), in shelf order. `year` is first publication; `pages` sets the spine's
+# thickness; `spine` is a shorter title for the spine. The cover and the spine's cloth are <id>.webp and <id>.spine.webp
+# in the books image folder, made by tools/misc/make_cover.py, which also prints `ink` (spine text) and `ratio` (shape).
+- id: godel-escher-bach
+  title: "Gödel, Escher, Bach"
+  subtitle: "An Eternal Golden Braid"
+  author: "Douglas R. Hofstadter"
+  year: "1979"
+  pages: 777
+  genre: "Mind and mathematics"
+  blurb: "Weaves together a logician, an artist and a composer to ask how meaning, and perhaps a self, can arise from systems of simple rules that refer back to themselves. Playful dialogues between Achilles and the Tortoise sit between the chapters."
+  ink: "#fdf6e6"
+  ratio: 0.656
+- id: sense-of-style
+  title: "The Sense of Style"
+  subtitle: "The Thinking Person's Guide to Writing in the 21st Century"
+  author: "Steven Pinker"
+  year: "2014"
+  pages: 368
+  genre: "Writing"
+  blurb: "A style guide built on linguistics and cognitive science. It explains why so much writing is hard to follow, above all because writers forget what their readers do not know, and which grammar rules are worth keeping."
+  ink: "#1d1a17"
+  ratio: 0.648
+- id: the-minds-i
+  title: "The Mind's I"
+  subtitle: "Fantasies and Reflections on Self and Soul"
+  author: "Douglas R. Hofstadter and Daniel C. Dennett"
+  spineAuthor: "Hofstadter & Dennett"
+  year: "1981"
+  pages: 501
+  genre: "Philosophy of mind"
+  blurb: "An anthology of stories and essays on consciousness and the self, from writers including Borges, Turing and Searle. The two editors follow each piece with their own reflections."
+  ink: "#1d1a17"
+  ratio: 0.641
+- id: seven-habits
+  title: "The 7 Habits of Highly Effective People"
+  spine: "The 7 Habits"
+  subtitle: "Restoring the Character Ethic"
+  author: "Stephen R. Covey"
+  year: "1989"
+  pages: 374
+  genre: "Self-development"
+  blurb: "Argues that lasting effectiveness comes from character rather than technique, and sets out seven habits that move a person from dependence, through independence, to working well with others."
+  ink: "#1d1a17"
+  ratio: 0.644
+- id: crime-and-punishment
+  title: "Crime and Punishment"
+  author: "Fyodor Dostoevsky"
+  year: "1866"
+  pages: 551
+  genre: "Fiction"
+  blurb: "Raskolnikov, a poor former student in St Petersburg, persuades himself that he has the right to murder a pawnbroker. The novel follows what the act does to his mind, and the people who draw him towards confession."
+  ink: "#1d1a17"
+  ratio: 0.637
+- id: inferno
+  title: "Inferno"
+  subtitle: "The first part of the Divine Comedy"
+  author: "Dante Alighieri"
+  spineAuthor: "Dante"
+  year: "c. 1321"
+  pages: 307
+  genre: "Poetry"
+  blurb: "Lost in a dark wood, Dante is led by the poet Virgil down through the nine circles of Hell, where each sin meets a punishment that mirrors it. The first of the poem's three parts."
+  ink: "#1d1a17"
+  ratio: 0.651
+- id: zen-motorcycle
+  title: "Zen and the Art of Motorcycle Maintenance"
+  spine: "Zen & the Art of Motorcycle Maintenance"
+  subtitle: "An Inquiry into Values"
+  author: "Robert M. Pirsig"
+  year: "1974"
+  pages: 421
+  genre: "Philosophy"
+  blurb: "A father and son ride across the American Northwest while the narrator works through what \"quality\" means, how reason and feeling came apart, and the ghost of the person he used to be."
+  ink: "#1d1a17"
+  ratio: 0.591
+- id: gulag-archipelago
+  title: "The Gulag Archipelago"
+  subtitle: "An Experiment in Literary Investigation"
+  author: "Aleksandr Solzhenitsyn"
+  year: "1973"
+  pages: 660
+  genre: "History"
+  blurb: "A history of the Soviet forced-labour camps, built from Solzhenitsyn's own imprisonment and the accounts of more than two hundred other prisoners. It was written in secret and first published in Paris."
+  ink: "#1d1a17"
+  ratio: 0.587
+- id: nineteen-eighty-four
+  title: "1984"
+  author: "George Orwell"
+  year: "1949"
+  pages: 314
+  genre: "Fiction"
+  blurb: "Winston Smith rewrites the past for a Party that watches everyone and controls even the language people think in. Then he starts a diary, and falls in love."
+  ink: "#f8dc96"
+  ratio: 0.609
+- id: dragons-of-eden
+  title: "The Dragons of Eden"
+  subtitle: "Speculations on the Evolution of Human Intelligence"
+  author: "Carl Sagan"
+  year: "1977"
+  pages: 271
+  genre: "Science"
+  blurb: "Sagan's speculative tour of how the human brain came to be, taking in evolution, dreams, myth and other animals' minds. It won the Pulitzer Prize for General Non-Fiction in 1978."
+  ink: "#fff6e0"
+  ratio: 0.585
+- id: madame-bovary
+  title: "Madame Bovary"
+  author: "Gustave Flaubert"
+  year: "1857"
+  pages: 351
+  genre: "Fiction"
+  blurb: "Emma Bovary, married to a dull country doctor, looks for the passion she has read about in novels through affairs and debt. Flaubert was tried for obscenity over it, and acquitted."
+  ink: "#fdf6e6"
+  ratio: 0.653
+- id: thinking-fast-and-slow
+  title: "Thinking, Fast and Slow"
+  author: "Daniel Kahneman"
+  year: "2011"
+  pages: 499
+  genre: "Psychology"
+  blurb: "Kahneman's account of a life's work on judgement, much of it with Amos Tversky. Quick, intuitive thinking and slow, effortful thinking divide the labour between them, and the quick kind leads us astray in predictable ways."
+  ink: "#1d1a17"
+  ratio: 0.647
+- id: sapiens
+  title: "Sapiens"
+  subtitle: "A Brief History of Humankind"
+  author: "Yuval Noah Harari"
+  year: "2011"
+  pages: 456
+  genre: "History"
+  blurb: "How one unremarkable ape came to run the planet. Harari's answer is shared stories: money, nations, religions and laws let very large numbers of strangers cooperate."
+  ink: "#b8391c"
+  ratio: 0.653
+- id: to-kill-a-mockingbird
+  title: "To Kill a Mockingbird"
+  author: "Harper Lee"
+  year: "1960"
+  pages: 320
+  genre: "Fiction"
+  blurb: "In 1930s Alabama, Scout Finch watches her father, Atticus, defend a Black man falsely accused of rape, and learns what her town is and is not willing to see. It won the Pulitzer Prize for Fiction in 1961."
+  ink: "#fdf6e6"
+  ratio: 0.643
+- id: farther-reaches
+  title: "The Farther Reaches of Human Nature"
+  author: "Abraham H. Maslow"
+  year: "1971"
+  pages: 415
+  genre: "Psychology"
+  blurb: "Essays published after Maslow's death on what people can be at their best: self-actualisation, creativity, peak experiences and the values that lie beyond the self."
+  ink: "#fdf6e6"
+  ratio: 0.595
+- id: leader-in-you
+  title: "The Leader in You"
+  subtitle: "How to Win Friends, Influence People, and Succeed in a Changing World"
+  author: "Dale Carnegie & Associates"
+  spineAuthor: "Dale Carnegie"
+  year: "1993"
+  pages: 245
+  genre: "Self-development"
+  blurb: "Carnegie's principles on listening, motivating and earning trust, applied to leadership at work. It was written by Stuart R. Levine and Michael A. Crom for the organisation Carnegie founded, decades after his death."
+  ink: "#1d1a17"
+  ratio: 0.609
+- id: origin-of-intelligence
+  title: "The Origin of Intelligence in the Child"
+  spine: "The Origin of Intelligence in the Child"
+  author: "Jean Piaget"
+  year: "1936"
+  pages: 419
+  genre: "Psychology"
+  blurb: "From close observation of his own three children, Piaget describes how thinking grows out of a baby's reflexes and actions over the first two years of life. The English translation followed in the early 1950s."
+  ink: "#1d1a17"
+  ratio: 0.609
+- id: road-less-travelled
+  title: "The Road Less Travelled"
+  author: "M. Scott Peck"
+  year: "1978"
+  pages: 316
+  genre: "Psychology"
+  blurb: "It opens with \"Life is difficult\". Peck, a psychiatrist, argues that facing problems with discipline, and understanding love as work rather than feeling, is how people grow."
+  ink: "#1d1a17"
+  ratio: 0.614
+- id: history-western-philosophy
+  title: "History of Western Philosophy"
+  spine: "History of Western Philosophy"
+  author: "Bertrand Russell"
+  year: "1945"
+  pages: 895
+  genre: "Philosophy"
+  blurb: "From the pre-Socratics to Russell's own time in one volume, with each thinker set in the politics of their age. It is witty, opinionated and not always fair to its subjects."
+  ink: "#fdf6e6"
+  ratio: 0.632
+- id: bonfire-of-the-vanities
+  title: "The Bonfire of the Vanities"
+  author: "Tom Wolfe"
+  year: "1987"
+  pages: 690
+  genre: "Fiction"
+  blurb: "Sherman McCoy, a Wall Street bond trader, takes a wrong turn into the Bronx, and the hit-and-run that follows feeds the ambitions of lawyers, journalists and politicians. A satire of 1980s New York."
+  ink: "#fdf6e6"
+  ratio: 0.660
+- id: anna-karenina
+  title: "Anna Karenina"
+  author: "Leo Tolstoy"
+  year: "1878"
+  pages: 796
+  genre: "Fiction"
+  blurb: "Anna leaves her husband and place in society for Count Vronsky, while the landowner Levin searches for love, honest work and faith. Two stories, set side by side, about how to live."
+  ink: "#1d1a17"
+  ratio: 0.645
+- id: adventure-of-self-discovery
+  title: "The Adventure of Self-Discovery"
+  author: "Stanislav Grof"
+  year: "1988"
+  pages: 321
+  genre: "Psychology"
+  blurb: "A psychiatrist known for his early research on LSD maps the experiences people report in non-ordinary states of consciousness, and sets out the breathing technique he developed to reach them without drugs."
+  ink: "#1d1a17"
+  ratio: 0.661
+- id: universe-in-a-nutshell
+  title: "The Universe in a Nutshell"
+  author: "Stephen Hawking"
+  year: "2001"
+  pages: 224
+  genre: "Science"
+  blurb: "The heavily illustrated follow-up to A Brief History of Time, covering relativity, time travel, black holes and the search for a single theory that ties them together."
+  ink: "#ecc862"
+  ratio: 0.757

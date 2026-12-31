@@ -65,4 +65,22 @@ const about = defineCollection({
   schema: z.object({ title: z.string() }),
 });
 
-export const collections = { blog, news, journey, profile, about };
+// The miscellaneous pages. Books and articles keep their file order.
+const books = defineCollection({
+  loader: file('src/content/books.yml'),
+  schema: z.object({
+    title: z.string(),
+    subtitle: z.string().optional(),
+    author: z.string(),
+    year: z.string(), // first publication; text, because of "c. 1321"
+    pages: z.number(), // a typical edition; sets the spine's thickness
+    genre: z.string(),
+    blurb: z.string(),
+    spine: z.string().optional(), // shorter title for the spine
+    spineAuthor: z.string().optional(), // defaults to the author's last name
+    ink: z.string(), // text colour on the spine
+    ratio: z.number(), // cover width / height
+  }),
+});
+
+export const collections = { blog, news, journey, profile, about, books };

@@ -78,3 +78,6 @@ Excited to announce that [something](https://example.org) happened!
   image: my_photo.png
   caption: "At the [conference](https://example.org) (Jun 2026)"
 ```
+
+**Miscellaneous channel.** Books are in `src/content/books.yml`; copy an existing entry. A book also needs its cover: `python3 tools/misc/make_cover.py <id> cover.jpg` writes the cover and the
+spine, and prints the `ink` and `ratio` for its entry.

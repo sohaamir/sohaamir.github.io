@@ -1,0 +1,167 @@
+---
+import Channel from '../../layouts/Channel.astro';
+import MiscNav from '../../components/MiscNav.astro';
+import { shelfBooks } from '../../lib/books';
+import { miscSection } from '../../lib/misc';
+import '../../styles/books.css';
+
+const section = miscSection('bookshelf');
+const books = await shelfBooks();
+---
+
+<Channel channel="miscellaneous" title="bookshelf · Aamir Sohail" heading={section.label} sub={section.blurb}>
+	<MiscNav current={section.slug} />
+	<div class="case">
+		<div class="view" role="group" aria-label="Show the books by">
+			<button type="button" data-view="covers" aria-pressed="true">Covers</button>
+			<button type="button" data-view="spines" aria-pressed="false">Spines</button>
+		</div>
+		<div class="bookcase">
+			<ul class="shelf covers">
+				{books.map((b) => (
+					<li>
+						<button type="button" class="spine" style={b.vars} data-book={b.id} aria-haspopup="dialog" aria-label={`${b.title}, by ${b.author}`}>
+							<span class="t">{b.spine}</span>
+							<span class="a">{b.spineAuthor}</span>
+							<img src={b.cover} alt="" loading="lazy" decoding="async" />
+						</button>
+						<template>
+							<div class="stage" style={b.vars}>
+								<div class="book">
+									<div class="spine side" aria-hidden="true"><span class="t">{b.spine}</span><span class="a">{b.spineAuthor}</span></div>
+									<img class="cover" src={b.cover} alt={`Cover of ${b.title}`} />
+								</div>
+							</div>
+							<div class="about">
+								<p class="genre">{b.genre}</p>
+								<h2 id="book-title">{b.title}</h2>
+								{b.subtitle && <p class="subtitle">{b.subtitle}</p>}
+								<p class="facts">{b.author} ({b.year})</p>
+								<p>{b.blurb}</p>
+							</div>
+						</template>
+					</li>
+				))}
+			</ul>
+		</div>
+		<p class="credit">Cover images are mostly from <a href="https://openlibrary.org/">Open Library</a>, the <a href="https://archive.org/">Internet Archive</a> and booksellers.</p>
+	</div>
+
+	<dialog slot="after" class="open-book" aria-labelledby="book-title">
+		<div class="spread"></div>
+		<div class="controls">
+			<button type="button" class="prev">← previous</button>
+			<button type="button" class="close">put it back</button>
+			<button type="button" class="next">next →</button>
+		</div>
+	</dialog>
+</Channel>
+
+<script>
+	// Clicking a spine takes the book off the shelf: it turns from spine to front cover, next to its details.
+	const dialog = document.querySelector<HTMLDialogElement>('dialog.open-book')!;
+	const spread = dialog.querySelector<HTMLElement>('.spread')!;
+	const shelf = document.querySelector<HTMLElement>('.shelf')!;
+	const spines = [...shelf.querySelectorAll<HTMLButtonElement>('.spine')];
+	let at = 0;
+	const show = (i: number) => {
+		spines[at].classList.remove('out');
+		at = (i + spines.length) % spines.length;
+		spines[at].classList.add('out');
+		spread.replaceChildren(spines[at].parentElement!.querySelector('template')!.content.cloneNode(true));
+	};
+	spines.forEach((s, i) => {
+		s.addEventListener('click', () => {
+			show(i);
+			dialog.showModal();
+		});
+		// Fetch the cover as the pointer arrives, so it is there when the book turns.
+		s.addEventListener('pointerenter', () => (new Image().src = s.querySelector('img')!.src), { once: true });
+	});
+	dialog.querySelector('.prev')!.addEventListener('click', () => show(at - 1));
+	dialog.querySelector('.next')!.addEventListener('click', () => show(at + 1));
+	dialog.querySelector('.close')!.addEventListener('click', () => dialog.close());
+	dialog.addEventListener('click', (e) => {
+		if (e.target === dialog) dialog.close(); // click on the backdrop
+	});
+	dialog.addEventListener('close', () => {
+		spines[at].classList.remove('out');
+		spines[at].focus();
+	});
+	// While a book is open its keys are its own: arrows step, Esc closes (not the channel's Esc → TV menu).
+	dialog.addEventListener('keydown', (e) => {
+		e.stopPropagation();
+		if (e.key === 'ArrowLeft') show(at - 1);
+		else if (e.key === 'ArrowRight') show(at + 1);
+	});
+
+	const views = [...document.querySelectorAll<HTMLButtonElement>('.view button')];
+	for (const v of views) {
+		v.addEventListener('click', () => {
+			for (const o of views) o.setAttribute('aria-pressed', String(o === v));
+			shelf.classList.toggle('covers', v.dataset.view === 'covers');
+		});
+	}
+</script>
+
+<style>
+	.case { max-width: 56rem; margin: 0 auto; }
+	.view { display: flex; width: max-content; margin: 0 0 1rem auto; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; }
+	.view button { padding: 0.35rem 1.1rem; border: 0; background: var(--paper); color: var(--ink-soft); font: inherit; font-size: 1rem; cursor: pointer; }
+	.view button[aria-pressed='true'] { background: var(--nav); color: #fff; }
+	.view button:focus-visible { outline-offset: -3px; border-radius: 999px; }
+	.credit { margin: 1rem 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+
+	.shelf .spine { cursor: pointer; transition: transform 0.2s ease; }
+	.shelf .spine:hover, .shelf .spine:focus-visible { transform: translateY(-12px); }
+	.shelf .spine:focus-visible { outline: 3px solid #ffd23f; outline-offset: 1px; }
+	.shelf .spine.out { visibility: hidden; }
+	.shelf .spine img { display: none; }
+
+	/* Covers: the same books turned to face the room. */
+	.shelf.covers { --row: 250px; column-gap: 14px; justify-content: space-evenly; }
+	.covers .spine { width: calc(196px * var(--r)); height: 196px; padding: 0; border-radius: 1px 3px 3px 1px; overflow: hidden; box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5); }
+	.covers .spine img { display: block; width: 100%; height: 100%; object-fit: cover; }
+	.covers .spine span { display: none; }
+
+	.open-book { width: min(94vw, 58rem); max-height: 94vh; padding: 2rem; border: 0; border-radius: 12px; background: var(--paper); color: var(--ink); }
+	.open-book::backdrop { background: rgba(20, 12, 6, 0.78); }
+	.controls { display: flex; justify-content: space-between; gap: 0.5rem; margin-top: 1.5rem; }
+	.controls button { padding: 0.4rem 0.9rem; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--ink-soft); font: inherit; font-size: 1rem; white-space: nowrap; cursor: pointer; }
+	.controls button:hover { color: var(--accent); border-color: var(--accent); }
+	@media (max-width: 700px) {
+		.open-book { padding: 1.25rem; }
+		.controls button { padding: 0.35rem 0.7rem; font-size: 0.92rem; }
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.shelf .spine { transition: none; }
+	}
+</style>
+
+<!-- Global: the open book is cloned out of a <template>; every rule is scoped under the dialog. -->
+<style is:global>
+	.open-book .spread { display: grid; grid-template-columns: 19rem 1fr; gap: 2.5rem; align-items: center; }
+	.open-book .stage { --ch: 372px; --cw: calc(var(--ch) * var(--r)); display: grid; place-items: center; height: 410px; perspective: 1300px; }
+	.open-book .book { position: relative; width: var(--cw); height: var(--ch); transform-style: preserve-3d; transform: rotateY(18deg); animation: take-out 0.9s cubic-bezier(0.25, 0.7, 0.3, 1) both; }
+	@keyframes take-out {
+		from { transform: translateY(30px) scale(0.8) rotateY(90deg); }
+		30% { transform: scale(0.95) rotateY(90deg); }
+		to { transform: rotateY(18deg); }
+	}
+	.open-book .cover { position: absolute; inset: 0; width: 100%; max-width: none; height: 100%; object-fit: cover; transform: translateZ(calc(var(--w) / 2)); border-radius: 1px 4px 4px 1px; box-shadow: 6px 8px 16px rgba(0, 0, 0, 0.28); }
+	.open-book .side { position: absolute; top: 0; left: calc(50% - var(--w) / 2); height: 100%; border-radius: 0; transform: rotateY(-90deg) translateZ(calc(var(--cw) / 2)); }
+
+	.open-book .about h2 { margin: 0; padding: 0; border: 0; font-size: 1.9rem; line-height: 1.15; font-weight: 600; }
+	.open-book .about p { margin: 0.9rem 0 0; }
+	.open-book .about .genre { margin: 0 0 0.4rem; color: var(--accent); font-size: 0.95rem; font-weight: 600; }
+	.open-book .about .subtitle { margin-top: 0.35rem; font-style: italic; color: var(--ink-soft); line-height: 1.35; }
+	.open-book .about .facts { color: var(--ink-soft); }
+
+	@media (max-width: 700px) {
+		.open-book .spread { grid-template-columns: 1fr; gap: 1rem; }
+		.open-book .stage { --ch: 260px; height: 290px; }
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.open-book .book { animation: none; }
+	}
+</style>

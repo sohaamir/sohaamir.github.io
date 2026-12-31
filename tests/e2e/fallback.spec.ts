@@ -14,7 +14,7 @@ test.describe('no WebGL', () => {
     await page.goto('/');
     const nav = page.getByRole('navigation', { name: 'Channels' });
     await expect(nav).toBeVisible();
-    await expect(nav.getByRole('link')).toHaveCount(5);
+    await expect(nav.getByRole('link')).toHaveCount(6);
     await expect(page.locator('#room')).toBeHidden();
     await expect(page.getByTestId('room-still')).toBeVisible();
     expect(errors).toEqual([]);
@@ -91,10 +91,10 @@ test.describe('reduced motion', () => {
   });
 });
 
-test('/ has a Channels nav with 5 links (WebGL page)', async ({ page }) => {
+test('/ has a Channels nav with 6 links (WebGL page)', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('nav[aria-label="Channels"]')).toHaveCount(1);
-  await expect(page.locator('nav[aria-label="Channels"] a')).toHaveCount(5);
+  await expect(page.locator('nav[aria-label="Channels"] a')).toHaveCount(6);
 });
 
 test('prompt and skip link are keyboard-focusable', async ({ page }) => {

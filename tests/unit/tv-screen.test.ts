@@ -5,11 +5,11 @@ import type { RoomState } from '../../src/scene/state';
 const s = (highlighted: number): RoomState => ({ beat: 'tv', highlighted, moving: false });
 
 describe('menuModel', () => {
-  it('has the header and the five channels in order, ▶ on the highlighted row', () => {
+  it('has the header and the six channels in order, ▶ on the highlighted row', () => {
     const m = menuModel(s(1));
-    expect(m.header).toBe('AAMIR SOHAIL · CH 01–05');
+    expect(m.header).toBe('AAMIR SOHAIL · CH 01–06');
     expect(MENU_HEADER).toBe(m.header);
-    expect(m.rows).toEqual(['  1 about', '▶ 2 research', '  3 cv', '  4 journey', '  5 blog']);
+    expect(m.rows).toEqual(['  1 about', '▶ 2 research', '  3 cv', '  4 journey', '  5 blog', '  6 miscellaneous']);
     expect(m.highlighted).toBe(1);
   });
 
@@ -53,12 +53,12 @@ describe('rowAt', () => {
   const uvAt = (px: number, py: number) => ({ x: px / width, y: 1 - py / height });
 
   it('maps a point in each row band to its index', () => {
-    for (let i = 0; i < 5; i++) expect(rowAt(uvAt((left + right) / 2, top + rowHeight * (i + 0.5)))).toBe(i);
+    for (let i = 0; i < 6; i++) expect(rowAt(uvAt((left + right) / 2, top + rowHeight * (i + 0.5)))).toBe(i);
   });
 
   it('is null outside the list (header, preview panel)', () => {
     expect(rowAt(uvAt((left + right) / 2, top / 2))).toBeNull();
     expect(rowAt(uvAt(right + 10, top + rowHeight))).toBeNull();
-    expect(rowAt(uvAt((left + right) / 2, top + rowHeight * 5 + 1))).toBeNull();
+    expect(rowAt(uvAt((left + right) / 2, top + rowHeight * 6 + 1))).toBeNull();
   });
 });

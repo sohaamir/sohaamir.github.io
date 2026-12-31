@@ -1,0 +1,24 @@
+---
+import { MISC_SECTIONS } from '../lib/misc';
+import { withBase } from '../lib/url';
+
+/** The strip at the top of each miscellaneous page: back to the index, and across to the other sections. */
+interface Props {
+	current: string;
+}
+const { current } = Astro.props;
+---
+
+<nav class="misc-nav" aria-label="Miscellaneous sections">
+	<a href={withBase('/miscellaneous/')}>← all</a>
+	{MISC_SECTIONS.map((s) => (
+		<a href={withBase(s.path)} aria-current={s.slug === current ? 'page' : undefined}><span aria-hidden="true">{s.icon}</span> {s.label}</a>
+	))}
+</nav>
+
+<style>
+	.misc-nav { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 2rem; font-size: 1rem; }
+	.misc-nav a { padding: 0.25rem 0.8rem; border: 1px solid var(--rule); border-radius: 999px; color: var(--ink-soft); }
+	.misc-nav a:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+	.misc-nav a[aria-current='page'] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-dark); font-weight: 600; }
+</style>

@@ -3,9 +3,9 @@ import { CHANNELS, channelByKey } from '../../src/lib/channels';
 import { joinBase, withBase } from '../../src/lib/url';
 
 describe('channels', () => {
-  it('lists the five channels in order', () => {
-    expect(CHANNELS.map((c) => `${c.num} ${c.label}`)).toEqual(['1 about', '2 research', '3 cv', '4 journey', '5 blog']);
-    expect(CHANNELS.map((c) => c.path)).toEqual(['/about/', '/research/', '/cv/', '/journey/', '/blog/']);
+  it('lists the six channels in order', () => {
+    expect(CHANNELS.map((c) => `${c.num} ${c.label}`)).toEqual(['1 about', '2 research', '3 cv', '4 journey', '5 blog', '6 miscellaneous']);
+    expect(CHANNELS.map((c) => c.path)).toEqual(['/about/', '/research/', '/cv/', '/journey/', '/blog/', '/miscellaneous/']);
   });
 
   it('gives every channel its fixed summary', () => {
@@ -15,13 +15,14 @@ describe('channels', () => {
       'view and download my cv',
       'my scientific journey in pictures',
       'tutorials, life updates and more!',
+      'books, ice cream, ping pong and more!',
     ]);
   });
 
-  it('maps keys 1-5 and rejects everything else', () => {
+  it('maps keys 1-6 and rejects everything else', () => {
     expect(channelByKey('3')?.slug).toBe('cv');
     expect(channelByKey('5')?.slug).toBe('blog');
-    expect(channelByKey('6')).toBeUndefined();
+    expect(channelByKey('6')?.slug).toBe('miscellaneous');
     expect(channelByKey('0')).toBeUndefined();
     expect(channelByKey('7')).toBeUndefined();
     expect(channelByKey('a')).toBeUndefined();

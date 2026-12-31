@@ -26,7 +26,7 @@ export type TvScreen = {
 };
 
 /** Canvas size and the channel list's box, in canvas pixels (also used for picking rows). */
-export const ROW_LAYOUT = { width: 1024, height: 576, top: 134, rowHeight: 46, left: 150, right: 874 } as const;
+export const ROW_LAYOUT = { width: 1024, height: 576, top: 134, rowHeight: 40, left: 150, right: 874 } as const;
 /** The programme-info box under the rows. */
 const INFO = { top: 378, bottom: 478, pad: 22 } as const;
 /** Bold, rounded-ish sans like an early-2000s satellite guide. */
@@ -100,7 +100,7 @@ const roundRect = (ctx: CanvasRenderingContext2D, x: number, y: number, w: numbe
 
 type Icon = (ctx: CanvasRenderingContext2D, cx: number, cy: number) => void;
 
-/** One outlined pictogram per channel (about, research, cv, journey, blog), centred on cx, cy. */
+/** One outlined pictogram per channel (about, research, cv, journey, blog, miscellaneous), centred on cx, cy. */
 const ICONS: Record<string, Icon> = {
   about: (ctx, cx, cy) => {
     ctx.beginPath();
@@ -167,6 +167,18 @@ const ICONS: Record<string, Icon> = {
     ctx.lineTo(cx + 24, cy + 20);
     ctx.stroke();
   },
+  miscellaneous: (ctx, cx, cy) => {
+    // An ice cream cone.
+    ctx.beginPath();
+    ctx.arc(cx, cy - 7, 13, Math.PI, 0);
+    ctx.lineTo(cx + 15, cy - 2);
+    ctx.lineTo(cx - 15, cy - 2);
+    ctx.closePath();
+    ctx.moveTo(cx - 12, cy - 2);
+    ctx.lineTo(cx, cy + 22);
+    ctx.lineTo(cx + 12, cy - 2);
+    ctx.stroke();
+  },
 };
 
 /** Header: the wordmark, then one tab per channel with its icon; the highlighted channel's tab is lit. */
@@ -196,7 +208,7 @@ function drawHeader(ctx: CanvasRenderingContext2D, highlighted: number): void {
     const label = c.label.toUpperCase();
     let size = 20;
     do ctx.font = `italic 800 ${size}px ${FONT}`;
-    while (ctx.measureText(label).width > tabW - 14 && --size > 12);
+    while (ctx.measureText(label).width > tabW - 14 && --size > 10);
     ctx.fillText(label, cx, 90);
   });
   ctx.textAlign = 'left';

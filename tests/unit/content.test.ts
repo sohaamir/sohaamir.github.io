@@ -65,6 +65,24 @@ describe('content migration', () => {
     }
   });
 
+  it('lists 23 books and at least five articles per theme, with unique ids', () => {
+    const ids = (f: string) => [...read(join(content, f)).matchAll(/^- id: (\S+)$/gm)].map((m) => m[1]);
+    expect(ids('books.yml')).toHaveLength(23);
+    for (const f of ['books.yml', 'reading.yml']) expect(new Set(ids(f)).size, f).toBe(ids(f).length);
+    const themes = [...read(join(content, 'reading.yml')).matchAll(/^  theme: (.+)$/gm)].map((m) => m[1]);
+    expect(new Set(themes).size).toBeGreaterThanOrEqual(6); // the page deals one card from each of six
+    for (const t of new Set(themes)) expect(themes.filter((x) => x === t).length, t).toBeGreaterThanOrEqual(5);
+    const urls = [...read(join(content, 'reading.yml')).matchAll(/^  url: (.+)$/gm)].map((m) => m[1].toLowerCase());
+    expect(new Set(urls).size).toBe(ids('reading.yml').length);
+    for (const u of urls) expect(u).toMatch(/^https:\/\/doi\.org\/10\./);
+  });
+
+  it('has a cover and a spine for every book, and both sizes of every ice cream and ping pong photo', () => {
+    const books = [...read(join(content, 'books.yml')).matchAll(/^- id: (\S+)$/gm)].flatMap((m) => [`books/${m[1]}.webp`, `books/${m[1]}.spine.webp`]);
+    const photos = [...read(join(content, 'photos.yml')).matchAll(/^  image: (\S+)$/gm)].flatMap((m) => [`photos/${m[1]}`, `photos/thumbs/${m[1]}`]);
+    for (const f of [...books, ...photos]) expect(existsSync(join(pub, 'assets/img', f)), f).toBe(true);
+  });
+
   it('leaves no al-folio liquid tags in src/content/', () => {
     for (const f of walk(content)) {
       const text = read(f);

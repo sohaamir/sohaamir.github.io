@@ -7,7 +7,10 @@ const CHANNELS = [
   ['cv', 3],
   ['journey', 4],
   ['blog', 5],
+  ['miscellaneous', 6],
 ] as const;
+
+const MISC = ['bookshelf', 'ice-cream', 'ping-pong', 'reading-list'] as const;
 
 for (const [slug, num] of CHANNELS) {
   test(`channel /${slug}/ renders with badge and h1`, async ({ page }) => {
@@ -70,6 +73,58 @@ test('journey images follow journey.yml order, oldest first', async ({ page }) =
   expect(srcs.at(-1)).toBe('christmas_market.jpeg');
 });
 
+test('miscellaneous links to its sections', async ({ page }) => {
+  await page.goto('/miscellaneous/');
+  for (const s of MISC) await expect(page.locator(`main a[href="/miscellaneous/${s}/"]`)).toBeVisible();
+});
+
+test('a book opens from its spine with its details, steps, and goes back on Esc', async ({ page }) => {
+  await page.goto('/miscellaneous/bookshelf/');
+  await expect(page.locator('.spine')).toHaveCount(23);
+  await page.getByRole('button', { name: /^1984,/ }).click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog.getByRole('heading')).toHaveText('1984');
+  await expect(dialog).toContainText('George Orwell (1949)');
+  await page.keyboard.press('ArrowRight');
+  await expect(dialog.getByRole('heading')).toHaveText('The Dragons of Eden');
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+  await expect(page).toHaveURL(/\/bookshelf\/$/);
+});
+
+test('the bookshelf shows covers and can turn its books to show their spines', async ({ page }) => {
+  await page.goto('/miscellaneous/bookshelf/');
+  const cover = page.locator('.spine img').first();
+  await expect(cover).toBeVisible();
+  await expect.poll(() => cover.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(50);
+  await page.getByRole('button', { name: 'Spines', exact: true }).click();
+  await expect(cover).toBeHidden();
+  await expect(page.locator('.spine .t').first()).toBeVisible();
+});
+
+test('reading list deals six subjects at a time, flips, deals new ones and filters', async ({ page }) => {
+  await page.goto('/miscellaneous/reading-list/');
+  await expect(page.locator('.intro')).toContainText('in my Zotero library');
+  const dealt = page.locator('.hand li:visible');
+  await expect(dealt).toHaveCount(6);
+  const hooks = async () => new Set(await dealt.locator('.hook').allTextContents());
+  expect(new Set(await dealt.locator('.theme').allTextContents()).size).toBe(6);
+  await dealt.first().locator('.front').click();
+  await expect(dealt.first().getByRole('link')).toBeFocused();
+  await expect(dealt.first().getByRole('link')).toHaveAttribute('href', /^https:\/\/doi\.org\//);
+  const before = await hooks();
+  await page.getByRole('button', { name: 'Deal again' }).click();
+  await expect(dealt).toHaveCount(6);
+  for (const h of await hooks()) expect(before.has(h)).toBe(false);
+  await page.getByRole('button', { name: 'History', exact: true }).click();
+  expect(new Set(await dealt.locator('.theme').allTextContents())).toEqual(new Set(['History']));
+  const total = await page.locator('.hand li').count();
+  expect(total).toBeGreaterThan(100);
+  await expect(page.locator('.intro')).toContainText(`${total} articles`);
+  await page.getByRole('button', { name: `All ${total}`, exact: true }).click();
+  await expect(dealt).toHaveCount(total);
+});
+
 test('404 page offers the channels', async ({ page }) => {
   const res = await page.goto('/nope/');
   expect(res?.status()).toBe(404);
@@ -80,6 +135,7 @@ test.describe('viewport sweep', () => {
   test.use({ viewport: { width: 390, height: 844 } });
   const paths = [
     ...CHANNELS.map(([s]) => `/${s}/`),
+    ...MISC.map((s) => `/miscellaneous/${s}/`),
   ];
   for (const path of paths) {
     test(`no horizontal overflow at 390px on ${path}`, async ({ page }) => {
@@ -90,7 +146,7 @@ test.describe('viewport sweep', () => {
   }
 });
 
-test('sitemap.xml lists the four channels; robots.txt points at it', async ({ request }) => {
+test('sitemap.xml lists the channels; robots.txt points at it', async ({ request }) => {
   const xml = await (await request.get('/sitemap.xml')).text();
   for (const [slug] of CHANNELS) expect(xml).toContain(`<loc>https://sohamir.org/${slug}/</loc>`);
   expect(xml).not.toContain('404');

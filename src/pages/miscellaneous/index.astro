@@ -1,0 +1,111 @@
+---
+import Channel from '../../layouts/Channel.astro';
+import { shelfBooks } from '../../lib/books';
+import { MISC_SECTIONS } from '../../lib/misc';
+import { readingList } from '../../lib/reading';
+import { withBase } from '../../lib/url';
+import '../../styles/books.css';
+
+// Each section gets a large panel previewing its page; the whole panel is the link.
+const books = await shelfBooks();
+const { articles } = await readingList();
+const fan = ['music-surgery', 'drug-gang', 'goats', 'turing', 'corvids'].map((id) => articles.find((a) => a.id === id)!);
+const snaps: Record<string, string[]> = {
+	'ice-cream': ['rome-fatamorgana-1', 'venice-gallonetto-2', 'amalfi-savoia'],
+	'ping-pong': ['dolomites-troier-1', 'hallstatt-lake-1', 'stratford-birthplace-1'],
+};
+---
+
+<Channel channel="miscellaneous" title="miscellaneous · Aamir Sohail">
+	<ul class="sections">
+		{MISC_SECTIONS.map((s) => (
+			<li class={s.slug}>
+				<a href={withBase(s.path)}>
+					<div class="preview" aria-hidden="true">
+						{s.slug === 'bookshelf' && (
+							<div class="bookcase">
+								<ul class="shelf">
+									{books.map((b) => (
+										<li><span class="spine" style={b.vars}><span class="t">{b.spine}</span><span class="a">{b.spineAuthor}</span></span></li>
+									))}
+								</ul>
+							</div>
+						)}
+						{snaps[s.slug] && (
+							<div class="snaps">
+								{snaps[s.slug].map((id) => <img src={withBase(`/assets/img/photos/thumbs/${id}.webp`)} alt="" width="240" height="240" />)}
+							</div>
+						)}
+						{s.slug === 'reading-list' && (
+							<div class="felt">
+								{fan.map((a) => (
+									<div class="mini" style={`--c:${a.color}`}><span>{a.icon}</span><b>{a.hook}</b></div>
+								))}
+							</div>
+						)}
+					</div>
+					<div class="caption">
+						<h2>{s.label}</h2>
+						<p>{s.blurb}</p>
+					</div>
+				</a>
+			</li>
+		))}
+	</ul>
+</Channel>
+
+<style>
+	.sections { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: 1fr 1fr; }
+	.sections > .bookshelf, .sections > .reading-list { grid-column: 1 / -1; }
+	.sections > li > a { display: block; height: 100%; border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; color: var(--ink); background: var(--paper); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+	.sections > li > a:hover { text-decoration: none; transform: translateY(-4px); box-shadow: 0 14px 30px rgba(29, 31, 36, 0.18); }
+	.sections > li > a:focus-visible { outline: 3px solid var(--accent); border-radius: 14px; }
+	.caption { padding: 1.1rem 1.4rem 1.3rem; }
+	.caption h2 { margin: 0; padding: 0; border: 0; font-size: 1.55rem; font-weight: 600; line-height: 1.2; }
+	.caption p { margin: 0.25rem 0 0; color: var(--ink-soft); line-height: 1.4; }
+
+	/* Bookshelf: one shelf of the real thing, running off both ends. */
+	.preview .bookcase { padding: 14px 0; border-radius: 0; box-shadow: none; }
+	.preview .shelf { --row: 296px; height: var(--row); overflow: hidden; justify-content: center; }
+	.preview .spine { transition: transform 0.25s ease; }
+	a:hover .shelf li:nth-child(5n + 2) .spine { transform: translateY(-10px); }
+
+	/* Ice cream and ping pong: three prints dropped on a table. */
+	.snaps, .felt { position: relative; height: 19rem; overflow: hidden; }
+	.snaps { display: flex; justify-content: center; align-items: center; }
+	.ice-cream .snaps { background: linear-gradient(160deg, #ffe3d3, #f7b9c4); }
+	.ping-pong .snaps { background: linear-gradient(90deg, transparent calc(50% - 2px), #fff 0, #fff calc(50% + 2px), transparent 0), #1f5fae; }
+	.snaps img { flex: none; width: 11rem; height: 11rem; margin: 0 -0.8rem; border: 7px solid #fff; border-bottom-width: 22px; box-sizing: content-box; box-shadow: 0 8px 20px rgba(20, 20, 40, 0.35); transition: transform 0.25s ease; }
+	.snaps img:nth-child(1) { transform: rotate(-8deg) translateY(10px); }
+	.snaps img:nth-child(2) { z-index: 1; }
+	.snaps img:nth-child(3) { transform: rotate(7deg) translateY(12px); }
+	a:hover .snaps img:nth-child(1) { transform: rotate(-12deg) translate(-12px, 12px); }
+	a:hover .snaps img:nth-child(3) { transform: rotate(11deg) translate(12px, 14px); }
+
+	/* Reading list: a fanned hand of cards. */
+	.felt { display: flex; justify-content: center; align-items: center; background: radial-gradient(ellipse at 50% 20%, #2c6a5c, #1d4446 85%); }
+	.mini { flex: none; display: flex; flex-direction: column; width: 10.5rem; height: 14.5rem; margin: 0 0.4rem; padding: 1rem; border: 5px solid #fffdf8; border-radius: 12px; background: linear-gradient(160deg, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0.18)), var(--c); color: #fff; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35); transition: transform 0.25s ease; }
+	.mini span { margin: auto 0; font-size: 4rem; line-height: 1; }
+	.mini b { font-size: 1.06rem; line-height: 1.18; font-weight: 600; }
+	.mini { transform: rotate(calc(var(--n) * 6deg)) translateY(calc(var(--n) * var(--n) * 6px - 8px)); }
+	.mini:nth-child(1) { --n: -2; }
+	.mini:nth-child(2) { --n: -1; }
+	.mini:nth-child(3) { --n: 0; z-index: 1; }
+	.mini:nth-child(4) { --n: 1; }
+	.mini:nth-child(5) { --n: 2; }
+	a:hover .mini { transform: rotate(calc(var(--n) * 8deg)) translate(calc(var(--n) * 10px), calc(var(--n) * var(--n) * 7px - 8px)); }
+
+	@media (max-width: 800px) {
+		.sections { grid-template-columns: 1fr; }
+		.preview .shelf { justify-content: flex-start; }
+		.snaps { height: 15rem; }
+		.snaps img { width: 7rem; height: 7rem; margin: 0 -0.5rem; }
+		.mini:first-child, .mini:last-child { display: none; }
+		.mini { width: 6.6rem; height: 11.5rem; margin: 0 0.1rem; padding: 0.7rem; }
+		.mini span { font-size: 3rem; }
+		.mini b { font-size: 0.86rem; }
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.sections a, .mini, .snaps img, .preview .spine { transition: none; }
+	}
+</style>

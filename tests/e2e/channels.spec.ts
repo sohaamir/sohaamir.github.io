@@ -83,10 +83,10 @@ test('a book opens from its spine with its details, steps, and goes back on Esc'
   await expect(page.locator('.spine')).toHaveCount(23);
   await page.getByRole('button', { name: /^1984,/ }).click();
   const dialog = page.getByRole('dialog');
-  await expect(dialog.getByRole('heading')).toHaveText('1984');
-  await expect(dialog).toContainText('George Orwell (1949)');
+  await expect(dialog.getByRole('heading')).toHaveText('1984 (1949)');
+  await expect(dialog).toContainText('George Orwell');
   await page.keyboard.press('ArrowRight');
-  await expect(dialog.getByRole('heading')).toHaveText('The Dragons of Eden');
+  await expect(dialog.getByRole('heading')).toHaveText('The Dragons of Eden (1977)');
   await page.keyboard.press('Escape');
   await expect(dialog).toBeHidden();
   await expect(page).toHaveURL(/\/bookshelf\/$/);

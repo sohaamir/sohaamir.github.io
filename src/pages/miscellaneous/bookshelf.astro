@@ -34,9 +34,9 @@ const books = await shelfBooks();
 							</div>
 							<div class="about">
 								<p class="genre">{b.genre}</p>
-								<h2 id="book-title">{b.title}</h2>
+								<h2 id="book-title">{b.title} <span class="year">({b.year})</span></h2>
 								{b.subtitle && <p class="subtitle">{b.subtitle}</p>}
-								<p class="facts">{b.author} ({b.year})</p>
+								<p class="facts">{b.author}</p>
 								<p>{b.blurb}</p>
 							</div>
 						</template>
@@ -155,6 +155,7 @@ const books = await shelfBooks();
 	.open-book .about p { margin: 0.9rem 0 0; }
 	.open-book .about .genre { margin: 0 0 0.4rem; color: var(--accent); font-size: 0.95rem; font-weight: 600; }
 	.open-book .about .subtitle { margin-top: 0.35rem; font-style: italic; color: var(--ink-soft); line-height: 1.35; }
+	.open-book .about .year { font-weight: 400; color: var(--ink-soft); white-space: nowrap; }
 	.open-book .about .facts { color: var(--ink-soft); }
 
 	@media (max-width: 700px) {

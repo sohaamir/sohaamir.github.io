@@ -54,7 +54,7 @@ test('about brain GIF is lazy-loaded with reserved size', async ({ page }) => {
 test('journey images are lazy', async ({ page }) => {
   await page.goto('/journey/');
   const imgs = page.locator('main img');
-  expect(await imgs.count()).toBe(32);
+  expect(await imgs.count()).toBe(34);
   for (const img of await imgs.all()) {
     await expect(img).toHaveAttribute('loading', 'lazy');
   }
@@ -67,7 +67,7 @@ test('journey images follow journey.yml order, oldest first', async ({ page }) =
   const srcs = await page.locator('main img').evaluateAll((els) => els.map((e) => (e.getAttribute('src') ?? '').split('/').pop()));
   expect(srcs).toEqual(expected);
   expect(srcs[0]).toBe('chemistry.png');
-  expect(srcs.at(-1)).toBe('pascl_group_photo.jpeg');
+  expect(srcs.at(-1)).toBe('christmas_market.jpeg');
 });
 
 test('404 page offers the channels', async ({ page }) => {

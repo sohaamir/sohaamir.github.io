@@ -1,0 +1,177 @@
+---
+import Channel from '../../layouts/Channel.astro';
+import MiscNav from '../../components/MiscNav.astro';
+import { miscSection } from '../../lib/misc';
+import { readingList } from '../../lib/reading';
+
+const section = miscSection('reading-list');
+const { articles, themes } = await readingList();
+---
+
+<Channel channel="miscellaneous" title="reading list · Aamir Sohail" heading={section.label} sub={section.blurb}>
+	<MiscNav current={section.slug} />
+	<p class="intro">These cards are dealt at random from {articles.length} articles in my Zotero library, six at a time and each from a different subject. Pick a question to turn the card over, or deal again for a new hand.</p>
+	<div class="table">
+		<div class="controls">
+			<button type="button" class="deal"><span aria-hidden="true">🎲</span> Deal again</button>
+			<div class="themes" role="group" aria-label="Subjects">
+				{themes.map((t) => (
+					<button type="button" data-theme={t.name} aria-pressed="false" style={`--c:${t.color}`}>{t.name}</button>
+				))}
+				<button type="button" data-theme="*" aria-pressed="false" style="--c:#1d1f24">All {articles.length}</button>
+			</div>
+		</div>
+		<ul class="hand" aria-live="polite">
+			{articles.map((a) => (
+				<li data-theme={a.theme} style={`--c:${a.color}`}>
+					<div class="card3d">
+						<button type="button" class="face front" aria-expanded="false">
+							<span class="theme">{a.theme}</span>
+							<span class="icon" aria-hidden="true">{a.icon}</span>
+							<span class="hook">{a.hook}</span>
+						</button>
+						<div class="face back">
+							<h2><a href={a.url}>{a.title}</a></h2>
+							<p class="by">{a.authors} ({a.year}), <em>{a.venue}</em></p>
+							<p>{a.note}</p>
+							<button type="button" class="turn">turn back</button>
+						</div>
+					</div>
+				</li>
+			))}
+		</ul>
+	</div>
+</Channel>
+
+<script>
+	// Without this script every card shows, back side up. With it, the page deals a random hand.
+	const hand = document.querySelector<HTMLElement>('.hand')!;
+	const cards = [...hand.querySelectorAll<HTMLElement>('li')];
+	const chips = [...document.querySelectorAll<HTMLButtonElement>('.themes button')];
+	const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+	hand.classList.add('live');
+
+	const flip = (card: HTMLElement, over: boolean, focus = false) => {
+		const front = card.querySelector<HTMLButtonElement>('.front')!;
+		const back = card.querySelector<HTMLElement>('.back')!;
+		card.classList.toggle('over', over);
+		front.setAttribute('aria-expanded', String(over));
+		front.inert = over;
+		back.inert = !over;
+		if (focus) (over ? back.querySelector('a')! : front).focus({ preventScroll: true });
+	};
+	const lay = (chosen: HTMLElement[]) => {
+		for (const c of cards) {
+			flip(c, false);
+			c.hidden = !chosen.includes(c);
+		}
+		chosen.forEach((c, i) => {
+			hand.append(c); // in the order dealt
+			if (!calm) {
+				c.animate(
+					[
+						{ transform: `translate(${-30 - i * 12}px, -90px) rotate(${-14 + i * 4}deg)`, opacity: 0 },
+						{ transform: 'none', opacity: 1 },
+					],
+					{ duration: 420, delay: i * 70, easing: 'cubic-bezier(0.2, 0.8, 0.3, 1)', fill: 'backwards' },
+				);
+			}
+		});
+	};
+	const press = (theme: string | null) => {
+		for (const c of chips) c.setAttribute('aria-pressed', String(c.dataset.theme === theme));
+	};
+	const shuffle = (list: HTMLElement[]) => {
+		const a = [...list];
+		for (let i = a.length - 1; i > 0; i--) {
+			const j = Math.floor(Math.random() * (i + 1));
+			[a[i], a[j]] = [a[j], a[i]];
+		}
+		return a;
+	};
+	const themes = [...new Set(cards.map((c) => c.dataset.theme!))];
+	const HAND = 6;
+	const dealt = new Set<HTMLElement>();
+	const last = new Map<string, HTMLElement>();
+	const deal = () => {
+		press(null);
+		// One card from each of six random subjects, with no repeats until a subject has been through all of its cards.
+		lay(
+			shuffle(themes)
+				.slice(0, HAND)
+				.map((t) => {
+					const own = cards.filter((c) => c.dataset.theme === t);
+					let fresh = own.filter((c) => !dealt.has(c));
+					if (!fresh.length) {
+						fresh = own.filter((c) => c !== last.get(t));
+						for (const c of own) dealt.delete(c);
+					}
+					const pick = shuffle(fresh)[0];
+					dealt.add(pick);
+					last.set(t, pick);
+					return pick;
+				}),
+		);
+	};
+
+	for (const c of cards) {
+		c.querySelector('.front')!.addEventListener('click', () => flip(c, true, true));
+		c.querySelector('.turn')!.addEventListener('click', () => flip(c, false, true));
+	}
+	for (const chip of chips) {
+		chip.addEventListener('click', () => {
+			const t = chip.dataset.theme!;
+			press(t);
+			lay(cards.filter((c) => t === '*' || c.dataset.theme === t));
+		});
+	}
+	document.querySelector('.deal')!.addEventListener('click', deal);
+	deal();
+</script>
+
+<style>
+	.intro { max-width: var(--measure); margin: 0 0 1.5rem; }
+	/* A card table. */
+	.table { padding: 1.5rem; border-radius: 16px; background: radial-gradient(ellipse at 50% 20%, #2c6a5c, #1d4446 85%); box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.35); }
+	.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; margin: 0 0 1.5rem; }
+	.controls button { padding: 0.4rem 0.95rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.35); background: transparent; color: #f0f7f7; font: inherit; font-size: 0.98rem; cursor: pointer; }
+	.controls button:hover { background: rgba(255, 255, 255, 0.12); }
+	.controls button:focus-visible, .front:focus-visible { outline: 3px solid #ffcf8a; outline-offset: 2px; }
+	.controls .deal { padding: 0.55rem 1.3rem; border-color: #ffcf8a; background: #ffcf8a; color: #1d1f24; font-size: 1.08rem; font-weight: 600; }
+	.controls .deal:hover { background: #ffdba8; }
+	.themes { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+	.themes button[aria-pressed='true'] { background: var(--c); border-color: #fff; }
+
+	.hand { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+	.hand li[hidden] { display: none; }
+	.face { padding: 1.25rem; border-radius: 14px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.32); }
+	.front { display: none; }
+	.back { display: flex; flex-direction: column; background: #fffdf8; border-top: 8px solid var(--c); }
+	.back h2 { margin: 0 0 0.4rem; padding: 0; border: 0; font-size: 1.12rem; line-height: 1.25; font-weight: 600; }
+	.back p { margin: 0; font-size: 1rem; line-height: 1.42; }
+	.back .by { margin-bottom: 0.6rem; color: var(--ink-soft); font-size: 0.92rem; }
+	.turn { display: none; }
+
+	/* Live: both faces share the same space and the card turns between them. */
+	.live li { perspective: 1200px; }
+	.live .card3d { display: grid; height: 100%; min-height: 21rem; transform-style: preserve-3d; transition: transform 0.55s cubic-bezier(0.3, 0.7, 0.3, 1); }
+	.live .over .card3d { transform: rotateY(180deg); }
+	.live .face { grid-area: 1 / 1; backface-visibility: hidden; }
+	.live .front { display: flex; flex-direction: column; align-items: flex-start; border: 6px solid #fffdf8; background: linear-gradient(160deg, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0.18)), var(--c); color: #fff; font: inherit; text-align: left; cursor: pointer; }
+	.live li:not(.over) .card3d:hover { transform: translateY(-6px) rotate(-0.6deg); }
+	.live .back { transform: rotateY(180deg); }
+	.theme { font-size: 1.5rem; line-height: 1.15; font-weight: 600; }
+	.icon { margin: auto 0; font-size: 6.4rem; line-height: 1; }
+	.hook { font-size: 1.45rem; line-height: 1.18; font-weight: 600; text-wrap: balance; }
+	.live .turn { display: block; align-self: flex-start; margin-top: auto; padding: 0.6rem 0 0; border: 0; background: none; color: var(--ink-soft); font: inherit; font-size: 0.92rem; text-decoration: underline; cursor: pointer; }
+	@media (max-width: 600px) {
+		.table { margin: 0 -0.5rem; padding: 1rem; }
+		.live .card3d { min-height: 17rem; }
+		.theme { font-size: 1.3rem; }
+		.icon { font-size: 4.8rem; }
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.live .card3d { transition: none; }
+		.live li:not(.over) .card3d:hover { transform: none; }
+	}
+</style>

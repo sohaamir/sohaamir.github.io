@@ -83,6 +83,21 @@ const books = defineCollection({
   }),
 });
 
+const reading = defineCollection({
+  loader: file('src/content/reading.yml'),
+  schema: z.object({
+    icon: z.string(),
+    hook: z.string(), // the question on the front of the card
+    theme: z.string(),
+    title: z.string(),
+    authors: z.string(),
+    year: z.number(),
+    venue: z.string(),
+    url: z.url(),
+    note: z.string(),
+  }),
+});
+
 // Ice cream and ping pong photos, shown by country with a map.
 const photos = defineCollection({
   loader: file('src/content/photos.yml'),
@@ -100,4 +115,4 @@ const photos = defineCollection({
   }),
 });
 
-export const collections = { blog, news, journey, profile, about, books, photos };
+export const collections = { blog, news, journey, profile, about, books, reading, photos };

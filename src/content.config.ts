@@ -83,4 +83,21 @@ const books = defineCollection({
   }),
 });
 
-export const collections = { blog, news, journey, profile, about, books };
+// Ice cream and ping pong photos, shown by country with a map.
+const photos = defineCollection({
+  loader: file('src/content/photos.yml'),
+  schema: z.object({
+    kind: z.enum(['ice-cream', 'ping-pong']),
+    image: z.string(), // filename in public/assets/img/photos/, with a small copy of the same name in thumbs/
+    date: z.coerce.date(),
+    place: z.string(),
+    lat: z.number().min(-90).max(90),
+    lon: z.number().min(-180).max(180),
+    spot: z.string().optional(), // the shop or venue
+    url: z.url({ protocol: /^https$/ }).optional(), // its website, or the best page about it
+    rating: z.number().min(0.5).max(5).multipleOf(0.5).optional(), // out of five, halves allowed
+    note: z.string().optional(),
+  }),
+});
+
+export const collections = { blog, news, journey, profile, about, books, photos };

@@ -1,0 +1,589 @@
+# Photos for the ice cream and ping pong pages. Make the files with tools/misc/make_photo.py, then copy an entry.
+# kind is ice-cream or ping-pong; spot is the shop or venue (optional), and so is note.
+# url (optional) is its website, linked under the name.
+# place is the city, the state if in the US, and the country, which decides the heading it goes under. lat and lon place
+# the pin on the map. Photos with the same kind, spot, place and date are one stop; its details come from the first.
+# rating (optional, up to 5, halves allowed) shows as ice creams or bats.
+- id: birmingham-flat-iron
+  kind: ice-cream
+  image: birmingham-flat-iron.webp
+  date: 2026-12-05
+  place: "Birmingham, UK"
+  spot: "Flat Iron"
+  url: https://flatironsteak.co.uk/restaurant/birmingham/
+  rating: 3.5
+  lat: 52.4804
+  lon: -1.8991
+- id: stratford-hoorays
+  kind: ice-cream
+  image: stratford-hoorays.webp
+  date: 2026-03-21
+  place: "Stratford-upon-Avon, UK"
+  spot: "Hooray's Gelato Kitchen"
+  url: https://hooraysgelato.com/
+  rating: 3
+  lat: 52.1917
+  lon: -1.7069
+- id: malvern-bennetts-1
+  kind: ice-cream
+  image: malvern-bennetts-1.webp
+  date: 2026-04-06
+  place: "Great Malvern, UK"
+  spot: "Chocolate Avenue"
+  url: https://www.chocolateavenue.co.uk/
+  rating: 3.5
+  lat: 52.1117
+  lon: -2.3282
+- id: malvern-bennetts-2
+  kind: ice-cream
+  image: malvern-bennetts-2.webp
+  date: 2026-04-06
+  place: "Great Malvern, UK"
+  spot: "Chocolate Avenue"
+  url: https://www.chocolateavenue.co.uk/
+  rating: 3.5
+  lat: 52.1117
+  lon: -2.3282
+- id: rome-gelato-italiano
+  kind: ice-cream
+  image: rome-gelato-italiano.webp
+  date: 2026-06-03
+  place: "Rome, Italy"
+  spot: "Gelato Italiano"
+  url: https://www.tripadvisor.com/Restaurant_Review-g187791-d17339798-Reviews-Gelato_italiano-Rome_Lazio.html
+  rating: 4.5
+  lat: 41.9005
+  lon: 12.4826
+- id: rome-ai-cerchi-1
+  kind: ice-cream
+  image: rome-ai-cerchi-1.webp
+  date: 2026-06-04
+  place: "Rome, Italy"
+  spot: "Gelateria ai Cerchi"
+  url: https://www.instagram.com/gelateria_ai_cerchi_flavia/
+  rating: 5
+  lat: 41.8877
+  lon: 12.4839
+- id: rome-ai-cerchi-2
+  kind: ice-cream
+  image: rome-ai-cerchi-2.webp
+  date: 2026-06-04
+  place: "Rome, Italy"
+  spot: "Gelateria ai Cerchi"
+  url: https://www.instagram.com/gelateria_ai_cerchi_flavia/
+  rating: 5
+  lat: 41.8877
+  lon: 12.4839
+- id: rome-fatamorgana-1
+  kind: ice-cream
+  image: rome-fatamorgana-1.webp
+  date: 2026-06-04
+  place: "Rome, Italy"
+  spot: "Fatamorgana"
+  url: https://www.gelateriafatamorgana.com/
+  rating: 5
+  lat: 41.9060
+  lon: 12.4789
+- id: rome-fatamorgana-2
+  kind: ice-cream
+  image: rome-fatamorgana-2.webp
+  date: 2026-06-04
+  place: "Rome, Italy"
+  spot: "Fatamorgana"
+  url: https://www.gelateriafatamorgana.com/
+  rating: 5
+  lat: 41.9060
+  lon: 12.4789
+- id: rome-terra
+  kind: ice-cream
+  image: rome-terra.webp
+  date: 2026-06-06
+  place: "Rome, Italy"
+  spot: "Terra"
+  url: https://www.terragelato.it/
+  rating: 4.5
+  lat: 41.8968
+  lon: 12.4995
+- id: amalfi-savoia
+  kind: ice-cream
+  image: amalfi-savoia.webp
+  date: 2026-06-07
+  place: "Amalfi, Italy"
+  spot: "Savoia"
+  url: https://www.savoiapasticceria.it/
+  rating: 4.5
+  lat: 40.6340
+  lon: 14.6028
+- id: hallstatt-seecafe
+  kind: ice-cream
+  image: hallstatt-seecafe.webp
+  date: 2024-08-11
+  place: "Hallstatt, Austria"
+  spot: "Seecafé Frundsberg"
+  url: https://www.tripadvisor.co.uk/Restaurant_Review-g190427-d12919619-Reviews-Seecafe_Frundsberg-Hallstatt_Upper_Austria.html
+  rating: 3.5
+  lat: 47.5566
+  lon: 13.6482
+- id: positano-sofiposa-1
+  kind: ice-cream
+  image: positano-sofiposa-1.webp
+  date: 2026-06-08
+  place: "Positano, Italy"
+  spot: "Sofiposa"
+  url: https://www.sofiposa.it/
+  rating: 4
+  lat: 40.6277
+  lon: 14.4905
+- id: positano-sofiposa-2
+  kind: ice-cream
+  image: positano-sofiposa-2.webp
+  date: 2026-06-08
+  place: "Positano, Italy"
+  spot: "Sofiposa"
+  url: https://www.sofiposa.it/
+  rating: 4
+  lat: 40.6277
+  lon: 14.4905
+- id: positano-yummy-1
+  kind: ice-cream
+  image: positano-yummy-1.webp
+  date: 2026-06-08
+  place: "Positano, Italy"
+  spot: "Yummy"
+  url: https://www.instagram.com/yummypositano/
+  rating: 4.5
+  lat: 40.6299
+  lon: 14.4848
+- id: positano-yummy-2
+  kind: ice-cream
+  image: positano-yummy-2.webp
+  date: 2026-06-08
+  place: "Positano, Italy"
+  spot: "Yummy"
+  url: https://www.instagram.com/yummypositano/
+  rating: 4.5
+  lat: 40.6299
+  lon: 14.4849
+- id: naples-mozzelato-1
+  kind: ice-cream
+  image: naples-mozzelato-1.webp
+  date: 2026-06-09
+  place: "Naples, Italy"
+  spot: "Mozzelato"
+  url: https://www.facebook.com/mozzelatona
+  rating: 4.5
+  lat: 40.8501
+  lon: 14.2602
+- id: naples-mozzelato-2
+  kind: ice-cream
+  image: naples-mozzelato-2.webp
+  date: 2026-06-09
+  place: "Naples, Italy"
+  spot: "Mozzelato"
+  url: https://www.facebook.com/mozzelatona
+  rating: 4.5
+  lat: 40.8501
+  lon: 14.2603
+- id: trento-arcanto-1
+  kind: ice-cream
+  image: trento-arcanto-1.webp
+  date: 2024-08-31
+  place: "Trento, Italy"
+  spot: "Arcanto"
+  url: https://wanderlog.com/place/details/1151155
+  rating: 4.5
+  lat: 46.0684
+  lon: 11.1214
+- id: trento-arcanto-2
+  kind: ice-cream
+  image: trento-arcanto-2.webp
+  date: 2024-08-31
+  place: "Trento, Italy"
+  spot: "Arcanto"
+  url: https://wanderlog.com/place/details/1151155
+  rating: 4.5
+  lat: 46.0676
+  lon: 11.1216
+- id: venice-gallonetto-1
+  kind: ice-cream
+  image: venice-gallonetto-1.webp
+  date: 2024-09-02
+  place: "Venice, Italy"
+  spot: "Gallonetto"
+  url: https://www.gelateriagallonetto.com/
+  rating: 5
+  lat: 45.4372
+  lon: 12.3392
+- id: venice-gallonetto-2
+  kind: ice-cream
+  image: venice-gallonetto-2.webp
+  date: 2024-09-02
+  place: "Venice, Italy"
+  spot: "Gallonetto"
+  url: https://www.gelateriagallonetto.com/
+  rating: 5
+  lat: 45.4372
+  lon: 12.3392
+- id: venice-gallonetto-3
+  kind: ice-cream
+  image: venice-gallonetto-3.webp
+  date: 2024-09-02
+  place: "Venice, Italy"
+  spot: "Gallonetto"
+  url: https://www.gelateriagallonetto.com/
+  rating: 5
+  lat: 45.4372
+  lon: 12.3392
+- id: london-flat-iron
+  kind: ice-cream
+  image: london-flat-iron.webp
+  date: 2024-09-09
+  place: "London, UK"
+  spot: "Flat Iron"
+  url: https://flatironsteak.co.uk/restaurant/london-bridge/
+  rating: 3.5
+  lat: 51.5043
+  lon: -0.0821
+- id: cluny-tart
+  kind: ice-cream
+  image: cluny-tart.webp
+  date: 2024-09-17
+  place: "Cluny, France"
+  spot: "Le Cloître"
+  url: https://www.cluny-tourisme.com/en/restauration/le-cloitre/
+  rating: 3
+  lat: 46.4340
+  lon: 4.6583
+- id: cluny-scoops
+  kind: ice-cream
+  image: cluny-scoops.webp
+  date: 2024-09-24
+  place: "Cluny, France"
+  spot: "Le Cloître"
+  url: https://www.cluny-tourisme.com/en/restauration/le-cloitre/
+  rating: 3.5
+  lat: 46.4340
+  lon: 4.6584
+- id: stanford-decadence
+  kind: ice-cream
+  image: stanford-decadence.webp
+  date: 2026-08-28
+  place: "Stanford, California, USA"
+  spot: "Decadence"
+  url: https://rde.stanford.edu/dining-hospitality/decadence
+  rating: 3
+  lat: 37.4246
+  lon: -122.1706
+- id: san-francisco-miyako-1
+  kind: ice-cream
+  image: san-francisco-miyako-1.webp
+  date: 2026-08-30
+  place: "San Francisco, California, USA"
+  spot: "Miyako Old Fashioned Ice Cream"
+  url: https://fillmorestreetsf.com/merchants/miyako-old-fashioned-ice-cream/
+  rating: 4
+  lat: 37.7831
+  lon: -122.4327
+- id: san-francisco-miyako-2
+  kind: ice-cream
+  image: san-francisco-miyako-2.webp
+  date: 2026-08-30
+  place: "San Francisco, California, USA"
+  spot: "Miyako Old Fashioned Ice Cream"
+  url: https://fillmorestreetsf.com/merchants/miyako-old-fashioned-ice-cream/
+  rating: 4
+  lat: 37.7831
+  lon: -122.4328
+- id: half-moon-bay-gulino
+  kind: ice-cream
+  image: half-moon-bay-gulino.webp
+  date: 2026-09-05
+  place: "Half Moon Bay, California, USA"
+  spot: "Gulino Gelato"
+  url: https://www.visithalfmoonbay.org/places/gulino-gelato/
+  rating: 3.5
+  lat: 37.4652
+  lon: -122.4291
+- id: nottingham-heavenly
+  kind: ice-cream
+  image: nottingham-heavenly.webp
+  date: 2024-12-25
+  place: "Nottingham, UK"
+  spot: "Heavenly Desserts"
+  url: https://www.heavenlydesserts.co.uk/stores/nottingham
+  rating: 2.5
+  lat: 52.9538
+  lon: -1.1528
+- id: nottingham-creams
+  kind: ice-cream
+  image: nottingham-creams.webp
+  date: 2024-02-02
+  place: "Nottingham, UK"
+  spot: "Creams"
+  url: https://www.creamscafe.com/our-stores/nottingham/
+  rating: 3
+  lat: 52.9563
+  lon: -1.1493
+- id: santa-cruz-mariannes-1
+  kind: ice-cream
+  image: santa-cruz-mariannes-1.webp
+  date: 2026-09-19
+  place: "Santa Cruz, California, USA"
+  spot: "Marianne's Ice Cream"
+  url: https://mariannesicecream.com/
+  rating: 3
+  lat: 36.9818
+  lon: -122.0221
+- id: santa-cruz-mariannes-2
+  kind: ice-cream
+  image: santa-cruz-mariannes-2.webp
+  date: 2026-09-19
+  place: "Santa Cruz, California, USA"
+  spot: "Marianne's Ice Cream"
+  url: https://mariannesicecream.com/
+  rating: 3
+  lat: 36.9818
+  lon: -122.0220
+- id: berkeley-caravaggio-1
+  kind: ice-cream
+  image: berkeley-caravaggio-1.webp
+  date: 2026-09-27
+  place: "Berkeley, California, USA"
+  spot: "Caravaggio"
+  url: https://www.tripadvisor.com/Restaurant_Review-g32066-d7251531-Reviews-Caravaggio_Gelato_Lab-Berkeley_California.html
+  rating: 4
+  lat: 37.8751
+  lon: -122.2687
+- id: berkeley-caravaggio-2
+  kind: ice-cream
+  image: berkeley-caravaggio-2.webp
+  date: 2026-09-27
+  place: "Berkeley, California, USA"
+  spot: "Caravaggio"
+  url: https://www.tripadvisor.com/Restaurant_Review-g32066-d7251531-Reviews-Caravaggio_Gelato_Lab-Berkeley_California.html
+  rating: 4
+  lat: 37.8751
+  lon: -122.2688
+- id: berkeley-yogurt-park-1
+  kind: ice-cream
+  image: berkeley-yogurt-park-1.webp
+  date: 2026-09-27
+  place: "Berkeley, California, USA"
+  spot: "Yogurt Park"
+  url: https://yogurtpark.com/
+  rating: 2.5
+  lat: 37.8678
+  lon: -122.2597
+- id: berkeley-yogurt-park-2
+  kind: ice-cream
+  image: berkeley-yogurt-park-2.webp
+  date: 2026-09-27
+  place: "Berkeley, California, USA"
+  spot: "Yogurt Park"
+  url: https://yogurtpark.com/
+  rating: 2.5
+  lat: 37.8678
+  lon: -122.2596
+- id: vienna-tuchlauben-1
+  kind: ice-cream
+  image: vienna-tuchlauben-1.webp
+  date: 2025-08-15
+  place: "Vienna, Austria"
+  spot: "Tuchlauben"
+  url: https://www.eissalon-tuchlauben.at/
+  rating: 3.5
+  lat: 48.2089
+  lon: 16.3722
+- id: vienna-tuchlauben-2
+  kind: ice-cream
+  image: vienna-tuchlauben-2.webp
+  date: 2025-08-15
+  place: "Vienna, Austria"
+  spot: "Tuchlauben"
+  url: https://www.eissalon-tuchlauben.at/
+  rating: 3.5
+  lat: 48.2089
+  lon: 16.3722
+- id: palo-alto-salt-straw-1
+  kind: ice-cream
+  image: palo-alto-salt-straw-1.webp
+  date: 2026-10-17
+  place: "Palo Alto, California, USA"
+  spot: "Salt & Straw"
+  url: https://saltandstraw.com/pages/palo-alto
+  rating: 4
+  lat: 37.4455
+  lon: -122.1620
+- id: palo-alto-salt-straw-2
+  kind: ice-cream
+  image: palo-alto-salt-straw-2.webp
+  date: 2026-10-17
+  place: "Palo Alto, California, USA"
+  spot: "Salt & Straw"
+  url: https://saltandstraw.com/pages/palo-alto
+  rating: 4
+  lat: 37.4455
+  lon: -122.1619
+- id: palo-alto-salt-straw-3
+  kind: ice-cream
+  image: palo-alto-salt-straw-3.webp
+  date: 2026-10-17
+  place: "Palo Alto, California, USA"
+  spot: "Salt & Straw"
+  url: https://saltandstraw.com/pages/palo-alto
+  rating: 4
+  lat: 37.4448
+  lon: -122.1626
+- id: birmingham-aston
+  kind: ping-pong
+  image: birmingham-aston.webp
+  date: 2026-12-25
+  place: "Birmingham, UK"
+  spot: "Aston Students' Union"
+  rating: 0.5
+  lat: 52.4842
+  lon: -1.8893
+- id: london-whitehall-gardens
+  kind: ping-pong
+  image: london-whitehall-gardens.webp
+  date: 2025-10-04
+  place: "London, UK"
+  spot: "Whitehall Gardens"
+  rating: 3.5
+  lat: 51.5058
+  lon: -0.1230
+- id: birmingham-roxy
+  kind: ping-pong
+  image: birmingham-roxy.webp
+  date: 2025-12-15
+  place: "Birmingham, UK"
+  spot: "Roxy Ball Room"
+  rating: 1.5
+  lat: 52.4789
+  lon: -1.9028
+- id: stratford-birthplace-1
+  kind: ping-pong
+  image: stratford-birthplace-1.webp
+  date: 2026-03-21
+  place: "Stratford-upon-Avon, UK"
+  spot: "Henley Street"
+  rating: 4
+  lat: 52.1937
+  lon: -1.7081
+- id: stratford-birthplace-2
+  kind: ping-pong
+  image: stratford-birthplace-2.webp
+  date: 2026-03-21
+  place: "Stratford-upon-Avon, UK"
+  spot: "Henley Street"
+  rating: 4
+  lat: 52.1938
+  lon: -1.7081
+- id: rome-piazza-vittorio
+  kind: ping-pong
+  image: rome-piazza-vittorio.webp
+  date: 2026-06-06
+  place: "Rome, Italy"
+  spot: "Piazza Vittorio Emanuele II"
+  rating: 3.5
+  lat: 41.8939
+  lon: 12.5055
+- id: hallstatt-lake-1
+  kind: ping-pong
+  image: hallstatt-lake-1.webp
+  date: 2024-08-11
+  place: "Hallstatt, Austria"
+  spot: "Badeinsel Hallstatt"
+  rating: 5
+  lat: 47.5530
+  lon: 13.6511
+- id: hallstatt-lake-2
+  kind: ping-pong
+  image: hallstatt-lake-2.webp
+  date: 2024-08-11
+  place: "Hallstatt, Austria"
+  spot: "Badeinsel Hallstatt"
+  rating: 5
+  lat: 47.5530
+  lon: 13.6512
+- id: hallstatt-lake-3
+  kind: ping-pong
+  image: hallstatt-lake-3.webp
+  date: 2024-08-11
+  place: "Hallstatt, Austria"
+  spot: "Badeinsel Hallstatt"
+  rating: 5
+  lat: 47.5530
+  lon: 13.6509
+- id: dolomites-troier-1
+  kind: ping-pong
+  image: dolomites-troier-1.webp
+  date: 2024-08-31
+  place: "Santa Cristina Val Gardena, Italy"
+  spot: "Troier Hütte"
+  rating: 5
+  lat: 46.5982
+  lon: 11.7390
+- id: dolomites-troier-2
+  kind: ping-pong
+  image: dolomites-troier-2.webp
+  date: 2024-08-31
+  place: "Santa Cristina Val Gardena, Italy"
+  spot: "Troier Hütte"
+  rating: 5
+  lat: 46.5982
+  lon: 11.7390
+- id: london-battersea
+  kind: ping-pong
+  image: london-battersea.webp
+  date: 2024-09-09
+  place: "London, UK"
+  spot: "Bounce, Battersea Power Station"
+  rating: 2
+  lat: 51.4818
+  lon: -0.1446
+- id: birmingham-library
+  kind: ping-pong
+  image: birmingham-library.webp
+  date: 2026-07-12
+  place: "Birmingham, UK"
+  spot: "Library of Birmingham"
+  rating: 3
+  lat: 52.4794
+  lon: -1.9080
+- id: nice-normandie-niemen
+  kind: ping-pong
+  image: nice-normandie-niemen.webp
+  date: 2024-09-26
+  place: "Nice, France"
+  spot: "Square Normandie-Niémen"
+  rating: 3.5
+  lat: 43.7044
+  lon: 7.2882
+- id: stanford-neurosciences
+  kind: ping-pong
+  image: stanford-neurosciences.webp
+  date: 2026-08-28
+  place: "Stanford, California, USA"
+  spot: "Stanford Neurosciences Building"
+  rating: 3.5
+  lat: 37.4295
+  lon: -122.1760
+- id: san-francisco-un-plaza
+  kind: ping-pong
+  image: san-francisco-un-plaza.webp
+  date: 2026-08-30
+  place: "San Francisco, California, USA"
+  spot: "United Nations Plaza"
+  rating: 2.5
+  lat: 37.7799
+  lon: -122.4148
+- id: nottingham-university
+  kind: ping-pong
+  image: nottingham-university.webp
+  date: 2024-12-25
+  place: "Nottingham, UK"
+  spot: "University of Nottingham"
+  rating: 2.5
+  lat: 52.9382
+  lon: -1.1964

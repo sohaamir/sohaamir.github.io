@@ -59,9 +59,9 @@ const profile = defineCollection({
   }),
 });
 
-// Single-file about page: one-entry glob collection, id "about".
+// The about page's text: the opening (id "about") and the quick bio (id "quick-bio").
 const about = defineCollection({
-  loader: glob({ pattern: 'about.md', base: './src/content' }),
+  loader: glob({ pattern: '{about,quick-bio}.md', base: './src/content' }),
   schema: z.object({ title: z.string() }),
 });
 

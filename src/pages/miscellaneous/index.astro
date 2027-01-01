@@ -45,8 +45,11 @@ const snaps: Record<string, string[]> = {
 						)}
 					</div>
 					<div class="caption">
-						<h2>{s.label}</h2>
-						<p>{s.blurb}</p>
+						<span class="icon" aria-hidden="true">{s.icon}</span>
+						<div>
+							<h2>{s.label}</h2>
+							<p>{s.blurb}</p>
+						</div>
 					</div>
 				</a>
 			</li>
@@ -60,7 +63,8 @@ const snaps: Record<string, string[]> = {
 	.sections > li > a { display: block; height: 100%; border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; color: var(--ink); background: var(--paper); transition: transform 0.2s ease, box-shadow 0.2s ease; }
 	.sections > li > a:hover { text-decoration: none; transform: translateY(-4px); box-shadow: 0 14px 30px rgba(29, 31, 36, 0.18); }
 	.sections > li > a:focus-visible { outline: 3px solid var(--accent); border-radius: 14px; }
-	.caption { padding: 1.1rem 1.4rem 1.3rem; }
+	.caption { display: flex; align-items: center; gap: 1.1rem; padding: 1.1rem 1.4rem 1.3rem; }
+	.icon { flex: none; display: grid; place-items: center; width: 3.6rem; height: 3.6rem; border-radius: 14px; background: var(--accent-soft); font-size: 2rem; line-height: 1; }
 	.caption h2 { margin: 0; padding: 0; border: 0; font-size: 1.55rem; font-weight: 600; line-height: 1.2; }
 	.caption p { margin: 0.25rem 0 0; color: var(--ink-soft); line-height: 1.4; }
 

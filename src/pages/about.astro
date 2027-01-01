@@ -1,11 +1,15 @@
 ---
 import { getCollection, getEntry, render } from 'astro:content';
 import Channel from '../layouts/Channel.astro';
+import TradingCard from '../components/TradingCard.astro';
 import { withBase } from '../lib/url';
 
 const about = await getEntry('about', 'about');
 if (!about) throw new Error('about entry missing');
 const { Content } = await render(about);
+const quickBio = await getEntry('about', 'quick-bio');
+if (!quickBio) throw new Error('quick-bio entry missing');
+const { Content: QuickBio } = await render(quickBio);
 const profile = (await getEntry('profile', 'aamir'))!.data;
 
 const NEWS_SHOWN = 5;
@@ -29,25 +33,30 @@ const iso = (d: Date) => d.toISOString().slice(0, 10);
 			</p>
 		)}
 	</Fragment>
-	<section class="prose bio" aria-label="Bio">
-		<Content />
+	<section class="intro" aria-label="Bio">
+		<div class="card-slot"><TradingCard /></div>
+		<div class="prose bio"><Content /></div>
+	</section>
+
+	<section aria-labelledby="quick-bio">
+		<h2 id="quick-bio">{quickBio.data.title}</h2>
+		<img class="brain" src={withBase('/assets/img/my_brain.gif')} alt="A GIF of my white-matter nulled T1" width="224" height="201" loading="lazy" decoding="async" />
+		<div class="prose bio"><QuickBio /></div>
 	</section>
 
 	<section aria-labelledby="news">
 		<h2 id="news">News</h2>
-		<table class="news">
-			<tbody>
-				{news.map(({ date, Body }) => (
-					<tr>
-						<th scope="row"><time datetime={iso(date)}>{fmt(date)}</time></th>
-						<td><Body /></td>
-					</tr>
-				))}
-			</tbody>
-		</table>
+		<ul class="news">
+			{news.map(({ date, Body }) => (
+				<li>
+					<time datetime={iso(date)}>{fmt(date)}</time>
+					<div><Body /></div>
+				</li>
+			))}
+		</ul>
 	</section>
 
-	<section aria-labelledby="contact">
+	<section class="contact" aria-labelledby="contact">
 		<h2 id="contact">Contact</h2>
 		<p>Please do not hesitate to contact me if you would like to inquire about opportunities, collaborations, or to just have a chat! I will try to respond to you as soon as I can.</p>
 		<div class="where">
@@ -102,10 +111,15 @@ const iso = (d: Date) => d.toISOString().slice(0, 10);
 	.job-note a { color: #9c3414; font-weight: 600; }
 	/* on narrow screens the side column stacks; show the note first rather than after Contact */
 	@media (max-width: 900px) { :global(.page.has-aside > aside.side) { order: -1; } }
-	.bio :global(h2:first-child) { margin-top: 0; }
-	.bio :global(img) { float: right; margin: 0 0 1rem 1.5rem; border-radius: var(--radius); max-width: 40%; }
-	/* keep bio text in its own column beside the image, never wrapping underneath it */
-	.bio :global(img ~ p) { margin-right: calc(min(224px, 40%) + 1.5rem); }
+	/* The trading card floats beside the opening text and the brain GIF, at the same width, beside the quick bio. The
+	   text keeps to its own column (16rem = a picture and its margin) and never runs underneath them. Where a picture is
+	   taller than its text, the next section starts beside it. */
+	.card-slot, .brain { float: right; clear: right; width: 12.5rem; margin: 0 0 1.5rem 3.5rem; }
+	.bio { margin-right: 16rem; }
+	.card-slot { margin-top: 0.4rem; }
+	.brain { display: block; height: auto; border-radius: var(--radius); }
+	#quick-bio, #news { display: flow-root; } /* their rules stop short of the pictures */
+	.contact { clear: both; }
 	address { font-style: normal; line-height: 1.55; }
 	.where { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin: 1rem 0 1.25rem; }
 	.bitmoji { width: 13rem; height: auto; flex: none; }
@@ -117,14 +131,18 @@ const iso = (d: Date) => d.toISOString().slice(0, 10);
 	.contact-form input, .contact-form textarea { font: inherit; font-weight: 400; color: var(--ink); padding: 0.55rem 0.7rem; border: 1px solid #c9ccd4; border-radius: var(--radius); background: #fff; }
 	.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
 	.contact-form .btn { justify-self: start; border: 0; cursor: pointer; font: inherit; font-weight: 600; }
-	.news { display: table; width: 100%; font-size: 0.97rem; }
-	.news th { width: 8.5rem; font-weight: 600; color: var(--ink-soft); vertical-align: top; white-space: nowrap; }
-	.news td :global(p) { margin: 0; }
+	.news { margin: 0; padding: 0; list-style: none; font-size: 0.97rem; }
+	.news li { display: flex; padding: 0.55rem 0; border-bottom: 1px solid var(--rule); }
+	.news time { flex: none; width: 8.5rem; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
+	.news div { flex: 1; min-width: 0; }
+	.news div :global(p) { margin: 0; }
 	@media (max-width: 760px) {
 		.contact-form .row { grid-template-columns: 1fr; }
 		.bitmoji { width: 8.5rem; }
-		.bio :global(img ~ p) { margin-right: 0; }
-		.news, .news tbody, .news tr, .news th, .news td { display: block; }
-		.news th { width: auto; white-space: normal; border-bottom: 0; padding-bottom: 0; }
+		.bio { margin-right: 0; }
+		.card-slot, .brain { float: none; margin: 0 auto 1rem; }
+		.intro { display: flex; flex-direction: column; }
+		.intro .card-slot { order: 1; margin: 0.5rem auto 0; } /* after the opening text */
+		.news li { display: block; }
 	}
 </style>

@@ -1,0 +1,124 @@
+---
+import { withBase } from '../lib/url';
+
+// Trading card in the style of a Yu-Gi-Oh! effect monster, just for fun. Edit freely.
+const card = {
+	name: 'Aamir Sohail',
+	attribute: { label: 'BRAIN', glyph: '脳' }, // 脳 = brain
+	level: 4, // stars; year 4 of the PhD
+	// Anime-style redraw of the cartoon (made with an image generator), 640 × 640.
+	art: withBase('/assets/img/cv_card_art.webp'),
+	setId: 'PHD-EN027',
+	type: 'Neuroscientist / Effect',
+	effect: 'Models how people learn from others.',
+	atk: 2800,
+	def: 2000,
+	serial: '00002027',
+};
+---
+
+<section class="ygo" aria-labelledby="ygo-name">
+	<div class="frame">
+		<div class="namebar">
+			<h2 id="ygo-name">{card.name}</h2>
+			<span class="attr" title={`Attribute: ${card.attribute.label}`}><small>{card.attribute.label}</small>{card.attribute.glyph}</span>
+		</div>
+		<div class="stars" role="img" aria-label={`Level ${card.level}`}>
+			{Array.from({ length: card.level }, () => <span aria-hidden="true">★</span>)}
+		</div>
+		<div class="art">
+			<img src={card.art} width="640" height="640" alt="Anime-style drawing of Aamir adjusting his glasses, in front of a glowing rune circle" decoding="async" />
+		</div>
+		<p class="setid">{card.setId}</p>
+		<div class="textbox">
+			<p class="type">[{card.type}]</p>
+			<p class="effect">{card.effect}</p>
+			<p class="atkdef">ATK/{card.atk}&ensp;DEF/{card.def}</p>
+		</div>
+		<p class="foot"><span>{card.serial}&ensp;1st Edition</span><span>© {new Date().getFullYear()} {card.name}</span></p>
+	</div>
+</section>
+
+<style>
+	/* Fills its parent's width at the card's 59:86 shape; everything inside is sized in cqi, so it scales as one. */
+	.ygo {
+		container-type: inline-size;
+		box-sizing: border-box;
+		width: 100%;
+		aspect-ratio: 59 / 86;
+		padding: 3.2%;
+		border-radius: 2.2% / 1.5%;
+		background: radial-gradient(circle at 20% 15%, #6b7383, transparent 55%), radial-gradient(circle at 85% 80%, #5d6575, transparent 50%), #3e4452;
+		box-shadow: 0 6px 18px rgba(20, 25, 40, 0.35);
+		font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+		color: #1d1a17;
+	}
+	.frame {
+		height: 100%;
+		display: flex;
+		flex-direction: column;
+		padding: 3cqi 4cqi 1.6cqi;
+		background:
+			radial-gradient(ellipse at 25% 20%, rgba(255, 190, 140, 0.35), transparent 45%),
+			radial-gradient(ellipse at 75% 60%, rgba(140, 60, 25, 0.35), transparent 50%),
+			radial-gradient(ellipse at 30% 85%, rgba(255, 170, 120, 0.25), transparent 40%),
+			#c4703f;
+	}
+	.namebar {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 2cqi;
+		padding: 1.2cqi 1.5cqi 1.2cqi 3cqi;
+		background: linear-gradient(#d9895a, #c4703f);
+		border: 0.7cqi solid;
+		border-color: #e6a57c #8e4520 #8e4520 #e6a57c;
+	}
+	.namebar h2 { margin: 0; padding: 0; border: 0; font: inherit; font-size: 8cqi; font-weight: 700; font-variant: small-caps; letter-spacing: 0.02em; line-height: 1; color: #1d1a17; white-space: nowrap; }
+	.attr {
+		flex: none;
+		display: grid;
+		place-items: center;
+		width: 11cqi;
+		aspect-ratio: 1;
+		border-radius: 50%;
+		background: radial-gradient(circle at 35% 30%, #c79ae0, #7d3fa3 60%, #4b1f69);
+		color: #fff;
+		font-size: 5.5cqi;
+		line-height: 1;
+		box-shadow: 0 0 0 0.4cqi #f1d6ff inset;
+	}
+	.attr small { display: block; margin-bottom: -1.2cqi; font-family: system-ui, sans-serif; font-size: 2cqi; font-weight: 700; letter-spacing: 0.05em; }
+	.stars { display: flex; justify-content: flex-end; gap: 0.8cqi; margin: 1.2cqi 1cqi 1.2cqi 0; }
+	.stars span {
+		display: grid;
+		place-items: center;
+		width: 6.8cqi;
+		aspect-ratio: 1;
+		border-radius: 50%;
+		background: radial-gradient(circle at 35% 30%, #ffd36b, #e8571c 55%, #9e2410);
+		color: #ffe680;
+		font-size: 4.6cqi;
+		line-height: 1;
+		box-shadow: 0 0.3cqi 0.6cqi rgba(0, 0, 0, 0.35);
+	}
+	.art { align-self: center; width: 74cqi; aspect-ratio: 1; border: 1.6cqi solid; border-color: #4b5462 #a7b1bf #a7b1bf #4b5462; background: #000; }
+	.art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+	.setid { margin: 0.6cqi 1cqi 0.4cqi 0; font-size: 3.4cqi; text-align: right; letter-spacing: 0.04em; }
+	.textbox {
+		flex: 1;
+		min-height: 0;
+		display: flex;
+		flex-direction: column;
+		padding: 1.4cqi 2.4cqi 1cqi;
+		background: radial-gradient(ellipse at 30% 30%, #f8e6d6, transparent 60%), #efd3bb;
+		border: 0.8cqi solid #a4532a;
+		box-shadow: 0 0 0 0.35cqi #d9a066 inset;
+		line-height: 1.2;
+	}
+	.textbox p { margin: 0; }
+	.type { font-size: 4.7cqi; font-weight: 700; font-variant: small-caps; }
+	.effect { font-size: 4.4cqi; font-style: italic; }
+	.atkdef { margin-top: auto !important; padding-top: 0.6cqi; border-top: 0.3cqi solid #1d1a17; font-size: 4.4cqi; font-weight: 700; text-align: right; }
+	.foot { display: flex; justify-content: space-between; margin: 0.8cqi 0 0; font-size: 3.2cqi; color: #1d1a17; }
+</style>

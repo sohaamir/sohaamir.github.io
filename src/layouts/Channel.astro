@@ -15,7 +15,7 @@ interface Props {
 	heading?: string;
 	/** Banner subtitle; defaults to the channel's one-line summary. */
 	sub?: string;
-	/** Optional portrait at the right of the banner (site-relative path). */
+	/** Optional cut-out portrait (transparent background) standing at the right of the banner (site-relative path). */
 	photo?: string;
 	/** Banner colour (defaults to the brick red --banner). */
 	banner?: string;
@@ -75,7 +75,7 @@ const socials = socialLinks(profile);
 				<slot name="head" />
 			</div>
 			{photo && <span class="spacer" aria-hidden="true" />}
-			{photo && <img class="portrait" src={withBase(photo)} alt={`Photo of ${profile.name}`} width="394" height="480" decoding="async" />}
+			{photo && <img class="portrait" src={withBase(photo)} alt={`Photo of ${profile.name}`} width="660" height="580" decoding="async" />}
 		</div>
 	</header>
 	<div class:list={['page', { 'has-aside': hasAside }]} style={asideVar}>
@@ -151,14 +151,17 @@ const socials = socialLinks(profile);
 	[data-icon='linkedin'] a { color: #0a66c2; }
 	.icons :global(svg) { width: 1.15rem; height: 1.15rem; }
 	.with-photo { display: flex; align-items: center; padding-top: 1.75rem; padding-bottom: 1.75rem; }
-	/* Text never shrinks, so the spacer gives way first; the cap (portrait + bordered edge + minimum spacer) makes the subtitle wrap only once the spacer is at its minimum. */
-	.with-photo > div { flex: none; max-width: calc(100% - 11rem - 6px); }
+	/* Text never shrinks, so the spacer gives way first; the cap (portrait + minimum spacer) makes the subtitle wrap only once the spacer is at its minimum. */
+	.with-photo > div { flex: none; max-width: calc(100% - 17.25rem); }
 	.spacer { flex: 0 1 26rem; min-width: 1.5rem; } /* ≈11 cm after the subtitle */
 	.with-photo .page-title { font-size: 3.4rem; }
 	.with-photo .page-sub { font-size: 1.5rem; max-width: none; }
 	/* right edge lines up with the content column below rather than the full-width banner */
 	.photo-aside .portrait { margin-right: calc(var(--aside-width, 15rem) + 3rem); }
-	.portrait { width: 9.5rem; height: auto; border-radius: 8px; border: 3px solid rgba(255, 255, 255, 0.85); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35); flex: none; }
+	.photo-aside > div { max-width: calc(100% - 20.25rem - var(--aside-width, 15rem)); }
+	/* A cut-out standing on the banner's bottom edge: the negative margins cancel the banner's padding, so it can be
+	   larger without making the banner much taller. */
+	.portrait { width: 15.75rem; height: auto; align-self: flex-end; margin-top: -0.75rem; margin-bottom: -1.75rem; flex: none; }
 	.page {
 		max-width: var(--wide);
 		margin: 0 auto;
@@ -183,6 +186,7 @@ const socials = socialLinks(profile);
 	@media (max-width: 900px) {
 		.page.has-aside { grid-template-columns: 1fr; gap: 1.5rem; }
 		.photo-aside .portrait { margin-right: 0; }
+		.photo-aside > div { max-width: calc(100% - 17.25rem); }
 		.side { position: static; }
 	}
 	@media (max-width: 600px) {
@@ -191,9 +195,9 @@ const socials = socialLinks(profile);
 		.icons { margin-left: 0; }
 		.page-head-inner { padding: 1.75rem 1.25rem 2rem; }
 		.page-title { font-size: 2rem; }
-		.portrait { width: 6rem; }
+		.portrait, .photo-aside .portrait { width: 7.75rem; margin-right: -0.75rem; margin-bottom: -2rem; }
 		.spacer { min-width: 1rem; }
-		.with-photo > div { max-width: calc(100% - 7rem - 6px); }
+		.with-photo > div, .photo-aside > div { max-width: calc(100% - 8rem); }
 		.with-photo .page-title { font-size: 2.5rem; }
 		.with-photo .page-sub { font-size: 1.2rem; }
 	}

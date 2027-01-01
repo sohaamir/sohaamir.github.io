@@ -17,10 +17,10 @@ const make = (slug: string, label: string, icon: string, blurb: string): MiscSec
 });
 
 export const MISC_SECTIONS: readonly MiscSection[] = [
-  make('bookshelf', 'Bookshelf', '📚', 'The books on my shelf. Pick one up to see what it is about.'),
-  make('ice-cream', 'Ice cream', '🍦', 'Ice creams from my travels, by country, with a score for each.'),
-  make('ping-pong', 'Ping pong', '🏓', 'Ping pong tables from my travels, by country, with a score for each.'),
-  make('reading-list', 'Reading list', '🎲', 'Questions worth asking, and the articles that try to answer them.'),
+  make('bookshelf', 'Bookshelf', '📚', 'An up-to-date list of books in my collection.'),
+  make('ice-cream', 'Ice cream', '🍦', 'I like to eat ice cream when travelling, here are some that I have tried!'),
+  make('ping-pong', 'Ping pong', '🏓', 'I have found some interesting locations for ping pong tables when travelling!'),
+  make('reading-list', 'My reading list', '📄', 'Have a read through a selection of papers from my Zotero library, covering a wide variety of topics!'),
 ];
 
 export function miscSection(slug: string): MiscSection {
